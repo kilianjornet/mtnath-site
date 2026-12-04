@@ -73,7 +73,7 @@ li { margin-bottom: 6px; }
 .hub dd span { background: var(--green-soft); border-radius: 6px; padding: 3px 9px; font-size: 14px; }
 h3.sub { font: 600 22px/1.2 var(--display); letter-spacing: .5px; color: var(--ink); margin: 44px 0 10px; }
 .small { font-size: 15px; color: var(--muted); }
-.tooltable { min-width: 1400px; font-size: 14px; }
+.tooltable { min-width: 1180px; font-size: 14px; }
 .tooltable th[scope="row"] { background: var(--paper); font-weight: 700; white-space: nowrap; position: sticky; left: 0; border-right: 1px solid var(--line); }
 .tooltable thead th { white-space: nowrap; }
 .tooltable td:nth-child(2) { min-width: 320px; }
