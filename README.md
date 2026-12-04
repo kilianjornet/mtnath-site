@@ -6,6 +6,7 @@ Plain HTML and CSS, no build step. The app itself lives at **app.mtnath.com** (r
 ```
 /                    index.html          Home: principles, tools, links
 /tour/               tour/               Tour of the tools: screenshots on phone + computer (tour/phone, tour/desktop)
+/start/              start/              Start guide: first steps, navigation, everyday tasks
 /instructions/       instructions/       User guide for app.mtnath.com (images in instructions/img/)
 /methods/            methods/            Open methods: GAP, gut model, lab tests (CC BY 4.0)
 /legal/              legal/              Privacy policy, terms of use, legal notice
