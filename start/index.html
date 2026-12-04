@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTNATH · Start guide</title>
+<meta name="description" content="Get going with MTNATH in 10 minutes: first steps, how to find your way around the app, and the everyday tasks.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/sitebar.css">
+<style>
+/* Start guide — uses the site's palette (site.css variables), light and dark. */
+.sg .toc { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 8px 0 0; }
+.sg .toc li { margin: 0; }
+.sg .toc a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); text-decoration: none; font-size: 14px; color: var(--ink); }
+.sg .toc a:hover { border-color: var(--green); color: var(--green); }
+.sg ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+.sg ol.steps > li { counter-increment: s; position: relative; padding: 0 0 20px 50px; margin: 0; }
+.sg ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--green); color: var(--paper); font: 600 16px/34px var(--display); text-align: center; }
+.sg ol.steps > li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 38px; bottom: 4px; width: 2px; background: var(--line); }
+.sg ol.steps strong { display: block; margin-bottom: 2px; }
+.sg .path { display: inline-block; font-size: 14px; font-weight: 700; background: var(--green-soft); color: var(--green); padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+.sg .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.sg .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.sg .card h3 { margin: 0 0 6px; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+.sg .card p { margin: 0; color: var(--muted); font-size: 15px; }
+.sg .tag { font-size: 12px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
+.sg .tabbar { display: flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 6px 0 16px; background: var(--paper); font-size: 13px; text-align: center; max-width: 520px; }
+.sg .tabbar span { flex: 1; padding: 10px 2px; border-right: 1px solid var(--line); color: var(--muted); }
+.sg .tabbar span:last-child { border-right: 0; }
+.sg .tabbar span:first-child { color: var(--green); font-weight: 700; background: var(--green-soft); }
+.sg details { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px; }
+.sg summary { cursor: pointer; padding: 14px 18px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.sg summary::-webkit-details-marker { display: none; }
+.sg summary::after { content: "+"; color: var(--green); font-size: 22px; line-height: 1; }
+.sg details[open] summary::after { content: "–"; }
+.sg details > div { padding: 0 18px 14px; }
+.sg details ul { margin: 0; }
+.sg .tip { background: var(--green-soft); border-left: 4px solid var(--green); border-radius: 10px; padding: 14px 18px; margin: 28px 0 0; }
+.sg .next { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-top: 40px; }
+.sg .next p { margin: 0; }
+</style>
+</head>
+<body>
+<header class="sitebar"><div class="in">
+  <a class="logo" href="/">MTNATH</a>
+  <nav aria-label="Site"><a href="/">Home</a><a href="/instructions/">Instructions</a><a href="/methods/">Methods</a><a href="/legal/">Legal</a></nav>
+  <a class="cta" href="https://app.mtnath.com">Open the app</a>
+</div></header>
+
+<main class="page narrow sg">
+  <header class="pagehead">
+    <p class="kicker">Start guide</p>
+    <h1>Get going in 10 minutes</h1>
+    <p class="lede">The first steps, how to find your way around, and the everyday tasks. Every field and calculation is explained in the <a href="/instructions/">instructions</a>.</p>
+    <ul class="toc">
+      <li><a href="#first">First steps</a></li>
+      <li><a href="#nav">Find your way</a></li>
+      <li><a href="#do">Everyday tasks</a></li>
+      <li><a href="#share">Share and connect</a></li>
+    </ul>
+  </header>
+
+  <h2 id="first">1. First steps</h2>
+  <ol class="steps">
+    <li><strong>Sign in</strong>Open <a href="https://app.mtnath.com">app.mtnath.com</a> and sign in with your email, Google or Apple. With email you get a link and a 6-digit code: if the link opens the wrong browser, type the code instead.</li>
+    <li><strong>Choose your tools</strong>On your first visit the app opens <span class="path">Account</span>. In <span class="path">My tools</span>, pick the tools you want in the menu, and in <span class="path">Open the app on</span> the one it should open on. You can change this at any time.</li>
+    <li><strong>Simple or Full</strong><span class="path">Account → Fields to fill in</span>. <b>Simple</b> shows only the key fields on each card. <b>Full</b> shows everything. Switching never deletes anything.</li>
+    <li><strong>Put it on your phone</strong>iPhone: open the app in Safari → Share → <i>Add to Home Screen</i>. Android: Chrome menu → <i>Install app</i>. It then opens like a normal app, and saved race plans work offline.</li>
+    <li><strong>Fill in My profile</strong><span class="path">Lab → My profile</span>: weight, sex and your heart-rate zones (type them in, or set them from a lab test). Every tool uses these numbers. Until you set them, the app uses example zones and tells you so.</li>
+    <li><strong>Bring in your training</strong><span class="path">Account → Connections</span> to link COROS (activities and sleep) or Withings (weight). Or import files: <span class="path">Training → ⋯ → Import activity files</span> (.fit, .tcx, .gpx, .csv).</li>
+  </ol>
+
+  <h2 id="nav">2. Find your way</h2>
+  <p>On a computer the menu is along the top. On a phone it's a tab bar at the bottom, within reach of your thumb:</p>
+  <div class="tabbar" aria-hidden="true"><span>Training</span><span>Races</span><span>Routes</span><span>Lab</span><span>Account</span></div>
+  <p>You only see the tools you chose. In most tools, extra actions are in the <b>⋯</b> menu at the top right.</p>
+  <div class="grid">
+    <div class="card"><h3>Training</h3><p>Your <b>Log</b> (sleep, training, food, other) and your <b>Plan</b> (sessions, season, library) share one calendar. The <b>Log / Plan</b> button switches between them.</p></div>
+    <div class="card"><h3>Races</h3><p>Race planner: pace and ETAs from a GPX, aid stations, physiology, gut-safe nutrition plan, packing list, PDF / CSV / watch GPX.</p></div>
+    <div class="card"><h3>Routes</h3><p>Draw mountain routes on the map. Snap to trails, see the profile, timing, daylight, weather and slope angle. Save, share and save the map offline.</p></div>
+    <div class="card"><h3>Lab</h3><p>Lab tests (zones, VT1/VT2, GAP), plus buttons for My profile, Goals, Blood tests, Gear, Injuries, Risk analysis, Segments, Summits and Share data.</p></div>
+    <div class="card"><h3>Team <span class="tag">optional</span></h3><p>For coaches: every athlete who sent you a coach link, on one page. Turn it on in <span class="path">Account → My tools</span>.</p></div>
+    <div class="card"><h3>Account</h3><p>Tools, Simple / Full, connections, reminders, sharing with a coach, the Claude connector, downloading your data.</p></div>
+  </div>
+
+  <h2 id="do">3. Everyday tasks</h2>
+  <details>
+    <summary>Log your day</summary>
+    <div><ul>
+      <li>In <span class="path">Training</span> tap the big <b>+</b> and choose <b>Sleep</b>, <b>Training</b>, <b>Food</b> or <b>Other</b>. The time is set to now.</li>
+      <li>To fill in an earlier day, tap the <b>+</b> on that day in the calendar.</li>
+      <li>The same + menu adds a supplement or medication, an injury, or a quick test (reaction, CMJ, balance…).</li>
+      <li>Tap any card to edit it. Food cards can be filled in with <b>Estimate with Claude</b> from a description or a photo. Photos are never saved.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>Add an activity from your watch</summary>
+    <div><ul>
+      <li>Connected watch: <span class="path">Training → ⋯ → Synchronize wearables</span> pulls in what's new. It also syncs every night by itself.</li>
+      <li>From a file: <span class="path">Training → ⋯ → Import activity files</span>. You can pick several at once. The app attaches each one to the right Training card.</li>
+      <li>Tap ↗ on a card to open the activity in the <b>Visualizer</b>: map, charts, zones, loads, and selecting part of it to save as a segment.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>See how your training is going</summary>
+    <div><ul>
+      <li>The <b>week column</b> next to the calendar shows time, km, m+, time in zones and your energy balance.</li>
+      <li><b>Summary</b> shows weeks side by side as charts (Sports, Intensity, Readiness and more), with your best efforts and performance curve below.</li>
+      <li><b>Search</b> finds any card by words, sport, terrain or focus. You can see the results as a list or on a map.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>Plan your training</summary>
+    <div><ul>
+      <li>In <span class="path">Training</span> tap <b>Plan</b>. Tap a day to add a training, food or other item. Drag a card to move it, and copy and paste a day or a whole week.</li>
+      <li><b>Season</b> sets races, periods and weekly goals. <b>Library</b> keeps sessions you reuse: drag them onto a day.</li>
+      <li>When you log a session, the app asks <i>Was this planned?</i> Your answer colours the plan card green, orange or red.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>Plan a race</summary>
+    <div><ul>
+      <li><span class="path">Races</span> → new race → import the course GPX. Then work through the steps in order: Race, Physiology, Profile, Caffeine, GI profile, Nutrition plan, Aid stations, Packing list, Totals.</li>
+      <li>A new race copies your numbers from My profile. Changing them in a race only changes that race.</li>
+      <li><b>Save</b>, then <b>⋯</b> to export a PDF, a CSV or a <b>GPX for your watch</b> with every intake as a waypoint. Saved plans open offline on race day.</li>
+      <li>Afterwards, <b>Post-race</b> compares the plan with what actually happened.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>Draw a route</summary>
+    <div><ul>
+      <li><span class="path">Routes</span>: tap the map to add points. <i>Follow trails</i> snaps the line to paths. You can also import a GPX.</li>
+      <li>The buttons on the side of the map open the panels: <b>Route</b> (save, share, export, offline map), <b>Plan</b> (pace, start time), <b>Marks</b>, <b>Area</b> (avalanche, weather, webcams) and <b>Profile</b>.</li>
+      <li>⛶ gives a full-screen map for use outdoors.</li>
+    </ul></div>
+  </details>
+  <details>
+    <summary>Tests, goals and health</summary>
+    <div><ul>
+      <li><span class="path">Lab</span> → add a test: Test 1 (cart + Tymewear), Test 1b (Tymewear) or Test 2 (GAP). Then <b>Use this test to set My profile</b> to update your zones.</li>
+      <li><b>Goals</b>, <b>Blood tests</b> (type them in, import a CSV, or read a PDF or photo with Claude), <b>Injuries</b>, <b>Gear</b> and <b>Risk and behavior analysis</b> are all buttons at the top of Lab.</li>
+      <li>Lab tests, blood tests, injuries, close calls, goals and My profile are private. Not even admins can see them.</li>
+    </ul></div>
+  </details>
+
+  <h2 id="share">4. Share and connect</h2>
+  <div class="grid">
+    <div class="card"><h3>Your coach</h3><p><span class="path">Account → Share with coach</span>: create a link and tick what it opens. Your coach doesn't need an account. Stop sharing at any time.</p></div>
+    <div class="card"><h3>Reminders</h3><p><span class="path">Account → Reminders and calendar</span>: a morning notice with today's plan, a nudge to log your sleep, and your plan in Apple or Google Calendar.</p></div>
+    <div class="card"><h3>Claude</h3><p><span class="path">Account → Claude connector</span>: add MTNATH to your own Claude and ask questions about all your data.</p></div>
+    <div class="card"><h3>Your data</h3><p><span class="path">Account → My data</span>: download everything as a ZIP or as spreadsheets, or delete your account.</p></div>
+  </div>
+
+  <p class="tip"><b>Tip:</b> start small. Log sleep and training for a couple of weeks with <i>Simple</i> fields, then add food, tests and the other tools as you need them. The more you log, the more the summary and loads tell you.</p>
+
+  <div class="next">
+    <p><b>Need the details?</b> Every field and calculation is in the instructions.</p>
+    <a class="btn primary" href="/instructions/">Read the instructions →</a>
+  </div>
+</main>
+
+<footer class="sitefoot"><div class="in">
+  <span>© 2026 MTNATH · Kilian Jornet</span>
+  <nav aria-label="Footer"><a href="/instructions/">Instructions</a><a href="/methods/">Methods</a><a href="/legal/#privacy">Privacy</a><a href="/legal/#terms">Terms</a></nav>
+</div></footer>
+</body>
+</html>
