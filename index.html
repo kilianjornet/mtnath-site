@@ -52,6 +52,166 @@
     <article class="tool"><span class="ico" aria-hidden="true">🔗</span><h3>Connections</h3><p>Wearables feed the log; connect your own Claude to ask questions across your data.</p></article>
   </div>
 
+  <h2 id="how-it-connects">How the tools connect</h2>
+  <p>Four <strong>central tools</strong> hold your work: the Training log, the Race planner, the Route planner and Team for coaches. The <strong>secondary tools</strong> feed them or analyse them. Lab tests set My profile, and My profile's zones, GAP, gut capacity and sweat rate feed the Race planner and the Training log. Each activity file becomes a Training log card, and the weekly summary turns the cards into loads per body system.</p>
+
+  <p class="flowlabel">Data in</p>
+  <ul class="chips datain">
+    <li><strong>Wearables</strong> activities, sleep, night HR / HRV, .fit files</li>
+    <li><strong>Measuring devices</strong> weight and fat %</li>
+    <li><strong>Activity files</strong> .fit .tcx .gpx .csv</li>
+    <li><strong>Recorder</strong> HR, power, footpod, CORE, VO2 Master, home trainer</li>
+    <li><strong>Lab files</strong> metabolic cart, Tymewear, lactate</li>
+    <li><strong>Phone tests</strong> CMJ, balance, foot reaction, tremor, reaction test</li>
+    <li><strong>You</strong> typed cards, voice DATA, food photos, blood reports</li>
+    <li><strong>Open data</strong> weather, OpenStreetMap, terrain, avalanche</li>
+  </ul>
+  <p class="flowdown" aria-hidden="true">↓ sync · import · record</p>
+
+  <div class="hubs">
+    <article class="hub">
+      <p class="role">Central tool</p>
+      <h3>📓 Training log</h3>
+      <p>Sleep, Training, Food and Other cards with their DATA entries.</p>
+      <dl>
+        <dt>Fed by</dt>
+        <dd><span>Visualizer: one card per activity</span><span>My profile: zones, BMR</span><span>Training plan: done / partly / skipped</span><span>Injuries 🩹</span><span>Supplements 💊</span><span>Blood tests 🩸</span><span>Close calls</span><span>Gear</span><span>Phone tests</span></dd>
+        <dt>Analysed by</dt>
+        <dd><span>Weekly summary and loads</span><span>Performance curve</span><span>Compare, Segments, Summits</span></dd>
+      </dl>
+    </article>
+    <article class="hub">
+      <p class="role">Central tool</p>
+      <h3>🏁 Race planner</h3>
+      <p>Pacing, weather, GI and fuel plan, packing list and the race as run.</p>
+      <dl>
+        <dt>Fed by</dt>
+        <dd><span>My profile ← Lab tests: zones, VT1 / VT2, own GAP, gut capacity, sweat rate</span><span>Route planner: the course</span><span>Product library</span></dd>
+        <dt>Analysed by</dt>
+        <dd><span>Post-race: the race card from the Training log against the plan</span></dd>
+      </dl>
+    </article>
+    <article class="hub">
+      <p class="role">Central tool</p>
+      <h3>🗺️ Route planner</h3>
+      <p>Map, GPX, elevation profile with timing, weather, slope and an offline map.</p>
+      <dl>
+        <dt>Fed by</dt>
+        <dd><span>Open data: maps, trails, weather, avalanche, terrain</span><span>My profile: weight, pack</span></dd>
+        <dt>Feeds</dt>
+        <dd><span>Race planner</span></dd>
+      </dl>
+    </article>
+    <article class="hub">
+      <p class="role">Central tool</p>
+      <h3>👥 Team</h3>
+      <p>For coaches: several athletes at once, through the coach links they send.</p>
+      <dl>
+        <dt>Reads</dt>
+        <dd><span>Training log and plan</span><span>Loads and readiness</span><span>Injuries and sickness</span><span>Goals and races</span></dd>
+        <dt>Sends</dt>
+        <dd><span>Sessions to athletes' plans and libraries</span></dd>
+      </dl>
+    </article>
+  </div>
+
+  <h3 class="sub">What each tool does, and who can see it</h3>
+  <p class="small"><strong>Shows</strong>: stores and displays what you log. <strong>Acts</strong>: merges, links or moves data. <strong>Computes</strong>: works numbers out from your data. Central tools are highlighted. Scroll the table sideways on a phone.</p>
+  <div class="tw">
+    <table class="tooltable">
+      <thead><tr><th>Tool</th><th>What it does</th><th>You: see and analyse</th><th>You: download</th><th>Coach link (scope)</th><th>Researcher link</th><th>Public link</th></tr></thead>
+      <tbody>
+        <tr class="central"><th scope="row">Training log + DATA</th><td><b>Acts:</b> syncs device and manual data into cards, links each activity to its card, moves readings to the right session; <b>computes</b> energy balance and water per day; estimates food with Claude</td><td>calendar, search, map, energy, DATA lanes</td><td>training-log.csv, full ZIP</td><td>see (Training)</td><td>yes, race or period window</td><td>—</td></tr>
+        <tr class="central"><th scope="row">Race planner</th><td><b>Computes:</b> GAP pacing and ETAs, weather, energy and carb burn, GI distress risk, gut-safe nutrition plan (with water and osmolality), fat suggestions, hydration, body at the finish; replays the race as run against the plan</td><td>plan, GI, fuel, post-race</td><td>PDF, CSV, GPX for watch</td><td>edit (Races)</td><td>race plan, if ticked</td><td>read-only race link</td></tr>
+        <tr class="central"><th scope="row">Route planner</th><td><b>Computes:</b> snaps the route to trails, elevation, GAP timing, sun and dark stretches, weather and avalanche forecast along the route, calories, slope classes; saves the map offline</td><td>profile, timing, weather, slope</td><td>GPX, offline map</td><td>—</td><td>—</td><td>read-only route link</td></tr>
+        <tr class="central"><th scope="row">Team (coach page)</th><td><b>Computes:</b> each athlete's last 7 days vs plan, readiness trends, load ratio; <b>acts:</b> sends sessions to athletes' plans or libraries</td><td>now, season and library across athletes</td><td>team_athletes.json in the full ZIP</td><td>uses athletes' coach links</td><td>—</td><td>—</td></tr>
+        <tr><th scope="row">Visualizer</th><td><b>Acts:</b> merges overlapping files into one 1 s timeline, skips files already imported, names activities; <b>computes</b> GAP, time in zones, uphill / downhill / stopped, drift, decoupling, repetitions, terrain suggestions, loads per session</td><td>graphs, map, zones, GAP, terrain, reps, drift</td><td>GPX, .fit, original files</td><td>see (Training)</td><td>1 s CSV + originals</td><td>—</td></tr>
+        <tr><th scope="row">Weekly summary and loads</th><td><b>Computes:</b> weekly totals, time in zones, 6 loads (NM, metabolic, heat, O2, renal, cognitive), acute : chronic ratio, response markers, adaptation arrows</td><td>6 views, loads, adaptation arrows</td><td>—</td><td>see (Training)</td><td>weekly_loads.csv</td><td>—</td></tr>
+        <tr><th scope="row">Phone tests</th><td><b>Computes:</b> jump height, sway, reaction times, tremor from the phone's sensors; <b>acts:</b> saves the result on the right card</td><td>CMJ, balance, foot reaction, tremor, reaction test: results on log cards; Summary → Tests (morning, session drop)</td><td>each recording (JSON); results in training-log.csv</td><td>see (Training)</td><td>session_data.csv</td><td>—</td></tr>
+        <tr><th scope="row">Performance curve</th><td><b>Computes:</b> cleans the data, best averages per duration, best efforts, drift; leaves out impossible activities (car, lift)</td><td>curves, best efforts, drift</td><td>—</td><td>see (Training)</td><td>—</td><td>—</td></tr>
+        <tr><th scope="row">Compare, Segments, Summits</th><td><b>Computes:</b> lines activities up, finds the same part of a route, every segment pass and summit visit (new imports too), marks lifts</td><td>overlays, segment times, summit visits</td><td>in the full ZIP</td><td>Compare: edit; Segments &amp; summits: see</td><td>—</td><td>—</td></tr>
+        <tr><th scope="row">Training plan and season</th><td><b>Acts:</b> matches log cards to plan items (done / partly / skipped), opens a plan item as a log card; <b>computes</b> weeks to race, goals vs planned, calories from zones</td><td>plan vs log, season, library</td><td>.ics calendar feed</td><td>edit (Training)</td><td>—</td><td>calendar address</td></tr>
+        <tr><th scope="row">Goals</th><td><b>Shows:</b> stores goals and results; puts them on the plan</td><td>on the plan with races</td><td>goals.json</td><td>see (Training)</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">Lab tests</th><td><b>Computes:</b> reads cart and Tymewear files, VT1 / VT2, zones, kcal and carbs / fat per zone (or from the energy model), own GAP fit</td><td>zones, thresholds, GAP, energy model</td><td>tests.csv</td><td>see, no raw files (Lab tests)</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">My profile</th><td><b>Computes:</b> gut-capacity recommendation from long sessions and races; holds the numbers every tool uses</td><td>zones, gut-capacity advice</td><td>profile.json</td><td>see (My profile)</td><td>profile.json</td><td>—</td></tr>
+        <tr><th scope="row">Blood tests</th><td><b>Acts:</b> reads lab PDFs and photos with Claude, converts units, flags low / high</td><td>table, trend per marker</td><td>blood-tests.csv, kept originals</td><td>see, no originals (Blood tests)</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">Injuries</th><td><b>Shows:</b> logs injuries and daily pain; marks injury weeks in the summary</td><td>time line, pain curve</td><td>injuries.json</td><td>see (Injuries)</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">Supplements and meds</th><td><b>Shows:</b> logs doses; counts daily ones as taken every day</td><td>daily list, doses per day</td><td>supplements.json</td><td>see, only if ticked</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">Close calls</th><td><b>Shows:</b> logs situations and lessons; a CloseCall card adds to cognitive load</td><td>situations, lessons</td><td>close_calls.json</td><td>see (Risk)</td><td>if ticked</td><td>—</td></tr>
+        <tr><th scope="row">Gear</th><td><b>Computes:</b> km and m+ per item from Training cards</td><td>km and m+ per item</td><td>gear.json</td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub">Body systems the app computes</h3>
+  <p>For each body system the app records signals, works out a <strong>load</strong> (what a session or week asked of that system) and tracks <strong>response markers</strong> (how the body answers). A load going up while its markers hold or improve means adapting; markers getting worse mean reactive. The load constants are starting estimates, not yet calibrated.</p>
+  <div class="systems">
+    <article class="system">
+      <h4>Metabolic</h4>
+      <dl>
+        <dt>Recorded</dt><dd>heart rate, power, GAP and pace, RPE; lab tests (VO2, RER, lactate); lactate, glucose, ketones; food (kcal, carbs, fat, protein); BMR</dd>
+        <dt>Load</dt><dd><b>Met. Load</b>: minutes in Z1–Z5 × 1–5; carbs and fat burned per zone; energy balance (eaten − burned − BMR)</dd>
+        <dt>Response</dt><dd>HR at the same output (Z2 GAP or 65 % FTP), decoupling, drift; also HRV, resting HR, energy</dd>
+        <dt>Where</dt><dd>Visualizer, Summary (Load, Response), Lab tests, Race planner</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Neuromuscular</h4>
+      <dl>
+        <dt>Recorded</dt><dd>speed, slope, descent (D−), cadence, terrain and terrain parts, body weight + weight carried; muscle freshness; CMJ; gym exercises</dd>
+        <dt>Load</dt><dd><b>NM Load</b>: impact km (by slope, speed, gait, terrain) + metres descended / 100; eccentric work (kJ)</dd>
+        <dt>Response</dt><dd>muscle freshness, morning CMJ, CMJ drop after a session, balance sway</dd>
+        <dt>Where</dt><dd>Visualizer totals, Summary (Load, Response, Tests)</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Oxygen / altitude</h4>
+      <dl>
+        <dt>Recorded</dt><dd>altitude over time (activities, sleeping high, hypoxic tent); SpO2 readings; My profile's SpO2 table; ventilation (VO2 Master, Tymewear)</dd>
+        <dt>Load</dt><dd><b>O2 Load</b>: hours × (98 − SpO2), active (training) and passive (sleeping high); km·h above 1000 m</dd>
+        <dt>Response</dt><dd>resting SpO2 at 2500 m, HR at the same output high, morning SpO2</dd>
+        <dt>Where</dt><dd>Visualizer, Summary (Load, Response), Race planner SpO2</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Heat / temperature</h4>
+      <dl>
+        <dt>Recorded</dt><dd>core and skin temperature (CORE), heat strain; air temperature + humidity; sauna, steam, hot bath, heat room; weather at the end of the activity; weights before / after</dd>
+        <dt>Load</dt><dd><b>Heat Load</b>: heat-minutes (≈ minutes with the core at 39 °C), from core temperature, else WBGT × intensity</dd>
+        <dt>Response</dt><dd>core rise at WBGT 28 °C, HR at the same output in the heat, sweat rate in the heat, highest core</dd>
+        <dt>Where</dt><dd>Visualizer, Summary (Load, Response), Race planner core and hydration</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Renal / hydration</h4>
+      <dl>
+        <dt>Recorded</dt><dd>water drunk, water in food, weights before / after, urine colour, poop and pee, sweat rate from My profile, temperature</dd>
+        <dt>Load</dt><dd><b>Water balance</b> per day (drunk + food water − sweat − 1.5 L); urine score; weight change in %</dd>
+        <dt>Response</dt><dd>renal risk days (high NM or heat load with ≤ −1 L, or urine ≥ 6); weight loss above 4 % in red</dd>
+        <dt>Where</dt><dd>Summary rows, DATA weight change, Race planner hydration</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Gut / GI</h4>
+      <dl>
+        <dt>Recorded</dt><dd>carbs eaten in long sessions, intakes (product, water), GI discomfort 1–3, nausea / diarrhea / cramping, GI symptoms in a race; products' osmolality and fructose</dd>
+        <dt>Load</dt><dd><b>Gut load</b>: carbs vs gut capacity, lowered by intensity, core temperature, SpO2 and descents; stomach osmolality</dd>
+        <dt>Response</dt><dd>recommended gut capacity from long sessions and races; post-race findings (GI trouble, gut load before it)</dd>
+        <dt>Where</dt><dd>My profile (gut box), Race planner GI pages, Post-race</dd>
+      </dl>
+    </article>
+    <article class="system">
+      <h4>Cognitive</h4>
+      <dl>
+        <dt>Recorded</dt><dd>dark and night (sun position), demanding terrain, above 3000 m, solo, CloseCall, mentally demanding; mental fatigue, stress, reaction test, sleep</dd>
+        <dt>Load</dt><dd><b>Cognitive Load</b>: demand points × hours</dd>
+        <dt>Response</dt><dd>mental fatigue, reaction time, lapses per minute</dd>
+        <dt>Where</dt><dd>Visualizer, Summary (Load, Response, Tests), Close calls</dd>
+      </dl>
+    </article>
+  </div>
+  <p class="note">Recorded for every system as context: sleep, HRV and resting HR (morning and night), energy, motivation, stress (Summary → Readiness); injuries, blood markers, supplements, menstrual cycle. Each system's load is set against the 4 weeks before (acute : chronic ratio, red above 1.5) and turned into an adaptation arrow.</p>
+
   <h2>Learn more</h2>
   <div class="split">
     <div class="panel">

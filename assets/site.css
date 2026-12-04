@@ -55,6 +55,36 @@ li { margin-bottom: 6px; }
 .panel h3 { margin-top: 0; }
 .panel p:last-child { margin-bottom: 0; }
 
+/* ---- Home: how the tools connect ---- */
+.flowlabel { font: 600 13px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 24px 0 10px; }
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font-size: 14px; color: var(--muted); }
+.chips li strong { color: var(--ink); margin-right: 4px; }
+.flowdown { text-align: center; color: var(--muted); font-size: 14px; letter-spacing: .04em; margin: 14px 0; }
+.hubs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (max-width: 700px) { .hubs { grid-template-columns: 1fr; } }
+.hub { background: var(--paper); border: 2px solid var(--green); border-radius: 12px; padding: 18px 20px; }
+.hub .role { font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin: 0 0 8px; }
+.hub h3 { margin: 0 0 6px; font-size: 19px; }
+.hub > p { color: var(--muted); font-size: 15px; }
+.hub dl { margin: 0; }
+.hub dt { font-size: 13px; font-weight: 700; color: var(--muted); margin: 12px 0 6px; }
+.hub dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.hub dd span { background: var(--green-soft); border-radius: 6px; padding: 3px 9px; font-size: 14px; }
+h3.sub { font: 600 22px/1.2 var(--display); letter-spacing: .5px; color: var(--ink); margin: 44px 0 10px; }
+.small { font-size: 15px; color: var(--muted); }
+.tooltable { min-width: 1180px; font-size: 14px; }
+.tooltable th[scope="row"] { background: var(--paper); font-weight: 700; white-space: nowrap; position: sticky; left: 0; border-right: 1px solid var(--line); }
+.tooltable thead th { white-space: nowrap; }
+.tooltable td:nth-child(2) { min-width: 320px; }
+.tooltable tr.central th[scope="row"] { background: var(--green-soft); color: var(--green); }
+.systems { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.system { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.system h4 { font: 600 19px/1.2 var(--display); letter-spacing: .5px; color: var(--accent); margin: 0 0 8px; }
+.system dl { margin: 0; font-size: 14px; }
+.system dt { font-weight: 700; margin-top: 10px; }
+.system dd { margin: 2px 0 0; color: var(--muted); }
+
 /* ---- Legal / text pages ---- */
 .toc { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 28px 0 8px; font-size: 15px; }
 .toc ol { margin: 0; }
