@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>MTNATH · 入门指南</title>
+<meta content="10 分钟上手 MTNATH：第一步、如何在应用中找到所需功能，以及日常操作。" name="description"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+
+
+<link href="/assets/site.css" rel="stylesheet"/>
+<link href="/assets/sitebar.css" rel="stylesheet"/>
+<style>
+/* Start guide — uses the site's palette (site.css variables), light and dark. */
+.sg .toc { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 8px 0 0; }
+.sg .toc li { margin: 0; }
+.sg .toc a { display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); text-decoration: none; font-size: 14px; color: var(--ink); }
+.sg .toc a:hover { border-color: var(--green); color: var(--green); }
+.sg ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+.sg ol.steps > li { counter-increment: s; position: relative; padding: 0 0 20px 50px; margin: 0; }
+.sg ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--green); color: var(--paper); font: 600 16px/34px var(--display); text-align: center; }
+.sg ol.steps > li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 38px; bottom: 4px; width: 2px; background: var(--line); }
+.sg ol.steps strong { display: block; margin-bottom: 2px; }
+.sg .path { display: inline-block; font-size: 14px; font-weight: 700; background: var(--green-soft); color: var(--green); padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+.sg .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.sg .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.sg .card h3 { margin: 0 0 6px; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+.sg .card p { margin: 0; color: var(--muted); font-size: 15px; }
+.sg .tag { font-size: 12px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
+.sg .tabbar { display: flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 6px 0 16px; background: var(--paper); font-size: 13px; text-align: center; max-width: 520px; }
+.sg .tabbar span { flex: 1; padding: 10px 2px; border-right: 1px solid var(--line); color: var(--muted); }
+.sg .tabbar span:last-child { border-right: 0; }
+.sg .tabbar span:first-child { color: var(--green); font-weight: 700; background: var(--green-soft); }
+.sg details { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px; }
+.sg summary { cursor: pointer; padding: 14px 18px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.sg summary::-webkit-details-marker { display: none; }
+.sg summary::after { content: "+"; color: var(--green); font-size: 22px; line-height: 1; }
+.sg details[open] summary::after { content: "–"; }
+.sg details > div { padding: 0 18px 14px; }
+.sg details ul { margin: 0; }
+.sg .tip { background: var(--green-soft); border-left: 4px solid var(--green); border-radius: 10px; padding: 14px 18px; margin: 28px 0 0; }
+.sg .next { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-top: 40px; }
+.sg .next p { margin: 0; }
+</style>
+<link href="https://mtnath.com/start/" hreflang="en" rel="alternate"/><link href="https://mtnath.com/zh/start/" hreflang="zh-Hans" rel="alternate"/><link href="https://mtnath.com/start/" hreflang="x-default" rel="alternate"/>
+<link href="/assets/i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="sitebar"><div class="in">
+<a class="logo" href="/zh/">MTNATH</a>
+<nav aria-label="网站"><a href="/zh/">首页</a><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/">法律信息</a></nav>
+<a class="lang" href="/start/" hreflang="en" lang="en">English</a><a class="cta" href="https://app.mtnath.com">打开应用</a>
+</div></header><div class="i18n-note"><div class="in">本页为英文原文的中文译本。MTNATH 应用目前只有英文界面，因此文中的按钮和菜单名称保留英文。</div></div>
+<main class="page narrow sg">
+<header class="pagehead">
+<p class="kicker">入门指南</p>
+<h1>10 分钟上手</h1>
+<p class="lede">第一步、如何找到所需功能，以及日常操作。每个字段和计算方法都在<a href="/zh/instructions/">使用说明</a>中有详细解释。</p>
+<ul class="toc">
+<li><a href="#first">第一步</a></li>
+<li><a href="#nav">找到所需功能</a></li>
+<li><a href="#do">日常操作</a></li>
+<li><a href="#share">分享与连接</a></li>
+</ul>
+</header>
+<h2 id="first">1. 第一步</h2>
+<ol class="steps">
+<li><strong>登录</strong>打开 <a href="https://app.mtnath.com">app.mtnath.com</a>，用邮箱、Google 或 Apple 账号登录。使用邮箱时，你会收到一个链接和一个 6 位验证码：如果链接在错误的浏览器中打开，就改为输入验证码。</li>
+<li><strong>选择工具</strong>首次访问时，应用会打开 <span class="path">Account</span>。在 <span class="path">My tools</span> 中选择要显示在菜单里的工具，并在 <span class="path">Open the app on</span> 中选择应用打开时显示哪个工具。这些设置可以随时更改。</li>
+<li><strong>简洁或完整</strong><span class="path">Account → Fields to fill in</span>。<b>Simple</b> 只在每张卡片上显示关键字段。<b>Full</b> 显示全部字段。切换不会删除任何内容。</li>
+<li><strong>放到手机上</strong>iPhone：在 Safari 中打开应用 → 分享 → <i>添加到主屏幕</i>。Android：Chrome 菜单 → <i>安装应用</i>。之后它会像普通应用一样打开，保存的比赛计划可以离线使用。</li>
+<li><strong>填写“我的档案”</strong><span class="path">Lab → My profile</span>：体重、性别和你的心率区间（手动输入，或根据实验室测试设置）。每个工具都会用到这些数值。在你设置之前，应用会使用示例区间并提示你。</li>
+<li><strong>导入你的训练</strong>在 <span class="path">Account → Connections</span> 中连接 COROS（活动和睡眠）或 Withings（体重）。也可以导入文件：<span class="path">Training → ⋯ → Import activity files</span>（.fit、.tcx、.gpx、.csv）。</li>
+</ol>
+<h2 id="nav">2. 找到所需功能</h2>
+<p>在电脑上，菜单位于顶部。在手机上，菜单是底部的标签栏，拇指就能够到：</p>
+<div aria-hidden="true" class="tabbar"><span>Training</span><span>Races</span><span>Routes</span><span>Lab</span><span>Account</span></div>
+<p>你只会看到自己选择的工具。在大多数工具中，更多操作位于右上角的 <b>⋯</b> 菜单里。</p>
+<div class="grid">
+<div class="card"><h3>Training（训练）</h3><p>你的 <b>Log</b>（睡眠、训练、饮食、其他）和 <b>Plan</b>（训练课、赛季、训练库）共用一个日历。<b>Log / Plan</b> 按钮用于在两者之间切换。</p></div>
+<div class="card"><h3>Races（比赛）</h3><p>比赛规划器：根据 GPX 计算配速和预计到达时间、补给站、生理参数、肠道安全的营养计划、装备清单，以及 PDF / CSV / 手表 GPX。</p></div>
+<div class="card"><h3>Routes（路线）</h3><p>在地图上绘制山地路线。吸附到步道，查看剖面图、用时、日照、天气和坡度角。可保存、分享，并离线保存地图。</p></div>
+<div class="card"><h3>实验室</h3><p>实验室测试（心率区间、VT1/VT2、GAP），以及 My profile、Goals、Blood tests、Gear、Injuries、Risk analysis、Segments、Summits 和 Share data 等按钮。</p></div>
+<div class="card"><h3>Team（团队）<span class="tag">可选</span></h3><p>面向教练：所有向你发送了教练链接的运动员都显示在一个页面上。在 <span class="path">Account → My tools</span> 中开启。</p></div>
+<div class="card"><h3>Account（账户）</h3><p>工具、简洁 / 完整模式、连接、提醒、与教练共享、Claude 连接器、下载你的数据。</p></div>
+</div>
+<h2 id="do">3. 日常操作</h2>
+<details>
+<summary>记录你的一天</summary>
+<div><ul>
+<li>在 <span class="path">Training</span> 中点大大的 <b>+</b>，选择 <b>Sleep</b>、<b>Training</b>、<b>Food</b> 或 <b>Other</b>。时间默认为当前时间。</li>
+<li>要补记之前某一天，点日历中那一天的 <b>+</b>。</li>
+<li>同一个 + 菜单还可以添加补剂或药物、伤病，或一项快速测试（反应、CMJ、平衡……）。</li>
+<li>点任意卡片即可编辑。饮食卡片可以用 <b>Estimate with Claude</b> 根据文字描述或照片填写。照片永远不会被保存。</li>
+</ul></div>
+</details>
+<details>
+<summary>从手表添加活动</summary>
+<div><ul>
+<li>已连接的手表：<span class="path">Training → ⋯ → Synchronize wearables</span> 会导入新的内容。它每晚也会自动同步。</li>
+<li>从文件导入：<span class="path">Training → ⋯ → Import activity files</span>。可以一次选择多个文件。应用会把每个文件关联到正确的训练卡片。</li>
+<li>点卡片上的 ↗，即可在 <b>Visualizer</b> 中打开活动：地图、图表、区间、负荷，还可以选取其中一段保存为路段。</li>
+</ul></div>
+</details>
+<details>
+<summary>查看训练进展</summary>
+<div><ul>
+<li>日历旁的<b>周列</b>显示时间、公里数、累计爬升、各区间用时和你的能量平衡。</li>
+<li><b>Summary</b> 以图表形式并排显示各周（Sports、Intensity、Readiness 等），下方是你的最佳成绩和表现曲线。</li>
+<li><b>Search</b> 可按文字、运动项目、地形或重点查找任意卡片。结果可以显示为列表或地图。</li>
+</ul></div>
+</details>
+<details>
+<summary>规划你的训练</summary>
+<div><ul>
+<li>在 <span class="path">Training</span> 中点 <b>Plan</b>。点某一天可添加训练、饮食或其他项目。拖动卡片即可移动，还可以复制粘贴一天或一整周。</li>
+<li><b>Season</b> 用于设置比赛、周期和每周目标。<b>Library</b> 保存你会重复使用的训练课：把它们拖到某一天即可。</li>
+<li>当你记录一次训练时，应用会问 <i>Was this planned?</i>（这是计划中的吗？）你的回答会把计划卡片标为绿色、橙色或红色。</li>
+</ul></div>
+</details>
+<details>
+<summary>规划一场比赛</summary>
+<div><ul>
+<li><span class="path">Races</span> → 新建比赛 → 导入赛道 GPX。然后按顺序完成各步骤：Race、Physiology、Profile、Caffeine、GI profile、Nutrition plan、Aid stations、Packing list、Totals。</li>
+<li>新建比赛时会复制“我的档案”中的数值。在某场比赛中修改这些数值，只会影响这场比赛。</li>
+<li>点 <b>Save</b>，再点 <b>⋯</b> 导出 PDF、CSV，或一个<b>用于手表的 GPX</b>，其中每次补给都是一个航点。保存的计划在比赛当天可以离线打开。</li>
+<li>赛后，<b>Post-race</b> 会把计划与实际情况进行对比。</li>
+</ul></div>
+</details>
+<details>
+<summary>绘制路线</summary>
+<div><ul>
+<li><span class="path">Routes</span>：点地图添加点位。<i>Follow trails</i> 会把线路吸附到小路上。也可以导入 GPX。</li>
+<li>地图侧边的按钮可打开各个面板：<b>Route</b>（保存、分享、导出、离线地图）、<b>Plan</b>（配速、出发时间）、<b>Marks</b>、<b>Area</b>（雪崩、天气、网络摄像头）和 <b>Profile</b>。</li>
+<li>⛶ 可切换为全屏地图，适合户外使用。</li>
+</ul></div>
+</details>
+<details>
+<summary>测试、目标与健康</summary>
+<div><ul>
+<li><span class="path">Lab</span> → 添加测试：Test 1（代谢车 + Tymewear）、Test 1b（Tymewear）或 Test 2（GAP）。然后点 <b>Use this test to set My profile</b> 更新你的心率区间。</li>
+<li><b>Goals</b>、<b>Blood tests</b>（手动输入、导入 CSV，或用 Claude 读取 PDF 或照片）、<b>Injuries</b>、<b>Gear</b> 和 <b>Risk and behavior analysis</b> 都是 Lab 顶部的按钮。</li>
+<li>实验室测试、血液检测、伤病、险情、目标和“我的档案”都是私密的。连管理员也看不到。</li>
+</ul></div>
+</details>
+<h2 id="share">4. 分享与连接</h2>
+<div class="grid">
+<div class="card"><h3>你的教练</h3><p><span class="path">Account → Share with coach</span>：创建一个链接，并勾选它能打开的内容。你的教练不需要注册账户。可以随时停止分享。</p></div>
+<div class="card"><h3>提醒</h3><p><span class="path">Account → Reminders and calendar</span>：早晨推送当天计划、提醒你记录睡眠，并把你的计划同步到 Apple 或 Google 日历。</p></div>
+<div class="card"><h3>Claude</h3><p><span class="path">Account → Claude connector</span>：把 MTNATH 添加到你自己的 Claude 中，针对你的全部数据提问。</p></div>
+<div class="card"><h3>你的数据</h3><p><span class="path">Account → My data</span>：把所有数据下载为 ZIP 或电子表格，或删除你的账户。</p></div>
+</div>
+<p class="tip"><b>建议：</b>从小处开始。先用 <i>Simple</i> 字段记录几周的睡眠和训练，然后根据需要再加入饮食、测试和其他工具。记录得越多，汇总和负荷能告诉你的就越多。</p>
+<div class="next">
+<p><b>需要了解细节？</b>每个字段和计算方法都在使用说明中。</p>
+<a class="btn primary" href="/zh/instructions/">阅读使用说明 →</a>
+</div>
+</main>
+<footer class="sitefoot"><div class="in">
+<span>© 2026 MTNATH · Kilian Jornet</span>
+<nav aria-label="页脚"><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/#privacy">隐私</a><a href="/zh/legal/#terms">条款</a></nav>
+</div></footer>
+</body>
+</html>

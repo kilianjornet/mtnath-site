@@ -13,6 +13,8 @@
 .sitebar nav a { color: var(--sb-muted); text-decoration: none; padding: 4px 0; margin: 0; border: 0; border-bottom: 2px solid transparent; font-size: 15px; display: inline; }
 .sitebar nav a:hover, .sitebar nav a[aria-current] { color: var(--sb-ink); border-bottom-color: var(--sb-green); }
 .sitebar .cta { background: var(--sb-green); color: var(--sb-btn-ink); text-decoration: none; font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 8px; }
+.sitebar .lang { color: var(--sb-muted); text-decoration: none; font-size: 14px; padding: 6px 10px; border: 1px solid var(--sb-line); border-radius: 8px; }
+.sitebar .lang:hover { color: var(--sb-ink); border-color: var(--sb-green); }
 .sitebar a:focus-visible { outline: 2px solid var(--sb-green); outline-offset: 2px; }
 @media (max-width: 640px) {
   .sitebar .in { padding: 10px 16px; }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>MTNATH · 工具导览</title>
+<meta content="在注册账户前先看看 MTNATH 的每个工具：应用在手机和电脑上的真实界面，填入了一位示例运动员的数据。" name="description"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+
+
+<link href="/assets/sitebar.css" rel="stylesheet"/>
+<style>
+/* VOICE everyday product tour, calm and exact
+   IDEA a guided walk through the app, tool by tool, like a trail guide's stages
+   PICTURE the real screens, phone and computer side by side, each scrollable inside its frame
+   COLOUR the app's own green #1f6f4a as the top field, white ground, near-black ink, pale green tint for frames
+   TYPE Outfit 600 + Inter
+   LAYOUT green band with title, intro and tool chips; then one section per tool, each screen = caption over phone + computer; phone: one device at a time */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101512);--ink:light-dark(#16201b,#e7ede9);--muted:light-dark(#55625b,#a2ada7);--line:light-dark(#dde5e0,#2a332e);--tint:light-dark(#eef4f0,#18201c);--green:#1f6f4a;--green2:light-dark(#1f6f4a,#5fc596)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--green);color:#fff;padding-top:clamp(32px,5vw,64px)}
+.top h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+.top p{max-width:64ch;margin:14px 0 0;color:#e4f2ea;font-size:17px}
+.note{font-size:14px;color:#cfe6d9;margin-top:10px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;align-items:center}
+.chip{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;white-space:nowrap}
+.chip:hover,.chip:focus-visible{background:rgba(255,255,255,.14)}
+.chip b{font-weight:600;opacity:.75;margin-left:4px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.seg button{font:500 14px Inter,sans-serif;border:0;background:none;color:var(--ink);padding:9px 16px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.view{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.view .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.view span{color:var(--muted);font-size:14px}
+.tool{border-bottom:1px solid var(--line)}
+.tool>.wrap>h2{font-size:clamp(28px,3.4vw,38px);color:var(--green2);font-weight:600}
+.tool>.wrap>p.lead{color:var(--muted);margin:6px 0 0;max-width:70ch}
+.shot{margin-top:32px}
+.shot h3{font-size:22px;font-weight:600}
+.shot p{margin:6px 0 14px;max-width:72ch}
+.pair{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start}
+.frame{background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.frame .lab{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.frame .lab a{color:var(--green2)}
+.scr{height:560px;overflow-y:auto;border-radius:8px;background:#fff;border:1px solid var(--line);overscroll-behavior:contain}
+.phone .scr{border-radius:18px}
+.scr img{display:block;width:100%;height:auto}
+.only-phone .desk{display:none}.only-phone .pair{grid-template-columns:minmax(0,300px)}
+.only-desk .phone{display:none}.only-desk .pair{grid-template-columns:minmax(0,1fr)}
+.only-desk .scr{height:640px}
+footer.band{color:var(--muted);font-size:14px}
+.sitefoot{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.sitefoot .in{max-width:1240px;margin:0 auto;padding:24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 18px}.sitefoot a{color:var(--muted)}
+@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)!important}.phone{max-width:340px}.scr{height:520px}}
+</style>
+<link href="https://mtnath.com/tour/" hreflang="en" rel="alternate"/><link href="https://mtnath.com/zh/tour/" hreflang="zh-Hans" rel="alternate"/><link href="https://mtnath.com/tour/" hreflang="x-default" rel="alternate"/>
+<link href="/assets/i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="sitebar"><div class="in">
+<a class="logo" href="/zh/">MTNATH</a>
+<nav aria-label="网站"><a href="/zh/">首页</a><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/">法律信息</a></nav>
+<a class="lang" href="/tour/" hreflang="en" lang="en">English</a><a class="cta" href="https://app.mtnath.com">打开应用</a>
+</div></header><div class="i18n-note"><div class="in">本页为英文原文的中文译本。MTNATH 应用目前只有英文界面，因此文中的按钮和菜单名称保留英文。</div></div>
+<header class="band top"><div class="wrap">
+<h1>MTNATH 工具导览</h1>
+<p>比赛规划、路线、实验室测试和训练日志集于一个应用。这些是应用在手机和电脑上的真实界面，填入了一位虚构运动员 Alex Demo 的数据，让你在注册账户前就能看到每个工具。</p>
+<p class="note">仅为示例数据。在每个界面内滚动即可看到全部内容。地图只显示路线，不显示地图底图。</p>
+<nav aria-label="工具" class="bar" id="nav"></nav>
+</div></header>
+<div class="view"><div class="wrap">
+<div aria-label="显示" class="seg" role="group">
+<button data-v="both" id="v-both" type="button">手机和电脑</button><button data-v="phone" id="v-phone" type="button">手机</button><button data-v="desk" id="v-desk" type="button">电脑</button>
+</div>
+<span id="count"></span>
+</div></div>
+<main id="main"></main>
+<footer class="band"><div class="wrap">由应用自带的导览脚本（npm run tour）根据 2026 年 12 月 2 日的代码生成。这些界面上的每个数字都是应用根据示例运动员的数据计算出来的。<a href="https://app.mtnath.com" style="color:var(--green2)">打开应用 →</a></div></footer>
+<footer class="sitefoot"><div class="in">
+<span>© 2026 MTNATH · Kilian Jornet</span>
+<nav aria-label="页脚"><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/#privacy">隐私</a><a href="/zh/legal/#terms">条款</a></nav>
+</div></footer>
+<script>
+{
+const SHOTS = [{"tool": "训练日志", "title": "一周", "caption": "按天显示睡眠、训练和饮食卡片；周列汇总时间、公里数、累计爬升、各区间用时、海拔、热负荷和能量平衡。点 + 记录，点卡片打开。", "id": "training-1-week"}, {"tool": "训练日志", "title": "一个月", "caption": "同一个日历按月显示：每张训练卡片按运动项目着色，并用色带标出训练重点。", "id": "training-2-month"}, {"tool": "训练日志", "title": "一张训练卡片", "caption": "每次训练一张卡片：运动项目、地形、重点、时间、距离、累计爬升、感受和 RPE、环境、饮食，以及 DATA 记录（乳酸、SpO2、体重……）。导入的手表文件会自动填写。", "id": "training-3-card"}, {"tool": "训练日志", "title": "搜索", "caption": "把整个日志显示为列表：搜索任意词语，按卡片类型、运动项目、地形和重点筛选。", "id": "training-8-search"}, {"tool": "每周汇总", "title": "运动项目", "caption": "逐周显示每个运动项目的训练时间，包括跑步公里数和爬升，下方还有睡眠、精力、恢复程度、情绪、HRV 和体重等行。", "id": "training-4-summary"}, {"tool": "每周汇总", "title": "强度", "caption": "同样的几周，按心率区间 Z1–Z5 的用时显示，数据来自活动文件和“我的档案”中的区间。", "id": "training-5-intensity"}, {"tool": "每周汇总", "title": "负荷", "caption": "每个系统一条色带——神经肌肉、代谢、热、氧、认知——某周增长过快时会出现红圈。", "id": "training-6-load"}, {"tool": "每周汇总", "title": "表现曲线", "caption": "按时间段显示保持 5″ 到 15 h 的最佳 GAP、配速、功率或垂直速度，以及最佳 1 / 5 / 10 km 和爬坡成绩。", "id": "training-7-curve"}, {"tool": "训练计划", "title": "计划", "caption": "按类型（神经肌肉、代谢、关键课、海拔、热）安排的训练课，以及饮食和其他项目；拖动卡片即可移动，可复制一整周，并在周列中查看计划与完成情况的对比。", "id": "plan-1-week"}, {"tool": "训练计划", "title": "赛季", "caption": "每周一列：比赛和目标、距比赛的周数、周期（基础期、强化期、巅峰期、减量期），以及每周在小时数、公里数、热、海拔和神经肌肉方面的目标。", "id": "plan-2-season"}, {"tool": "活动", "title": "可视化工具", "caption": "逐秒查看一个活动文件：心率、配速、GAP、海拔、步频……；在图表上拖动可放大某一段，下方显示各区间用时和地图。", "id": "visualizer-1"}, {"tool": "活动", "title": "活动对比", "caption": "最多四个活动叠加对比，每个都裁剪到相同的路段：两次爬坡训练并排比较。", "id": "compare-1"}, {"tool": "比赛规划器", "title": "我的比赛", "caption": "每场比赛都是一份计划，比赛当天可以离线打开。", "id": "race-1-list"}, {"tool": "比赛规划器", "title": "比赛与配速", "caption": "导入 GPX，设置出发时间和目标时间：得到每个补给站的分段用时和预计到达时间。", "id": "race-2-race"}, {"tool": "比赛规划器", "title": "生理", "caption": "心率区间、阈值、GAP 公式、肠道耐受能力、出汗率和不同海拔的 SpO2——从“我的档案”复制而来。", "id": "race-3-my-profile"}, {"tool": "比赛规划器", "title": "海拔剖面图", "caption": "按坡度着色的赛道，标出补给站、白天和夜间。", "id": "race-4-elevation"}, {"tool": "比赛规划器", "title": "胃肠剖面", "caption": "赛道沿途肠道承受的压力有多大：强度、高温、海拔和下坡。", "id": "race-5-gi-profile"}, {"tool": "比赛规划器", "title": "营养计划", "caption": "什么时候吃什么，让肠道永远不会超负荷；以及比赛全程的肝糖原和肌糖原。", "id": "race-6-nutrition"}, {"tool": "比赛规划器", "title": "补给站", "caption": "从每个补给站到下一个补给站需要携带的食物和饮料。", "id": "race-7-aid-stations"}, {"tool": "比赛规划器", "title": "装备清单", "caption": "所有需要打包的东西，根据计划自动统计。", "id": "race-8-packing"}, {"tool": "比赛规划器", "title": "总计", "caption": "比赛总计、上坡 / 下坡 / 平路，以及完赛时的身体状态。", "id": "race-9-totals"}, {"tool": "路线规划器", "title": "路线规划器", "caption": "在地图上绘制或导入 GPX：按坡度显示的剖面图、经过时间、白天 / 夜间、天气、标记和雪崩公告。", "id": "routes-1"}, {"tool": "实验室", "title": "实验室测试", "caption": "跑步机测试（使用代谢车或 Tymewear）得出 VO2max、VT1 / VT2、心率区间和你自己的 GAP 公式；此外还有目标、装备、伤病、路段和山顶。", "id": "lab-1"}, {"tool": "实验室", "title": "我的档案", "caption": "所有工具都会用到的数值：体重、心率区间、阈值、GAP 公式、肠道耐受能力、出汗率和海拔。", "id": "profile-1"}, {"tool": "实验室", "title": "目标", "caption": "每个目标都写明你能获得什么、不去尝试的代价，以及失败意味着什么；与比赛一起显示在计划上。", "id": "goals-1"}];
+const LEADS = {
+  '训练日志': '睡眠、训练、饮食以及其他一切，单手在手机上记录，或从手表同步。',
+  '每周汇总': '并排查看各周：每个运动项目的时间、强度、准备状态、每个系统的负荷和最佳成绩。',
+  '训练计划': '规划一周和整个赛季；日志显示实际完成情况与计划的对比。',
+  '活动': '逐秒查看每个活动文件，最多可将四个活动叠加对比。',
+  '比赛规划器': '从 GPX 到营养计划：配速、补给站、肠道负荷、糖原、装备清单和总计。',
+  '路线规划器': '绘制或导入山地路线：剖面图、经过时间、白天和夜间、天气和标记。',
+  '实验室': '实验室测试、我的档案（所有工具都会用到的数值）和目标。'
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SLUGS = {"训练日志": "training-log", "每周汇总": "weekly-summary", "训练计划": "training-plan", "活动": "activities", "比赛规划器": "race-planner", "路线规划器": "route-planner", "实验室": "lab"};
+const slug = s => SLUGS[s] || s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const tools = [...new Set(SHOTS.map(s => s.tool))];
+document.getElementById('nav').innerHTML = tools.map(t => '<a class="chip" href="#' + slug(t) + '">' + esc(t) + '<b>' + SHOTS.filter(s => s.tool === t).length + '</b></a>').join('');
+document.getElementById('count').textContent = SHOTS.length + ' 个界面，涵盖 ' + tools.length + ' 个工具';
+const frame = (kind, s) => {
+  const src = '/tour/' + kind + '/' + s.id + '.webp', lab = kind === 'phone' ? '手机' : '电脑';
+  return '<div class="frame ' + (kind === 'phone' ? 'phone' : 'desk') + '"><div class="lab"><span>' + lab + '</span><a href="' + src + '" target="_blank" rel="noopener">查看原图</a></div>'
+    + '<div class="scr" tabindex="0" aria-label="' + esc(s.title) + '，' + lab + '界面，可滚动"><img loading="lazy" src="' + src + '" alt="' + esc(s.title) + '（' + lab + '）' + '"></div></div>';
+};
+document.getElementById('main').innerHTML = tools.map(t => '<section class="band tool" id="' + slug(t) + '"><div class="wrap"><h2>' + esc(t) + '</h2><p class="lead">' + esc(LEADS[t] || '') + '</p>'
+  + SHOTS.filter(s => s.tool === t).map(s => '<article class="shot"><h3>' + esc(s.title) + '</h3><p>' + esc(s.caption) + '</p><div class="pair">' + frame('phone', s) + frame('desktop', s) + '</div></article>').join('')
+  + '</div></section>').join('');
+const btns = [...document.querySelectorAll('.seg button')];
+function setView(v) {
+  document.body.classList.toggle('only-phone', v === 'phone');
+  document.body.classList.toggle('only-desk', v === 'desk');
+  btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
+  try { localStorage.setItem('tour_view', v); } catch (e) {}
+}
+btns.forEach(b => b.addEventListener('click', () => setView(b.dataset.v)));
+let v = null;
+try { v = localStorage.getItem('tour_view'); } catch (e) {}
+setView(v || (innerWidth < 760 ? 'phone' : 'both'));
+}
+</script>
+</body>
+</html>
