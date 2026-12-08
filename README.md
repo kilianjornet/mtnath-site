@@ -43,6 +43,27 @@ vercel.json / _redirects                 Redirects from old WordPress URLs + hea
 
 Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
 
+## Chinese version (/zh/)
+
+`zh/` holds Simplified Chinese copies of Home, Tour, Start, Instructions, Methods and Legal.
+They are **generated** — don't edit them by hand. The English pages stay the source; every passage's
+translation lives in `i18n/zh.json`, keyed by the English text. After changing an English page:
+
+```
+pip install beautifulsoup4 lxml          # once
+python3 tools/i18n.py extract zh          # find new or changed passages
+python3 tools/i18n.py todo zh             # list what needs translating
+python3 tools/i18n.py apply zh new.txt    # add translations ("<id> <text>" per line)
+python3 tools/i18n.py check zh            # tags, links and formulas must match the English
+python3 tools/i18n.py build zh            # rewrite zh/, language links and sitemap.xml
+```
+
+Anything untranslated shows in English on the Chinese page, and `build` says how many.
+UI labels (buttons, menus) stay in English because the app is English-only; each Chinese page says so
+under the site bar. The Chinese Legal page notes that the English version prevails.
+Chinese pages load no Google Fonts (blocked in mainland China) and use the phone's own Chinese font.
+To add another language later, add it to `LANGS` in `tools/i18n.py`.
+
 ## Deploy on Vercel (same account as the app)
 
 1. Push this folder to a new GitHub repo, e.g. `kilianjornet/mtnath-site`.

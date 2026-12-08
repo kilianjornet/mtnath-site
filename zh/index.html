@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>MTNATH · 山地运动员的工具</title>
+<meta content="MTNATH 是面向精英山地运动员、职业团队和研究人员的数据实验室：比赛与路线规划、实验室测试、训练记录器、详细的训练日志与训练计划，以及公开的方法。" name="description"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+
+
+<link href="/assets/site.css" rel="stylesheet"/>
+<link href="/assets/sitebar.css" rel="stylesheet"/>
+<link href="https://mtnath.com/" hreflang="en" rel="alternate"/><link href="https://mtnath.com/zh/" hreflang="zh-Hans" rel="alternate"/><link href="https://mtnath.com/" hreflang="x-default" rel="alternate"/>
+<link href="/assets/i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="sitebar"><div class="in">
+<a class="logo" href="/zh/">MTNATH</a>
+<nav aria-label="网站"><a aria-current="page" href="/zh/">首页</a><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/">法律信息</a></nav>
+<a class="lang" href="/" hreflang="en" lang="en">English</a><a class="cta" href="https://app.mtnath.com">打开应用</a>
+</div></header><div class="i18n-note"><div class="in">本页为英文原文的中文译本。MTNATH 应用目前只有英文界面，因此文中的按钮和菜单名称保留英文。</div></div>
+<main class="page">
+<section class="hero">
+<p class="kicker">面向精英山地运动员、职业团队和研究人员</p>
+<h1>为山地运动员和研究人员打造的完整数据实验室</h1>
+<p class="lede">MTNATH 把比赛、路线、实验室测试、记录的训练课、训练、睡眠、饮食、健康以及每个身体系统承受的负荷汇集到一个账户中。它为想要了解自身身体各方面联系的精英山地运动员、职业团队，以及需要采集和查看详细数据的研究人员而设计。它需要投入时间和坚持：每天记录，才会有回报。如果你只想要一个简单的训练日记或比赛规划工具，更轻量的应用会更适合你。</p>
+<div class="actions">
+<a class="btn primary" href="https://app.mtnath.com">打开 app.mtnath.com</a> <a class="btn ghost" href="/zh/start/">入门指南</a>
+</div>
+</section>
+<h2>原则</h2>
+<ol class="principles">
+<li><strong>你的数据属于你。</strong>所有数据都归你所有，由你决定谁能看到什么，并且可以随时导出。</li>
+<li><strong>生理是复杂的，所以要从多个角度去看。</strong>乳酸、心率、肌氧、睡眠、HRV、饮食、血液检测和伤病，放在一起看才有意义。</li>
+<li><strong>山在变，我们也在变。</strong>外部的路况、天气和日照在变；内部的疲劳、伤病和状态也在变。了解它们如何变化，才能保证安全。</li>
+<li><strong>每位运动员都是独一无二的。</strong>训练应当遵循你自己的能力和反应，而不是平均值或中位数。</li>
+<li><strong>每个数字都标明来源。</strong>估算值会被标注，方法全部公开。工具为你提供信息；由你和你的教练做决定。</li>
+<li><strong>从自己的历史中学习。</strong>伤病、险情、血液检测和过往赛季都是可以回顾的记录。规律要以年为单位才能看清，而不是以周为单位。</li>
+</ol>
+<h2>工具</h2>
+<div class="tools">
+<article class="tool"><span aria-hidden="true" class="ico">🏁</span><h3>比赛规划器</h3><p>用坡度调整配速（GAP）安排配速、补给站、补能，并为每段上坡和下坡制定肠道负荷计划。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">🗺️</span><h3>路线规划器</h3><p>绘制或导入路线，查看带用时、天气和标记的海拔剖面图。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">🧪</span><h3>实验室测试</h3><p>代谢测试和 GAP 测试、心率区间、阈值、血液检测、伤病和险情。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">⏺️</span><h3>记录器</h3><p>通过蓝牙传感器记录实验室和室内训练，并随时添加乳酸和 RPE。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">📓</span><h3>训练日志</h3><p>训练、睡眠、饮食和健康集中在一个日志里，并显示各区间用时和你的表现曲线。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">📅</span><h3>训练计划</h3><p>赛季视图、训练课日历和训练库，与教练实时共享。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">📈</span><h3>可视化工具与对比</h3><p>合并 .fit 和 .csv 文件，并把多个活动叠加对比。</p></article>
+<article class="tool"><span aria-hidden="true" class="ico">🔗</span><h3>连接</h3><p>可穿戴设备自动同步到日志；连接你自己的 Claude，就能针对你的全部数据提问。</p></article>
+</div>
+<h2 id="how-it-connects">工具之间如何关联</h2>
+<p>四个<strong>核心工具</strong>承载你的主要工作：训练日志、比赛规划器、路线规划器，以及面向教练的团队（Team）。<strong>辅助工具</strong>为它们提供数据或对其进行分析。实验室测试确定“我的档案”（My profile），而档案中的心率区间、GAP、肠道耐受能力和出汗率会用于比赛规划器和训练日志。每个活动文件都会成为一张训练日志卡片，每周汇总再把这些卡片换算成各身体系统的负荷。</p>
+<p class="flowlabel">数据来源</p>
+<ul class="chips datain">
+<li><strong>可穿戴设备</strong>活动、睡眠、夜间心率 / HRV、.fit 文件</li>
+<li><strong>测量设备</strong>体重和体脂率</li>
+<li><strong>活动文件</strong>.fit .tcx .gpx .csv</li>
+<li><strong>记录器</strong>心率、功率、脚步传感器、CORE、VO2 Master、骑行台</li>
+<li><strong>实验室文件</strong>代谢车、Tymewear、乳酸</li>
+<li><strong>手机测试</strong>CMJ、平衡、足部反应、震颤、反应测试</li>
+<li><strong>你自己</strong>手动输入的卡片、语音 DATA、食物照片、血液检测报告</li>
+<li><strong>开放数据</strong>天气、OpenStreetMap、地形、雪崩</li>
+</ul>
+<p aria-hidden="true" class="flowdown">↓ 同步 · 导入 · 记录</p>
+<div class="hubs">
+<article class="hub">
+<p class="role">核心工具</p>
+<h3>📓 训练日志</h3>
+<p>睡眠、训练、饮食和其他卡片，以及其中的 DATA 记录。</p>
+<dl>
+<dt>数据来自</dt>
+<dd><span>可视化工具：每个活动一张卡片</span><span>我的档案：心率区间、基础代谢率</span><span>训练计划：完成 / 部分完成 / 跳过</span><span>伤病 🩹</span><span>补剂 💊</span><span>血液检测 🩸</span><span>险情</span><span>装备</span><span>手机测试</span></dd>
+<dt>由谁分析</dt>
+<dd><span>每周汇总与负荷</span><span>表现曲线</span><span>对比、路段、山顶</span></dd>
+</dl>
+</article>
+<article class="hub">
+<p class="role">核心工具</p>
+<h3>🏁 比赛规划器</h3>
+<p>配速、天气、胃肠与补能计划、装备清单，以及比赛实际过程。</p>
+<dl>
+<dt>数据来自</dt>
+<dd><span>我的档案 ← 实验室测试：心率区间、VT1 / VT2、个人 GAP、肠道耐受能力、出汗率</span><span>路线规划器：赛道</span><span>产品库</span></dd>
+<dt>由谁分析</dt>
+<dd><span>赛后：用训练日志中的比赛卡片对照计划</span></dd>
+</dl>
+</article>
+<article class="hub">
+<p class="role">核心工具</p>
+<h3>🗺️ 路线规划器</h3>
+<p>地图、GPX、带用时的海拔剖面图、天气、坡度和离线地图。</p>
+<dl>
+<dt>数据来自</dt>
+<dd><span>开放数据：地图、步道、天气、雪崩、地形</span><span>我的档案：体重、背包</span></dd>
+<dt>提供给</dt>
+<dd><span>比赛规划器</span></dd>
+</dl>
+</article>
+<article class="hub">
+<p class="role">核心工具</p>
+<h3>👥 团队（Team）</h3>
+<p>面向教练：通过运动员发来的教练链接，同时查看多名运动员。</p>
+<dl>
+<dt>读取</dt>
+<dd><span>训练日志与计划</span><span>负荷与准备状态</span><span>伤病与生病</span><span>目标与比赛</span></dd>
+<dt>发送</dt>
+<dd><span>把训练课发送到运动员的计划和训练库</span></dd>
+</dl>
+</article>
+</div>
+<h3 class="sub">每个工具的功能，以及谁能看到</h3>
+<p class="small"><strong>显示</strong>：保存并展示你记录的内容。<strong>处理</strong>：合并、关联或移动数据。<strong>计算</strong>：根据你的数据算出数值。核心工具已高亮显示。在手机上可左右滑动表格。</p>
+<div class="tw">
+<table class="tooltable">
+<thead><tr><th>工具</th><th>功能</th><th>你：查看与分析</th><th>你：下载</th><th>教练链接（范围）</th><th>研究人员链接</th><th>公开链接</th></tr></thead>
+<tbody>
+<tr class="central"><th scope="row">训练日志 + DATA</th><td><b>处理：</b>把设备数据和手动数据同步到卡片，把每个活动关联到对应卡片，把读数移到正确的训练课；<b>计算</b>每天的能量平衡和水分；用 Claude 估算饮食</td><td>日历、搜索、地图、能量、DATA 数据轨</td><td>training-log.csv、完整 ZIP</td><td>查看（Training）</td><td>可以，按比赛或时间段</td><td>—</td></tr>
+<tr class="central"><th scope="row">比赛规划器</th><td><b>计算：</b>GAP 配速和预计到达时间、天气、能量与碳水消耗、胃肠不适风险、肠道安全的营养计划（含水分和渗透压）、脂肪建议、补水、完赛时的身体状态；把比赛实际过程与计划对照回放</td><td>计划、胃肠、补能、赛后</td><td>PDF、CSV、用于手表的 GPX</td><td>编辑（Races）</td><td>比赛计划（如已勾选）</td><td>只读比赛链接</td></tr>
+<tr class="central"><th scope="row">路线规划器</th><td><b>计算：</b>把路线吸附到步道上、海拔、GAP 用时、日照和黑暗路段、沿线天气和雪崩预报、热量、坡度等级；离线保存地图</td><td>剖面、用时、天气、坡度</td><td>GPX、离线地图</td><td>—</td><td>—</td><td>只读路线链接</td></tr>
+<tr class="central"><th scope="row">团队（教练页面）</th><td><b>计算：</b>每位运动员最近 7 天与计划的对比、准备状态趋势、负荷比；<b>处理：</b>把训练课发送到运动员的计划或训练库</td><td>跨运动员的当前状态、赛季和训练库</td><td>完整 ZIP 中的 team_athletes.json</td><td>使用运动员的教练链接</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">记录器</th><td><b>处理：</b>把蓝牙传感器（心率、功率、脚步传感器、CORE、VO2 Master、骑行台）记录到一个 1 秒间隔的文件中，控制骑行台（阻力、ERG、坡度），按阶段运行测试方案，随时添加乳酸、RPE 和其他 DATA；保存为带训练卡片的活动，或保存为实验室测试；<b>计算</b>跑步机坡度对应的热量和爬升</td><td>记录时的实时数据块；之后在可视化工具中查看</td><td>.fit</td><td>查看（Training）</td><td>作为活动（1 秒 CSV）</td><td>—</td></tr>
+<tr><th scope="row">可视化工具</th><td><b>处理：</b>把重叠的文件合并成一条 1 秒间隔的时间线，跳过已导入的文件，为活动命名；<b>计算</b> GAP、各区间用时、上坡 / 下坡 / 停止、漂移、解耦、重复组、地形建议、每次训练的负荷</td><td>图表、地图、区间、GAP、地形、重复组、漂移</td><td>GPX、.fit、原始文件</td><td>查看（Training）</td><td>1 秒 CSV + 原始文件</td><td>—</td></tr>
+<tr><th scope="row">每周汇总与负荷</th><td><b>计算：</b>每周总量、各区间用时、6 种负荷（神经肌肉、代谢、热、氧、肾脏、认知）、急性 : 慢性负荷比、反应指标、适应箭头</td><td>6 种视图、负荷、适应箭头</td><td>—</td><td>查看（Training）</td><td>weekly_loads.csv</td><td>—</td></tr>
+<tr><th scope="row">手机测试</th><td><b>计算：</b>利用手机传感器测算跳跃高度、身体摇摆、反应时间、震颤；<b>处理：</b>把结果保存到正确的卡片上</td><td>CMJ、平衡、足部反应、震颤、反应测试：结果显示在日志卡片上；Summary → Tests（晨测、训练后下降）</td><td>每次测量（JSON）；结果在 training-log.csv 中</td><td>查看（Training）</td><td>session_data.csv</td><td>—</td></tr>
+<tr><th scope="row">表现曲线</th><td><b>计算：</b>清理数据，算出各时长的最佳均值、最佳成绩、漂移；排除不可能的活动（乘车、缆车）</td><td>曲线、最佳成绩、漂移</td><td>—</td><td>查看（Training）</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">对比、路段、山顶</th><td><b>计算：</b>把活动对齐，找出路线上相同的部分、每次通过路段和登顶的记录（包括新导入的活动），标记缆车</td><td>叠加对比、路段用时、登顶记录</td><td>在完整 ZIP 中</td><td>对比：编辑；路段和山顶：查看</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">训练计划与赛季</th><td><b>处理：</b>把日志卡片与计划项匹配（完成 / 部分完成 / 跳过），把计划项打开为日志卡片；<b>计算</b>距比赛的周数、目标与计划的对比、根据区间计算热量</td><td>计划与日志对比、赛季、训练库</td><td>.ics 日历订阅</td><td>编辑（Training）</td><td>—</td><td>日历地址</td></tr>
+<tr><th scope="row">目标</th><td><b>显示：</b>保存目标和结果；把它们放到计划上</td><td>与比赛一起显示在计划上</td><td>goals.json</td><td>查看（Training）</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">实验室测试</th><td><b>计算：</b>读取代谢车和 Tymewear 文件，VT1 / VT2、心率区间、每个区间的千卡和碳水 / 脂肪（或来自能量模型）、个人 GAP 拟合</td><td>区间、阈值、GAP、能量模型</td><td>tests.csv</td><td>查看，不含原始文件（Lab tests）</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">我的档案</th><td><b>计算：</b>根据长距离训练和比赛给出肠道耐受能力建议；保存所有工具都会用到的数值</td><td>区间、肠道耐受能力建议</td><td>profile.json</td><td>查看（My profile）</td><td>profile.json</td><td>—</td></tr>
+<tr><th scope="row">血液检测</th><td><b>处理：</b>用 Claude 读取化验 PDF 和照片，换算单位，标出偏低 / 偏高</td><td>表格、每项指标的趋势</td><td>blood-tests.csv、保留的原件</td><td>查看，不含原件（Blood tests）</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">伤病</th><td><b>显示：</b>记录伤病和每日疼痛；在汇总中标出受伤的周</td><td>时间线、疼痛曲线</td><td>injuries.json</td><td>查看（Injuries）</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">补剂与药物</th><td><b>显示：</b>记录剂量；每日服用的项目按每天都已服用计算</td><td>每日清单、每天的剂量</td><td>supplements.json</td><td>查看，仅在勾选时</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">险情</th><td><b>显示：</b>记录险情和教训；CloseCall 卡片会计入认知负荷</td><td>险情、教训</td><td>close_calls.json</td><td>查看（Risk）</td><td>如已勾选</td><td>—</td></tr>
+<tr><th scope="row">装备</th><td><b>计算：</b>根据训练卡片算出每件装备的公里数和累计爬升</td><td>每件装备的公里数和累计爬升</td><td>gear.json</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="sub">应用计算的身体系统</h3>
+<p>对每个身体系统，应用会记录信号、算出<strong>负荷</strong>（一次训练或一周对该系统的要求），并跟踪<strong>反应指标</strong>（身体如何回应）。负荷上升而指标保持或改善，说明正在适应；指标变差则说明处于应激反应状态。负荷常数是初始估计值，尚未校准。</p>
+<div class="systems">
+<article class="system">
+<h4>代谢</h4>
+<dl>
+<dt>记录内容</dt><dd>心率、功率、GAP 和配速、RPE；实验室测试（VO2、RER、乳酸）；乳酸、血糖、酮体；饮食（千卡、碳水、脂肪、蛋白质）；基础代谢率</dd>
+<dt>负荷</dt><dd><b>代谢负荷（Met. Load）</b>：Z1–Z5 各区间分钟数 × 1–5；每个区间消耗的碳水和脂肪；能量平衡（摄入 − 消耗 − 基础代谢）</dd>
+<dt>反应</dt><dd>相同输出下的心率（Z2 GAP 或 65 % FTP）、解耦、漂移；以及 HRV、静息心率、精力</dd>
+<dt>在哪里查看</dt><dd>可视化工具、汇总（Load、Response）、实验室测试、比赛规划器</dd>
+</dl>
+</article>
+<article class="system">
+<h4>神经肌肉</h4>
+<dl>
+<dt>记录内容</dt><dd>速度、坡度、下降（D−）、步频、地形及地形分段、体重 + 负重；肌肉恢复程度；CMJ；健身房训练</dd>
+<dt>负荷</dt><dd><b>神经肌肉负荷（NM Load）</b>：冲击公里数（按坡度、速度、步态、地形）+ 下降米数 / 100；离心做功（kJ）</dd>
+<dt>反应</dt><dd>肌肉恢复程度、晨间 CMJ、训练后 CMJ 下降、平衡摇摆</dd>
+<dt>在哪里查看</dt><dd>可视化工具总计、汇总（Load、Response、Tests）</dd>
+</dl>
+</article>
+<article class="system">
+<h4>氧气 / 海拔</h4>
+<dl>
+<dt>记录内容</dt><dd>随时间变化的海拔（活动、高海拔睡眠、低氧帐篷）；SpO2 读数；我的档案中的 SpO2 表；通气量（VO2 Master、Tymewear）</dd>
+<dt>负荷</dt><dd><b>氧负荷（O2 Load）</b>：小时数 × (98 − SpO2)，分主动（训练）和被动（高海拔睡眠）；1000 米以上的 km·h</dd>
+<dt>反应</dt><dd>2500 米处的静息 SpO2、高海拔相同输出下的心率、晨间 SpO2</dd>
+<dt>在哪里查看</dt><dd>可视化工具、汇总（Load、Response）、比赛规划器的 SpO2</dd>
+</dl>
+</article>
+<article class="system">
+<h4>热 / 体温</h4>
+<dl>
+<dt>记录内容</dt><dd>核心体温和皮肤温度（CORE）、热应激；气温 + 湿度；桑拿、蒸汽浴、热水浴、热环境房间；活动结束时的天气；训练前 / 后体重</dd>
+<dt>负荷</dt><dd><b>热负荷（Heat Load）</b>：热分钟数（≈ 核心体温在 39 °C 的分钟数），根据核心体温计算，否则按 WBGT × 强度</dd>
+<dt>反应</dt><dd>WBGT 28 °C 时的核心体温上升、高温下相同输出时的心率、高温下的出汗率、最高核心体温</dd>
+<dt>在哪里查看</dt><dd>可视化工具、汇总（Load、Response）、比赛规划器的核心体温与补水</dd>
+</dl>
+</article>
+<article class="system">
+<h4>肾脏 / 水合</h4>
+<dl>
+<dt>记录内容</dt><dd>饮水量、食物中的水分、训练前 / 后体重、尿液颜色、大小便、我的档案中的出汗率、温度</dd>
+<dt>负荷</dt><dd>每天的<b>水平衡</b>（饮水 + 食物水分 − 出汗 − 1.5 L）；尿液评分；体重变化百分比</dd>
+<dt>反应</dt><dd>肾脏风险日（神经肌肉或热负荷高且 ≤ −1 L，或尿液评分 ≥ 6）；体重下降超过 4 % 时显示为红色</dd>
+<dt>在哪里查看</dt><dd>汇总中的行、DATA 体重变化、比赛规划器的补水</dd>
+</dl>
+</article>
+<article class="system">
+<h4>肠道 / 胃肠</h4>
+<dl>
+<dt>记录内容</dt><dd>长时间训练中摄入的碳水、摄入记录（产品、水）、胃肠不适 1–3、恶心 / 腹泻 / 绞痛、比赛中的胃肠症状；产品的渗透压和果糖含量</dd>
+<dt>负荷</dt><dd><b>肠道负荷</b>：碳水摄入与肠道耐受能力的对比，并随强度、核心体温、SpO2 和下坡而下调；胃内渗透压</dd>
+<dt>反应</dt><dd>根据长时间训练和比赛推荐的肠道耐受能力；赛后发现（胃肠问题，以及出现问题前的肠道负荷）</dd>
+<dt>在哪里查看</dt><dd>我的档案（肠道框）、比赛规划器的胃肠页面、赛后</dd>
+</dl>
+</article>
+<article class="system">
+<h4>认知</h4>
+<dl>
+<dt>记录内容</dt><dd>黑暗和夜间（太阳位置）、高难度地形、3000 米以上、独自一人、CloseCall、精神高度紧张；精神疲劳、压力、反应测试、睡眠</dd>
+<dt>负荷</dt><dd><b>认知负荷（Cognitive Load）</b>：需求点数 × 小时数</dd>
+<dt>反应</dt><dd>精神疲劳、反应时间、每分钟失误次数</dd>
+<dt>在哪里查看</dt><dd>可视化工具、汇总（Load、Response、Tests）、险情</dd>
+</dl>
+</article>
+</div>
+<p class="note">作为每个系统的背景一并记录：睡眠、HRV 和静息心率（早晨和夜间）、精力、动力、压力（Summary → Readiness）；伤病、血液指标、补剂、月经周期。每个系统的负荷都会与之前 4 周进行比较（急性 : 慢性负荷比，高于 1.5 显示为红色），并转化为适应箭头。</p>
+<h2>了解更多</h2>
+<div class="split">
+<div class="panel">
+<h3>使用说明</h3>
+<p>完整的用户指南：登录、在手机上安装，以及每个工具的分步说明。</p>
+<p><a href="/zh/instructions/">阅读使用说明 →</a></p>
+</div>
+<div class="panel">
+<h3>公开的方法</h3>
+<p>坡度调整配速、肠道模型和实验室测试背后的确切公式，以 CC BY 4.0 许可发布。</p>
+<p><a href="/zh/methods/">查看方法 →</a></p>
+</div>
+</div>
+</main>
+<footer class="sitefoot"><div class="in">
+<span>© 2026 MTNATH · Kilian Jornet</span>
+<nav aria-label="页脚"><a href="/zh/instructions/">使用说明</a><a href="/zh/methods/">方法</a><a href="/zh/legal/#privacy">隐私</a><a href="/zh/legal/#terms">条款</a></nav>
+</div></footer>
+</body>
+</html>

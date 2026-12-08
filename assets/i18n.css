@@ -1,0 +1,26 @@
+/* Translated pages (/zh/...). Loaded after the page's own styles. */
+
+/* Chinese: system fonts (Google Fonts has no Chinese glyphs and is blocked in mainland China). */
+:lang(zh) body, :lang(zh) .sitebar {
+  font-family: "Public Sans", system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+}
+:lang(zh) h1, :lang(zh) h2, :lang(zh) h3, :lang(zh) h4 {
+  font-family: Oswald, "Arial Narrow", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  letter-spacing: 0.5px;
+}
+:lang(zh) em, :lang(zh) i, :lang(zh) figcaption { font-style: normal; } /* no fake italics on Chinese */
+:lang(zh) p, :lang(zh) li, :lang(zh) td, :lang(zh) dd { line-height: 1.75; }
+
+/* Note under the site bar */
+.i18n-note {
+  background: #f3efe3; color: #4a5750; border-bottom: 1px solid #e2ddd0;
+  font: 13px/1.6 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.i18n-note .in { max-width: 1240px; margin: 0 auto; padding: 8px 24px; }
+@media (prefers-color-scheme: dark) {
+  .i18n-note { background: #1a2b22; color: #a3b0a8; border-bottom-color: #2a3a31; }
+}
+@media (max-width: 640px) { .i18n-note .in { padding: 8px 16px; } }
+@media print { .i18n-note { display: none; } }

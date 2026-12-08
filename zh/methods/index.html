@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>公开的方法 · MTNATH</title>
+<meta content="MTNATH 用于坡度调整配速、肠道（胃肠）不适模型和实验室测试分析的确切公式。CC BY 4.0。" name="description"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/sitebar.css" rel="stylesheet"/>
+
+
+
+<script>
+  window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<style>
+  /* Layout: one reading column with a sticky contents rail on wide screens; methods as numbered sections with formula blocks and parameter tables. */
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --ink: #1b2420;
+    --muted: #5b6862;
+    --line: #dde3df;
+    --accent: #1f6f4a;
+    --accent-soft: #e3efe8;
+    --note: #fff6e0;
+    --note-line: #e7c873;
+    --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121815; --surface: #19211d; --ink: #e6ece8; --muted: #9aa9a1; --line: #2c3833;
+      --accent: #5fbf8d; --accent-soft: #1d3329; --note: #2b2615; --note-line: #8a7433;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121815; --surface: #19211d; --ink: #e6ece8; --muted: #9aa9a1; --line: #2c3833;
+    --accent: #5fbf8d; --accent-soft: #1d3329; --note: #2b2615; --note-line: #8a7433;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-body); }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  header.top { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  header.top .wrap { padding-top: 36px; padding-bottom: 28px; display: grid; gap: 10px; }
+  .kicker { font: 500 13px/1.3 var(--font-mono); color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.2; margin: 0; }
+  h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 650; }
+  h2 { font-size: 28px; font-weight: 650; }
+  h3 { font-size: 20px; font-weight: 650; margin-top: 8px; }
+  .lede { max-width: 68ch; color: var(--muted); font-size: 18px; margin: 0; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted); }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 64px; }
+  nav.toc { position: sticky; top: 20px; align-self: start; font-size: 14px; display: grid; gap: 4px; }
+  nav.toc a { text-decoration: none; color: var(--muted); padding: 4px 8px; border-left: 2px solid var(--line); }
+  nav.toc a:hover { color: var(--ink); border-left-color: var(--accent); }
+  nav.toc .sub { padding-left: 18px; font-size: 13px; }
+  main { display: grid; gap: 48px; min-width: 0; }
+  section.method { display: grid; gap: 18px; }
+  section.method > header { display: grid; gap: 6px; padding-bottom: 12px; border-bottom: 2px solid var(--accent); }
+  .num { font: 500 13px/1 var(--font-mono); color: var(--accent); }
+  p { margin: 0; max-width: 70ch; }
+  .block { display: grid; gap: 12px; }
+  .formula { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 16px; overflow-x: auto; }
+  .formula mjx-container { margin: 6px 0 !important; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+  .tbl { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; background: var(--accent-soft); white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.n, th.n { text-align: right; }
+  code { font: 14px var(--font-mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+  ul, ol { margin: 0; padding-left: 22px; max-width: 70ch; display: grid; gap: 6px; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 6px; padding: 12px 16px; font-size: 15px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: grid; gap: 6px; }
+  .card h4 { margin: 0; font: 600 15px/1.3 var(--font-body); }
+  .card p { font-size: 14px; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: grid; gap: 8px; }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; gap: 24px; }
+    nav.toc { position: static; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+    nav.toc .sub { display: none; }
+  }
+</style>
+<link href="https://mtnath.com/methods/" hreflang="en" rel="alternate"/><link href="https://mtnath.com/zh/methods/" hreflang="zh-Hans" rel="alternate"/><link href="https://mtnath.com/methods/" hreflang="x-default" rel="alternate"/>
+<link href="/assets/i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="sitebar"><div class="in"><a class="logo" href="/zh/">MTNATH</a><nav aria-label="网站"><a href="/zh/">首页</a><a href="/zh/instructions/">使用说明</a><a aria-current="page" href="/zh/methods/">方法</a><a href="/zh/legal/">法律信息</a></nav><a class="lang" href="/methods/" hreflang="en" lang="en">English</a><a class="cta" href="https://app.mtnath.com">打开应用</a></div></header><div class="i18n-note"><div class="in">本页为英文原文的中文译本。MTNATH 应用目前只有英文界面，因此文中的按钮和菜单名称保留英文。</div></div>
+<header class="top">
+<div class="wrap">
+<div class="kicker">MTNATH · 公开的方法</div>
+<h1>MTNATH 如何计算 GAP、肠道负荷和实验室测试结果</h1>
+<p class="lede">以下是 MTNATH 应用用于坡度调整配速、肠道（胃肠）不适模型和实验室测试分析的确切公式和常数。公开它们，是为了让运动员、教练和研究人员可以检验、复现并帮助改进。</p>
+<div class="meta">
+<span><b>应用：</b>app.mtnath.com</span> <span><b>方法版本：</b>比赛规划器 1.7.1 · 实验室测试 1.1.0</span> <span><b>更新日期：</b>2026 年 11 月 16 日</span> <span><b>许可：</b>CC BY 4.0（注明出处即可分享和改编）</span>
+</div>
+</div>
+</header>
+<div class="wrap layout">
+<nav aria-label="目录" class="toc">
+<a href="#gap">1 · 坡度调整配速</a> <a class="sub" href="#gap-general">通用曲线</a> <a class="sub" href="#gap-own">个人 GAP</a> <a class="sub" href="#gap-test2">Test 2 方案与拟合</a> <a href="#gut">2 · 肠道模型</a> <a class="sub" href="#gut-burn">能量与碳水消耗</a> <a class="sub" href="#gut-cap">肠道耐受能力</a> <a class="sub" href="#gut-plan">肠道负荷与计划</a> <a class="sub" href="#gut-osmo">水分与渗透压</a> <a class="sub" href="#gut-glyc">肝糖原与肌糖原</a> <a href="#lab">3 · 实验室测试</a> <a class="sub" href="#lab-t1">Test 1：10 % 坡度代谢测试</a> <a class="sub" href="#lab-zones">区间与供能</a> <a class="sub" href="#lab-t1b">Test 1b：仅用 Tymewear</a> <a href="#limits">4 · 局限与用途</a>
+</nav>
+<main>
+<!-- ================= GAP ================= -->
+<section class="method" id="gap">
+<header>
+<span class="num">01</span>
+<h2>坡度调整配速（GAP）</h2>
+<p>GAP 把坡道上的配速换算成平路上的等效配速。MTNATH 使用通用曲线，或在 Test 2 中测得的运动员个人曲线。</p>
+</header>
+<div class="block" id="gap-general">
+<h3>通用曲线</h3>
+<p>系数 \(f(g)\) 乘以平路配速（每公里用时），得到坡度为 \(g\)（%）时的配速。各点之间做线性插值；坡度限制在 ±45 % 以内。</p>
+<div class="formula">\[ \text{pace}(g) = \text{pace}_{\text{flat}} \times f(g), \qquad \text{GAP} = \frac{\text{pace}(g)}{f(g)} \]</div>
+<div class="tbl">
+<table>
+<thead><tr><th>坡度 %</th><th class="n">−45</th><th class="n">−30</th><th class="n">−25</th><th class="n">−20</th><th class="n">−15</th><th class="n">−10</th><th class="n">−8</th><th class="n">−6</th><th class="n">−4</th><th class="n">−2</th><th class="n">0</th></tr></thead>
+<tbody><tr><td>f(g)</td><td class="n">2.096</td><td class="n">1.495</td><td class="n">1.273</td><td class="n">1.081</td><td class="n">0.941</td><td class="n">0.876</td><td class="n">0.876</td><td class="n">0.891</td><td class="n">0.918</td><td class="n">0.960</td><td class="n">1.000</td></tr></tbody>
+</table>
+</div>
+<div class="tbl">
+<table>
+<thead><tr><th>坡度 %</th><th class="n">2</th><th class="n">4</th><th class="n">6</th><th class="n">8</th><th class="n">10</th><th class="n">15</th><th class="n">20</th><th class="n">25</th><th class="n">30</th><th class="n">45</th></tr></thead>
+<tbody><tr><td>f(g)</td><td class="n">1.055</td><td class="n">1.135</td><td class="n">1.228</td><td class="n">1.337</td><td class="n">1.459</td><td class="n">1.846</td><td class="n">2.297</td><td class="n">2.727</td><td class="n">3.158</td><td class="n">4.286</td></tr></tbody>
+</table>
+</div>
+<p>与下文个人 GAP 形式相同的上坡参考曲线：Strava 拟合（Sci-DANI）\(a = 0.02869556,\ b = 0.001520768\)；COROS 2025 \(a = 0.0270,\ b = 0.00139\)。</p>
+</div>
+<div class="block" id="gap-own">
+<h3>个人 GAP</h3>
+<p>Test 2 给出 0–20 % 上坡的二次函数。下坡沿用通用曲线；坡度超过 20 % 时，通用曲线会按比例缩放，使其在 20 % 处与运动员的数值相接。</p>
+<div class="formula">\[ f_{\text{own}}(g) = 1 + a\,g + b\,g^{2} \quad (g \text{ in } \%) \] \[ f(g) = \begin{cases} f_{\text{gen}}(g) &amp; g \le 0 \\ \max\!\big(0.5,\ f_{\text{own}}(g)\big) &amp; 0 &lt; g \le 20 \\ f_{\text{gen}}(g)\,\dfrac{f_{\text{own}}(20)}{f_{\text{gen}}(20)} &amp; g &gt; 20 \end{cases} \]</div>
+</div>
+<div class="block" id="gap-test2">
+<h3>Test 2 方案与拟合</h3>
+<p>跑步机，每级 4 分钟，每个坡度围绕目标心率测两个速度。选择平路参考速度 \(v_0\) 使目标心率位于两个速度之间；每个坡度的速度为 \(v_0 / f(g)\) × 0.93 和 × 1.07（通用曲线）。</p>
+<div class="tbl">
+<table>
+<thead><tr><th>顺序</th><th>坡度</th><th>步态</th><th>阶段</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>0 %</td><td>跑</td><td>低速、高速</td></tr>
+<tr><td>2</td><td>10 %</td><td>跑</td><td>低速、高速</td></tr>
+<tr><td>3</td><td>20 %</td><td>跑</td><td>低速、高速</td></tr>
+<tr><td>4</td><td>20 %</td><td>走</td><td>低速、高速</td></tr>
+<tr><td>5</td><td>5 %</td><td>跑</td><td>低速、高速</td></tr>
+<tr><td>6</td><td>15 %</td><td>跑</td><td>低速、高速</td></tr>
+<tr><td>7</td><td>0 %（重复）</td><td>跑</td><td>低速、高速：用于计算漂移</td></tr>
+</tbody>
+</table>
+</div>
+<ol>
+<li>阶段数值 = 每个阶段最后 60 秒的平均值。</li>
+<li>心率漂移 \(d\)（bpm/min）由相同速度下重复的 0 % 阶段得出；每个阶段都校正到测试开始时：
+            <div class="formula">\[ d = \text{mean}\,\frac{HR_{\text{repeat}} - HR_{\text{first}}}{\Delta t_{\min}}, \qquad HR_c = HR - d \cdot t_{\min} \]</div></li>
+<li>对每个坡度和步态，用 \(HR_c\) 对速度做线性回归，得到目标心率下的等心率速度：
+            <div class="formula">\[ HR_c = m\,v + c \;\Rightarrow\; v_g = \frac{HR_{\text{target}} - c}{m}, \qquad f(g) = \frac{v_0}{v_g} \]</div>
+            如果目标心率超出实测心率范围的幅度大于该范围的 30 %，会被标记为外推值。</li>
+<li>对跑步数据点做不含截距的最小二乘拟合（按定义 f(0) = 1）：
+            <div class="formula">\[ f(g) - 1 = a\,g + b\,g^{2} \] \[ a = \frac{S_{gy} S_{g^4} - S_{g^2y} S_{g^3}}{S_{g^2} S_{g^4} - S_{g^3}^{2}}, \qquad b = \frac{S_{g^2} S_{g^2y} - S_{g^3} S_{gy}}{S_{g^2} S_{g^4} - S_{g^3}^{2}} \]</div>
+            其中 \(S_{g^k} = \sum g^k\)，\(S_{g^k y} = \sum g^k (f - 1)\)。拟合至少需要 3 个点；同时给出 RMSE。</li>
+<li>再用 Tymewear 通气量（VE，已校正漂移）重复同样的拟合，作为独立的第二个估计。</li>
+<li>20 % 坡度下走与跑的对比：\( \left(f_{\text{walk}}/f_{\text{run}} - 1\right) \times 100 \)。</li>
+<li>与 Test 1 交叉核对：由 Test 2 得出的 10 % 坡度能量消耗（用 Test 1 的心率→VO₂ 直线求出目标心率下的 VO₂，减去静息 VO₂，再除以 10 % 坡度的等心率速度）必须与 Test 1 在 10 % 坡度的能量消耗相差不超过 5 %。漂移超过 0.5 bpm/min 时会显示警告。</li>
+</ol>
+</div>
+</section>
+<!-- ================= GUT ================= -->
+<section class="method" id="gut">
+<header>
+<span class="num">02</span>
+<h2>肠道（胃肠）不适模型</h2>
+<p>对每段上坡和下坡，模型估算会消耗多少碳水化合物（CHO）、在该强度、高温、海拔和冲击下肠道能吸收多少，并安排摄入，使肠道负荷保持在所选上限以下。</p>
+</header>
+<div class="block" id="gut-burn">
+<h3>能量消耗与碳水消耗</h3>
+<p>坡度 \(G\)（以小数表示，0.10 = 10 %）上每米的跑步能量消耗，采用 Minetti 等人的多项式，下限为 1.0 J/kg/m。功率按体重加背包重量 \(m\) 和速度 \(v\)（m/s）计算。</p>
+<div class="formula">\[ C_r(G) = \max\!\big(1.0,\ 155.4G^5 - 30.4G^4 - 43.3G^3 + 46.3G^2 + 19.5G + 3.6\big) \ \ \text{J/kg/m} \] \[ P_{\text{kcal/h}} = \frac{m\, v\, C_r \cdot 3600}{4184} \]</div>
+<p>强度 \(I\) 是以小数表示的用力程度，位于运动员的 VT1 和 VT2 之间（默认 0.65 和 0.85）。超过 VT1 后，碳水在能量中的占比上升：</p>
+<div class="formula">\[ s_{\text{CHO}} = \operatorname{clamp}\!\left(0.40 + 0.60 \left(\frac{I - VT_1}{VT_2 - VT_1}\right)^{1.5},\ 0.30,\ 1.0\right) \ \ (I &gt; VT_1;\ \text{else } 0.40) \] \[ \text{CHO burned (g/h)} = \frac{P_{\text{kcal/h}} \cdot s_{\text{CHO}}}{4.1} \]</div>
+</div>
+<div class="block" id="gut-cap">
+<h3>肠道耐受能力</h3>
+<p>经过训练的耐受能力 \(C_{\max}\)（默认 90 g/h，由运动员设置）会被四个系数降低：</p>
+<div class="formula">\[ C = C_{\max}\ \varphi_{I}\ \varphi_{T}\ \varphi_{\text{alt}}\ \varphi_{\text{imp}} \] \[ \varphi_{I} = \max\!\left(0.1,\ 1 - 0.70\left(\frac{I - VT_1}{1 - VT_1}\right)^{1.8}\right) \ (I &gt; VT_1;\ \text{else } 1) \] \[ \varphi_{T} = \max\!\big(0.1,\ 1 - 0.35\,\max(0,\ T_{\text{core}} - 38)^{1.4}\big) \] \[ \varphi_{\text{alt}} = \max\!\big(0.2,\ 1 - 0.015\,\max(0,\ 98 - SpO_2)\big) \] \[ \text{impact} = \operatorname{clamp}\!\left(\frac{v\,G^{2}}{4.0 \cdot 0.20^{2}},\ 0,\ 1\right) \text{ on descents, else } 0, \qquad \varphi_{\text{imp}} = 1 - 0.25\cdot\text{impact} \]</div>
+<p>SpO₂ 取自运动员在 1000、2000、3000 和 4000 米处的数值（海平面为 98 %，中间插值）；每个路段使用其最高点。核心体温取自运动员的设置和该路段的气温。</p>
+<div class="formula">\[ R_{GI} = \frac{\text{planned intake (g/h)}}{C} \qquad \begin{cases} R_{GI} &lt; 0.85 &amp; \text{safe} \\ 0.85 \le R_{GI} \le 1.0 &amp; \text{high load} \\ R_{GI} &gt; 1.0 &amp; \text{overload} \end{cases} \]</div>
+</div>
+<div class="block" id="gut-plan">
+<h3>肠道负荷与营养计划</h3>
+<p>计划按比赛用时逐分钟运行。食物先进入待释放队列，再释放到肠道池中；肠道每分钟最多吸收 \(C/60\)。</p>
+<div class="grid2">
+<div class="card"><h4>能量胶 &lt; 40 g 碳水</h4><p>一次性进入肠道。</p></div>
+<div class="card"><h4>能量胶 ≥ 40 g 碳水</h4><p>配 150–250 ml 水在 5 分钟内小口服下。</p></div>
+<div class="card"><h4>固体食物</h4><p>在 25 分钟内释放。</p></div>
+<div class="card"><h4>高脂食物</h4><p>坚果、坚果酱、奶酪：在 45 分钟内释放。</p></div>
+</div>
+<div class="formula">\[ \text{absorbed}_t = \min\!\left(\text{pool}_t,\ \frac{C_t}{60}\right) \] \[ \text{gut load} = \frac{\text{pool} + 0.5 \cdot \text{pending}}{0.5\, C} \quad \text{(share of what can be absorbed in the next 30 min)} \]</div>
+<p>只有当某次摄入在之后 30 分钟内的肠道负荷峰值不超过计划上限时，才会安排在该时间点：安全计划为 <b>0.85</b>，激进计划为 <b>1.0</b>。在符合条件的时间点中，选择地形良好的最早时刻（不在下坡上、在下坡之前、在上坡的较低处）。每次摄入覆盖已消耗但尚未补充的量，再加上之后 60 分钟的消耗，最多不超过经过训练的耐受能力。</p>
+</div>
+<div class="block" id="gut-osmo">
+<h3>胃：水分与渗透压</h3>
+<p>每场比赛的一个选项（默认关闭）。开启后，在上述肠道池前面加入一个“胃”。它容纳水 \(V\)（ml）、碳水和渗透摩尔 \(O\)（mOsm），因此每次摄入时喝了多少水、浓度如何，都会改变碳水到达肠道的速度。</p>
+<p><b>产品的渗透摩尔。</b>如果已知渗透压（手动输入或厂家标签），就据此计算，否则根据其碳水组成和钠含量计算：</p>
+<div class="formula">\[ O = \text{osm}_{\text{mOsm/kg}} \cdot \frac{\text{water (g)}}{1000} \quad \text{or} \quad O = 5.6\,(\text{glucose} + \text{fructose}) + 2.9\,\text{sucrose} + 0.8\,\text{maltodextrin} + 0.087\,\text{Na}_{\text{mg}} \]</div>
+<p>碳水以克计；钠连同其阴离子一起计算。碳水组成未知时：能量胶按葡萄糖 + 果糖，饮料按麦芽糊精 + 果糖，固体食物按一半为淀粉。含水量未知时：能量胶约每克碳水含 0.6 g 水，固体食物为每份的 15 %，高脂食物为 5 %。</p>
+<p><b>胃排空：</b>每分钟胃内容物（水、碳水和渗透摩尔同比例）中有 \(q\) 比例进入肠道。渗透压高于 300 mOsm/kg 时排空变慢，并且同样受强度、高温、海拔和冲击系数影响，与肠道耐受能力相同：</p>
+<div class="formula">\[ \text{Osm} = \frac{O}{V/1000}, \qquad f_{\text{osm}} = \frac{1}{1 + \max(0,\ \text{Osm} - 300)/600} \] \[ q = \min\!\left(1,\ \frac{\ln 2}{12\ \text{min}}\ f_{\text{osm}}\ \varphi_{I}\,\varphi_{T}\,\varphi_{\text{alt}}\,\varphi_{\text{imp}}\right) \]</div>
+<p>静息时水的排空半衰期为 12 分钟；在约 900 mOsm/kg 时速度减半。</p>
+<p><b>一次摄入的风险。</b>三个比值中最大的一个必须不超过 1：</p>
+<div class="formula">\[ R = \max\!\left(\frac{\text{gut load}}{LIM},\ \frac{\overline{\text{Osm}}_{10\,\text{min}}}{\text{Osm}_{\text{limit}}},\ \frac{V}{700\ \text{ml}\,(1 - 0.4\cdot\text{impact})}\right) \]</div>
+<p>\(LIM\) 为 0.85（安全）或 1.0（激进）；渗透压上限为该比赛的设置（默认 600 mOsm/kg，范围 300–1000），按摄入后 10 分钟的平均值检查；容量上限在平路为 700 ml，在陡峭、快速的下坡上更低。不满足条件的摄入会被移动，大份能量胶可能改为在 10 分钟而不是 5 分钟内小口服下，或者减少摄入量。</p>
+<p><b>饮水建议。</b>每次摄入都配有饮水，把胃内浓度稀释到该比赛的目标值（默认 300 mOsm/kg，范围 250–600），其中 \(o_w\) 是所喝液体每毫升的渗透摩尔（计划中的饮料，或汗液中的钠）：</p>
+<div class="formula">\[ W = \min\!\left(\frac{O_{\text{stomach}} + O_{\text{food}} - \text{target}\cdot(V_{\text{stomach}} + V_{\text{food}})}{\text{target} - o_w},\ \text{room to } 700\ \text{ml},\ \text{water in the sweat plan}\right) \]</div>
+<p>\(W\) 的三分之一（最多 150 ml）在摄入前 5 分钟内喝下，其余在摄入后 10 分钟内喝下。这些水是从补水计划中移过来的（先取 ±20 分钟内的饮水，再取之后 30 分钟的），而不是额外增加，因此总液体量保持不变。</p>
+<div class="note">胃模型的常数（12 分钟半衰期、300/600 减速、700 ml、0.4 冲击）是初始估计值，尚未用运动员数据校准。在有相关数据之前，水凝胶产品不享受渗透压优势（系数为 1）。</div>
+</div>
+<div class="block" id="gut-glyc">
+<h3>肝糖原与肌糖原</h3>
+<p>逐分钟计算，其中 \(b\) = 碳水消耗（g/min），\(R_a\) = 碳水吸收，\(f\) = 吸收部分中果糖的占比，\(M\) 和 \(M_0\) = 当前和开始时的肌糖原，\(h\) = 已用时间（小时）。</p>
+<div class="formula">\[ f_{bg} = 0.30 + 0.45\left(1 - \frac{M}{M_0}\right) \quad (\text{1 once muscles are empty}) \] \[ R_d = b\, f_{bg} + 0.1, \qquad GNG = \frac{5 + 10\min(1,\ h/6)}{60}, \qquad \text{net} = R_a + GNG - R_d \] \[ \text{net} &lt; 0:\ \text{liver} \mathrel{-}= \min(\text{liver},\ -\text{net}) \] \[ \text{net} \ge 0:\ \text{liver} \mathrel{+}= \text{net}\,(0.25 f + 0.03 (1 - f)), \qquad \text{muscle use} \ge 0.7 \times b\,(1 - f_{bg}) \]</div>
+<p>+0.1 g/min 用于大脑和其他组织（约 6 g/h）。开始时的肝糖原取决于赛前饮食：隔夜空腹约 50 g，清淡早餐约 80 g，高碳水晚餐加早餐约 110 g。低于 40 g 时肝糖原偏低；低于 20 g 时有低血糖风险。</p>
+</div>
+</section>
+<!-- ================= LAB ================= -->
+<section class="method" id="lab">
+<header>
+<span class="num">03</span>
+<h2>实验室测试</h2>
+<p>Test 1 使用代谢车、Tymewear 和指尖乳酸，测量 10 % 坡度跑步的代谢消耗。Test 1b 在两次代谢车测试之间只用 Tymewear 重复该测试。Test 2 就是上文的 GAP 测试。所有计算都在浏览器中基于原始文件完成。</p>
+</header>
+<div class="block" id="lab-t1">
+<h3>Test 1：10 % 坡度代谢测试</h3>
+<ul>
+<li><b>阶段数值：</b>每个 4 分钟阶段最后 60 秒的平均值；每个 1 分钟递增阶段最后 30 秒的平均值。</li>
+<li><b>VO₂max：</b>最高的 30 秒平均值。<b>HRmax：</b>最高的 5 秒平均值。</li>
+<li><b>VT2：</b>VE 对 VCO₂ 的拐点（两段线性拟合，取总平方误差最小者，拐点在 35 % 到 95 % 的数据点之间搜索）。</li>
+<li><b>VT1：</b>V-slope 法，即 VT2 以下各点中 VCO₂ 对 VO₂ 的拐点。两个阈值都可以手动修改。</li>
+<li><b>乳酸核对：</b>LT1 = 基线 + 0.5 mmol/L；LT2 = 改良 Dmax 法（从首次上升 ≥ 0.4 mmol/L 之前的那个点开始，基于最高 3 次的多项式拟合）。</li>
+</ul>
+<p>10 % 坡度的能量消耗，由 VT1 以下的阶段计算（减去静息 VO₂；如果没有静息时段则用总 VO₂）：</p>
+<div class="formula">\[ C_{10} = \operatorname{mean}\frac{VO_{2,\text{kg}} - VO_{2,\text{kg,rest}}}{v} \ \ \text{(ml/kg/m)}, \qquad \text{J/kg/m} = C_{10} \cdot \text{kcal/L}(RER) \cdot 4.184 \] \[ \text{kcal/L}(RER) = 3.815 + 1.232\cdot \operatorname{clamp}(RER,\ 0.7,\ 1.0) \]</div>
+<p>会保存一条心率 → VO₂ 直线（使用至 VT2 + 2 % 的阶段），供 Test 1b 和 Test 2 交叉核对使用。每个区间的平路等效速度等于 10 % 坡度下的跑步机速度乘以 \(f(10)\)（配速则除以 \(f(10)\)）。</p>
+</div>
+<div class="block" id="lab-zones">
+<h3>区间与供能</h3>
+<div class="tbl">
+<table>
+<thead><tr><th>区间</th><th>心率</th><th>计算供能的参考心率</th></tr></thead>
+<tbody>
+<tr><td>Z1</td><td>VT1 心率的 70–90 %</td><td>VT1 心率的 80 %</td></tr>
+<tr><td>Z2</td><td>VT1 心率的 90–100 %</td><td>VT1 心率的 95 %</td></tr>
+<tr><td>Z3</td><td>VT1 至 VT1–VT2 中点</td><td>区间中点</td></tr>
+<tr><td>Z4</td><td>中点至 VT2</td><td>区间中点</td></tr>
+<tr><td>Z5</td><td>高于 VT2</td><td>100 % 碳水</td></tr>
+</tbody>
+</table>
+</div>
+<p>根据气体交换计算供能（Jeukendrup 与 Wallis 2005），VO₂ 和 VCO₂ 单位为 L/min，结果单位为 g/min：</p>
+<div class="formula">\[ \text{CHO} = 4.210\,VCO_2 - 2.962\,VO_2, \qquad \text{fat} = 1.695\,VO_2 - 1.701\,VCO_2 \] \[ \text{kcal/min} = 4.07\,\text{CHO} + 9.75\,\text{fat} \qquad (RER \ge 1:\ \text{kcal/min} = 5.05\,VO_2,\ \text{all CHO}) \]</div>
+</div>
+<div class="block" id="lab-t1b">
+<h3>Test 1b：仅用 Tymewear</h3>
+<ul>
+<li><b>VT1：</b>VE 对心率的拐点。<b>VT2：</b>呼吸频率对心率的拐点（拐点以上的斜率必须至少是以下斜率的 1.3 倍）；如有采样，再加上乳酸阈值。</li>
+<li>每个区间的 VO₂、千卡和供能是沿用参考代谢车 Test 1 的估计值：VO₂ 来自其心率 → VO₂ 直线，碳水占比来自其区间。</li>
+<li>Tymewear 的通气量是相对单位。Test 1 会用同一天的 Tymewear VE → 代谢车 VE 直线把它换算成升。</li>
+<li><b>量程核对：</b>在 VT1 以下，比较由 Tymewear VE 得出的 VO₂ 与由心率得出的 VO₂。差异超过 10 %（衣服贴合度或位置问题）意味着基于 VE 的数值不可比，此时改用基于心率的估计值。</li>
+</ul>
+</div>
+</section>
+<!-- ================= LIMITS ================= -->
+<section class="method" id="limits">
+<header>
+<span class="num">04</span>
+<h2>局限与用途</h2>
+</header>
+<div class="note">这些方法用于支持训练和比赛规划。它们是模型，而不是测量值：若干常数（肠道耐受能力系数、冲击参考值、胃模型）是有依据的估计，仍需验证。它们不构成医疗建议。</div>
+<ul>
+<li>应用的数值已在固定的样本文件上与原始规划器和实验室测试代码进行比对，因此应用和这些公式给出的结果相同。</li>
+<li>欢迎提供修正、你自己的测试数据和验证研究，尤其是关于肠道耐受能力系数和下坡冲击的部分。</li>
+<li>引用格式：<i>MTNATH Open Methods (race planner 1.7.1, lab tests 1.1.0), Kilian Jornet, mtnath.com, 2026.</i></li>
+</ul>
+</section>
+</main>
+</div>
+<footer>
+<div class="wrap">
+<span>MTNATH · <a href="/zh/">mtnath.com</a> · <a href="/zh/instructions/">使用说明</a> · <a href="/zh/legal/">法律信息</a> · </span> <span>方法以 CC BY 4.0 许可发布。供能公式：Jeukendrup 与 Wallis，Int J Sports Med 2005。坡道跑步能量消耗：Minetti 等，J Appl Physiol 2002。</span>
+</div>
+</footer>
+</body>
+</html>
