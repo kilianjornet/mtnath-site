@@ -239,10 +239,13 @@
           <div class="card"><h4>Gel ≥ 40 g CHO</h4><p>Sipped over 5 min with 150–250 ml water.</p></div>
           <div class="card"><h4>Solid food</h4><p>Released over 25 min.</p></div>
           <div class="card"><h4>Fat food</h4><p>Nuts, nut butter, cheese: released over 45 min.</p></div>
+          <div class="card"><h4>Drink mix</h4><p>A flask released over the minutes it is sipped (10–90 min, chosen per race).</p></div>
         </div>
         <div class="formula">\[ \text{absorbed}_t = \min\!\left(\text{pool}_t,\ \frac{C_t}{60}\right) \]
         \[ \text{gut load} = \frac{\text{pool} + 0.5 \cdot \text{pending}}{0.5\, C} \quad \text{(share of what can be absorbed in the next 30 min)} \]</div>
         <p>An intake is placed only where its peak gut load over the next 30 minutes stays at or under the plan's limit: <b>0.85</b> for the safe plan, <b>1.0</b> for the aggressive plan. Among the moments that fit, the earliest one on good terrain wins (not on a descent, before descents, lower on climbs). Each intake covers what was burned and not eaten plus the next 60 minutes of burn, up to the trained capacity.</p>
+        <p><b>Drink mix.</b> A flask is an intake whose carbs are the drink's carbs per ml × the flask volume, with the drink's fructose share. It is released into the gut evenly over its sipping time, like solid food over 25 minutes, and is offered in the same 30-minute search as gels and solid food, under the same gut-load limit (with water and osmolality on: \(R \le 1\)). One flask at a time, finished before the finish. Without osmolality it is part of the fluid plan; with it, its own water and osmoles go into the stomach and it replaces the sweat plan's sips during its minutes (never added on top).</p>
+        <p><b>Prefer drinks or gels.</b> When a gel and a flask both fit at the same minute, the kind not preferred gets a penalty of 10 added to its placement score, so the preferred one is taken. Across different minutes the score alone decides, so with <i>Drinks</i> a gel can still top up while a flask is being sipped, and with <i>Gels</i> a flask is still used where no gel fits. Solid and fat food are never affected. <i>Balanced</i> adds no penalty.</p>
       </div>
 
       <div class="block" id="gut-osmo">
