@@ -1804,10 +1804,10 @@
   "en": "User guide for app.mtnath.com: races, routes, lab tests, recorder, training log and plan, connections, coach sharing and the Team page for coaches.",
   "zh": "app.mtnath.com 用户指南：比赛、路线、实验室测试、记录器、训练日志与计划、连接、与教练共享，以及面向教练的团队（Team）页面。"
  },
- "64a7a96102": {
+ "0eda8f2bdb": {
   "page": "instructions/index.html",
-  "en": "Races on computer and phone: step 3 Profile of the Zegama plan",
-  "zh": "电脑和手机上的 Races：Zegama 比赛计划的第 3 步 Profile"
+  "en": "Races on computer and phone: the elevation profile of the Zegama plan",
+  "zh": "电脑和手机上的 Races：Zegama 比赛计划的海拔剖面图"
  },
  "5f586361fd": {
   "page": "instructions/index.html",
@@ -1859,15 +1859,20 @@
   "en": "Compare on computer and phone: three rides overlaid on speed, heart rate, power, cadence and SmO2",
   "zh": "电脑和手机上的 Compare：三次骑行在速度、心率、功率、踏频和 SmO2 上叠加对比"
  },
- "83885205fe": {
+ "82b23c3199": {
   "page": "instructions/index.html",
-  "en": "Training log on computer and phone: month calendar with sport-coloured cards and weekly totals, and the 12-week summary chart with injury, sick, altitude and heat rows",
-  "zh": "电脑和手机上的训练日志：按运动项目着色的月历卡片和每周总计，以及含伤病、生病、海拔和热行的 12 周汇总图"
+  "en": "Training log, week view on computer and phone: each day with its Sleep, Training and Food cards; Training cards with a sport-coloured header, focus chips and a session profile coloured by intensity; the week column with day bars by sport, key sessions and the intensity bar",
+  "zh": "电脑和手机上的 Training log 周视图：每天的 Sleep、Training 和 Food 卡片；Training 卡片带有运动颜色的标题栏、训练重点标签和按强度着色的训练剖面图；周栏显示按运动分色的每日柱状图、关键训练课和强度条"
  },
- "fd365da107": {
+ "33079bc62d": {
   "page": "instructions/index.html",
-  "en": "Month calendar of June 2025: run cards sage green, bike cards sand, a Trail · Threshold + PB session on 16 June with a black and a red band, and Trail races on 20 and 28 June with 🏁 and a black band",
-  "zh": "2025 年 6 月的月历：跑步卡片为灰绿色，骑行卡片为沙色；6 月 16 日一次 Trail · Threshold + PB 训练带黑色和红色色带；6 月 20 日和 28 日的越野比赛带 🏁 和黑色色带"
+  "en": "Left: the week column with day bars by sport, Run km and m+, key-session chips, time per sport, the Low / Moderate / High intensity bar and the energy per day. Right: a phone showing a pre-race run and a skimo race card with Race and VO2max chips and a profile of three climbs in red and descents in orange",
+  "zh": "左：周栏，包含按运动分色的每日柱状图、Run 公里数和爬升、关键训练课标签、各运动用时、Low / Moderate / High 强度条和每日能量。右：手机上的赛前慢跑卡片和一张滑雪登山比赛卡片，带 Race 和 VO2max 标签，剖面图中三段上坡为红色、下坡为橙色"
+ },
+ "d03bfc6bb6": {
+  "page": "instructions/index.html",
+  "en": "Month view of November 2026 on computer and phone: sport-coloured bars with focus dots, a Project on 14 Nov, a PB on 22 Nov and a CloseCall on 28 Nov, and the week column with key sessions and the intensity bar for each week",
+  "zh": "电脑和手机上 2026 年 11 月的月视图：运动颜色的横条和训练重点圆点，11 月 14 日的 Project、11 月 22 日的 PB 和 11 月 28 日的 CloseCall，以及每周周栏中的关键训练课和强度条"
  },
  "d72cfe3a68": {
   "page": "instructions/index.html",
@@ -2314,10 +2319,10 @@
   "en": "2. Races — race planner",
   "zh": "2. Races — 比赛规划器"
  },
- "d690f43075": {
+ "d1af5ea0d0": {
   "page": "instructions/index.html",
-  "en": "Races turns a GPX, a target time and your physiology into a full race plan: pace and arrival time at every aid station, weather along the course, energy burned, a gut-safe nutrition plan, caffeine timing, what to carry and how you will finish. A plan is built in 10 steps; on a computer they run down the left side, on a phone they are tabs across the top. <strong>Save</strong> (top right) stores the race; <strong>←</strong> goes back to your list.",
-  "zh": "Races 把一个 GPX、一个目标时间和你的生理数据变成一份完整的比赛计划：每个补给站的配速和到达时间、赛道沿途的天气、能量消耗、肠道安全的营养计划、咖啡因摄入时间、需要携带的物品，以及你完赛时的状态。计划分 10 个步骤完成；在电脑上它们排列在左侧，在手机上是顶部的标签。<strong>Save</strong>（右上角）保存比赛；<strong>←</strong> 返回比赛列表。"
+  "en": "Races turns a GPX, a target time and your physiology into a full race plan: pace and arrival time at every aid station, weather along the course, energy burned, a gut-safe nutrition plan, caffeine timing, what the race asks of you and how your training compares, what to carry and how you will finish. A plan is built in 11 steps; on a computer they run down the left side, on a phone they are tabs across the top. <strong>Save</strong> (top right) stores the race; <strong>←</strong> goes back to your list.",
+  "zh": "Races 把一个 GPX、一个目标时间和你的生理数据变成一份完整的比赛计划：每个补给站的配速和到达时间、赛道沿途的天气、能量消耗、肠道安全的营养计划、咖啡因摄入时间、比赛对你的要求以及你的训练与之对比如何、需要携带的物品，以及你完赛时的状态。计划分 11 个步骤完成；在电脑上它们排列在左侧，在手机上是顶部的标签。<strong>Save</strong>（右上角）保存比赛；<strong>←</strong> 返回比赛列表。"
  },
  "fb1ef295d7": {
   "page": "instructions/index.html",
@@ -2364,10 +2369,10 @@
   "en": "1 Race",
   "zh": "1 Race"
  },
- "c0c2437a7d": {
+ "67859abacb": {
   "page": "instructions/index.html",
-  "en": "Load the GPX; set start date, start time and target moving time; set fatigue (% slower by the finish); add aid stations by name and km (optional manual ETA). Tap <strong>Process route &amp; fetch weather</strong>.",
-  "zh": "加载 GPX；设置出发日期、出发时间和目标移动时间；设置疲劳程度（到终点时慢多少 %）；按名称和公里数添加补给站（可选手动预计到达时间）。点 <strong>Process route &amp; fetch weather</strong>。"
+  "en": "Load the GPX; set start date, start time and target moving time; set fatigue (% slower by the finish); add aid stations by name and km (optional manual ETA). Tap <strong>Process route &amp; fetch weather</strong>. Under Fatigue, a <a href=\"#target-suggestion\">suggested target time and Fatigue %</a> from your own training.",
+  "zh": "加载 GPX；设置出发日期、出发时间和目标移动时间；设置疲劳程度（到终点时慢多少 %）；按名称和公里数添加补给站（可选手动预计到达时间）。点 <strong>Process route &amp; fetch weather</strong>。Fatigue 下方会根据你自己的训练给出<a href=\"#target-suggestion\">建议目标时间和 Fatigue %</a>。"
  },
  "1fe9bbd958": {
   "page": "instructions/index.html",
@@ -2389,20 +2394,20 @@
   "en": "Glycogen stores, energy cost at the finish, fluid target",
   "zh": "糖原储备、完赛时的能量消耗、补液目标"
  },
- "14a844bd6d": {
+ "484d5c6bb0": {
   "page": "instructions/index.html",
-  "en": "3 Profile",
-  "zh": "3 Profile"
+  "en": "3 Demands of the event (DoE)",
+  "zh": "3 Demands of the event（DoE，赛事需求）"
  },
- "3e40f93552": {
+ "6b7999f288": {
   "page": "instructions/index.html",
-  "en": "Toggle Day/night, Weather, Gradient, Aid stations; <strong>Full screen</strong>",
-  "zh": "切换 Day/night、Weather、Gradient、Aid stations；<strong>Full screen</strong>"
+  "en": "Read the elevation profile (Day/night, Weather, Gradient, Aid stations, Terrain; <strong>Full screen</strong>); mark the terrain along the course; write the gear; compare the race with your training (see <a href=\"#demands-of-the-event\">below</a>)",
+  "zh": "查看海拔剖面图（Day/night、Weather、Gradient、Aid stations、Terrain；<strong>Full screen</strong>）；标记赛道沿途的地形；填写装备；把比赛与你的训练对比（见<a href=\"#demands-of-the-event\">下文</a>）"
  },
- "b235f7fb1c": {
+ "a594b1707e": {
   "page": "instructions/index.html",
-  "en": "Elevation profile coloured by gradient with sunrise/sunset, forecast and temperature",
-  "zh": "按坡度着色的海拔剖面图，带日出/日落、天气预报和气温"
+  "en": "What the race asks of you: key numbers, climbs / descents / flats, time per terrain, gear, the race loads, race vs you and suggestions for your training plan",
+  "zh": "比赛对你的要求：关键数据、上坡/下坡/平路、各地形用时、装备、比赛负荷、比赛与你的对比，以及给训练计划的建议"
  },
  "120177ef6f": {
   "page": "instructions/index.html",
@@ -2439,15 +2444,15 @@
   "en": "6 Nutrition",
   "zh": "6 Nutrition"
  },
- "ef7ea1db2b": {
+ "6be8cc2136": {
   "page": "instructions/index.html",
-  "en": "Pick the products in your pack",
-  "zh": "选择你背包里的产品"
+  "en": "Pick the products in your pack; optionally turn on a <strong>drink mix</strong> (see <a href=\"#drink-mix\">below</a>) and choose whether to prefer drinks or gels",
+  "zh": "选择你背包里的产品；可选择打开<strong>能量饮料</strong>（见<a href=\"#drink-mix\">下文</a>），并选择优先用饮料还是能量胶"
  },
- "0086c5f2cb": {
+ "8c673ca1d8": {
   "page": "instructions/index.html",
-  "en": "Intake sized to the CHO you burn, capped by gut capacity, placed at the lowest-risk moment (before descents, low on climbs)",
-  "zh": "摄入量按你消耗的碳水确定，以肠道耐受能力为上限，并安排在风险最低的时刻（下坡之前、上坡的低处）"
+  "en": "Intake sized to the CHO you burn, capped by gut capacity, placed at the lowest-risk moment (before descents, low on climbs): gels, solid food and drink-mix flasks sipped over time",
+  "zh": "摄入量按你消耗的碳水确定，以肠道耐受能力为上限，并安排在风险最低的时刻（下坡之前、上坡的低处）：能量胶、固体食物，以及在一段时间内小口喝完的能量饮料"
  },
  "532d69bfe9": {
   "page": "instructions/index.html",
@@ -2479,10 +2484,10 @@
   "en": "9 Totals",
   "zh": "9 Totals"
  },
- "90fd88477d": {
+ "e96b970990": {
   "page": "instructions/index.html",
-  "en": "Carbs, fluid, sodium, calories vs. burned; glycogen left; body estimate at the finish (weight, water and fat loss) Estimated time spend in uphill, flat and downhill.",
-  "zh": "碳水、液体、钠、热量与消耗量的对比；剩余糖原；完赛时的身体估计（体重、水分和脂肪减少）；上坡、平路和下坡的预计用时。"
+  "en": "Carbs, fluid, sodium, calories vs. burned; glycogen left; body estimate at the finish (weight, water and fat loss). The uphill / downhill / flat table is now in step 3.",
+  "zh": "碳水、液体、钠、热量与消耗量的对比；剩余糖原；完赛时的身体估计（体重、水分和脂肪减少）。上坡/下坡/平路表格现在位于第 3 步。"
  },
  "a019c75cd2": {
   "page": "instructions/index.html",
@@ -2514,10 +2519,10 @@
   "en": "Plan vs what really happened: time, carbs, gut load, liver glycogen per section, and what went off plan",
   "zh": "计划与实际情况的对比：用时、碳水、肠道负荷、每段的肝糖原，以及哪些地方偏离了计划"
  },
- "531a5f4633": {
+ "c94d0303ef": {
   "page": "instructions/index.html",
-  "en": "Step 3 (Profile) on a computer, with the steps on the left, and on a phone, with the steps as tabs. Screenshots on this page show the computer on the left and the phone on the right.",
-  "zh": "第 3 步（Profile）在电脑上的样子，步骤在左侧；以及在手机上的样子，步骤为标签。本页截图中左边是电脑，右边是手机。"
+  "en": "The elevation profile at the top of step 3 (Demands of the event) on a computer, with the steps on the left, and on a phone, with the steps as tabs. Screenshots on this page show the computer on the left and the phone on the right.",
+  "zh": "第 3 步（Demands of the event）顶部的海拔剖面图在电脑上的样子，步骤在左侧；以及在手机上的样子，步骤为标签。本页截图中左边是电脑，右边是手机。"
  },
  "98422aeaa4": {
   "page": "instructions/index.html",
@@ -2543,6 +2548,211 @@
   "page": "instructions/index.html",
   "en": "<strong>Plan the gut first.</strong> Set the trained gut capacity honestly (g CHO/h): it caps every intake, and the GI profile shows where you would be at risk if you ate everything you burn.",
   "zh": "<strong>先规划肠道。</strong>如实设置经过训练的肠道耐受能力（g CHO/h）：它是每次摄入的上限，而胃肠剖面会显示如果你把消耗的全部吃回去，哪些地方会有风险。"
+ },
+ "e1ff5e293d": {
+  "page": "instructions/index.html",
+  "en": "Suggested target time and Fatigue %",
+  "zh": "建议目标时间和 Fatigue %"
+ },
+ "c50ec51248": {
+  "page": "instructions/index.html",
+  "en": "In <strong>1 Race</strong>, under the Fatigue field, your own races get a <strong>suggested target time and Fatigue %</strong> worked out from your own training. Nothing is filled in by itself:",
+  "zh": "在 <strong>1 Race</strong> 的 Fatigue 字段下方，你自己的比赛会得到一个根据你自己的训练算出的<strong>建议目标时间和 Fatigue %</strong>。它不会自动填写："
+ },
+ "2326906277": {
+  "page": "instructions/index.html",
+  "en": "<code>💡 Suggested: 10:13 (9:42 – 10:44) · Fatigue 8 % · from your best 10 h of the last 12 weeks</code>",
+  "zh": "<code>💡 Suggested: 10:13 (9:42 – 10:44) · Fatigue 8 % · from your best 10 h of the last 12 weeks</code>"
+ },
+ "7e32a5c0a9": {
+  "page": "instructions/index.html",
+  "en": "<strong>Use 10:13</strong> and <strong>Use 8 %</strong> each fill only their own field. <strong>Details</strong> shows where every number comes from, with links to the activities and past races used. <strong>Not now</strong> hides it on this device until the suggestion changes.",
+  "zh": "<strong>Use 10:13</strong> 和 <strong>Use 8 %</strong> 各自只填写自己的字段。<strong>Details</strong> 显示每个数字的来源，并链接到所用的活动和过去的比赛。<strong>Not now</strong> 在此设备上隐藏它，直到建议发生变化。"
+ },
+ "727a5742ea": {
+  "page": "instructions/index.html",
+  "en": "The same line is on <strong>3 Demands of the event</strong>, above Race vs you. Your coach sees it (and can use it) when your coach link shares <strong>Training</strong> and <strong>Races</strong>, and Claude can read it through the connector.",
+  "zh": "同一行也出现在 <strong>3 Demands of the event</strong> 中 Race vs you 的上方。当你的教练链接共享了 <strong>Training</strong> 和 <strong>Races</strong> 时，教练可以看到（并使用）它；Claude 也能通过连接器读取它。"
+ },
+ "f99ed93ed1": {
+  "page": "instructions/index.html",
+  "en": "<strong>How it is worked out</strong>",
+  "zh": "<strong>计算方法</strong>"
+ },
+ "20da471e56": {
+  "page": "instructions/index.html",
+  "en": "<strong>Starting pace from your performance curve.</strong> The app takes your Run performance curves of the last 12 weeks (26 if there is too little): the best GAP you held for about the race's duration, and the GAP drift of that effort as the Fatigue %. Your planner's own pace model then runs the course at that pace, and the app finds the duration where the course takes as long as the effort it came from. For races up to 4 h, your best efforts from 20 min are also stretched to the race's length (Riegel), and used when faster, because training rarely holds race pace for the whole race.",
+  "zh": "<strong>由表现曲线得到起始配速。</strong>应用取你最近 12 周（数据太少时为 26 周）的跑步表现曲线：你在大约比赛时长内保持的最佳 GAP，以及那次努力的 GAP 漂移，作为 Fatigue %。然后用规划器自己的配速模型按这个配速跑完赛道，并找到赛道用时与所依据努力时长相等的那个时长。对于 4 小时以内的比赛，你 20 分钟以上的最佳努力也会被延伸到比赛长度（Riegel 公式），若更快则采用，因为训练很少能以比赛配速坚持整场比赛那么久。"
+ },
+ "076362cc41": {
+  "page": "instructions/index.html",
+  "en": "<strong>Races longer than your curve</strong> use your <strong>long runs</strong> (4 h or more): the starting pace comes from recent long runs that cover at least 40 % of the race's grade-adjusted km, the most recent and longest counting most; the Fatigue % comes from the long run closest in length, scaled up to the race's length (and fitted to you once you have three long runs of different lengths). Above 60 % the line warns you.",
+  "zh": "<strong>比你的表现曲线更长的比赛</strong>使用你的<strong>长距离跑</strong>（4 小时以上）：起始配速来自近期覆盖比赛坡度调整距离至少 40 % 的长跑，越近、越长的权重越大；Fatigue % 来自长度最接近的那次长跑，再按比赛长度放大（当你有三次不同长度的长跑后，会按你自己的数据拟合）。超过 60 % 时会给出提醒。"
+ },
+ "f8058a8864": {
+  "page": "instructions/index.html",
+  "en": "<strong>Adjusted for this race</strong> against the runs the pace came from: <strong>Terrain</strong> (the race's terrain from Demands of the event, against your own pace on each terrain from your saved terrain parts), <strong>Altitude</strong> (from 1500 m, from the SpO₂ table in My profile), <strong>Heat</strong> (WBGT above 18 °C), <strong>Night</strong> (the hours in the dark) and <strong>Pack</strong> (the weight you carry). Details lists each one with its minutes and a tick to leave it out. Heat and Pack start left out until they have been checked against real races.",
+  "zh": "<strong>针对这场比赛的调整</strong>，与配速所依据的那些跑步相比：<strong>Terrain</strong>（地形：来自 Demands of the event 的比赛地形，对比你已保存的地形段中你在各地形上的配速）、<strong>Altitude</strong>（海拔：1500 米以上，依据“我的档案”中的 SpO₂ 表）、<strong>Heat</strong>（高温：WBGT 高于 18 °C）、<strong>Night</strong>（夜间：天黑的时长）和 <strong>Pack</strong>（背负重量）。Details 列出每一项及其分钟数，并可勾选不计入。Heat 和 Pack 默认不计入，直到它们经过真实比赛的检验。"
+ },
+ "2e2007882e": {
+  "page": "instructions/index.html",
+  "en": "<strong>Your race-day factor.</strong> Each of your past races (up to 10: linked in Post-race, or a Training card with Focus Race) is suggested again with only the data from before it, and compared with what you actually ran. The target is the suggestion × that factor (0.97 without past races), and the range comes from how much those races varied (at least ± 5 %).",
+  "zh": "<strong>你的比赛日系数。</strong>你过去的每场比赛（最多 10 场：在 Post-race 中关联，或带 Race 焦点的训练卡片）都只用它之前的数据重新给出建议，再与你实际跑出的成绩对比。目标 = 建议 × 该系数（没有过去比赛时为 0.97），区间来自这些比赛的波动（至少 ± 5 %）。"
+ },
+ "eff945babf": {
+  "page": "instructions/index.html",
+  "en": "Demands of the event (3 DoE)",
+  "zh": "赛事需求（3 DoE）"
+ },
+ "3b6ce24d39": {
+  "page": "instructions/index.html",
+  "en": "Step 3 puts in one page everything the race asks of you, and sets it beside your training, so you know what to train before race day. The elevation profile stays at the top (with a new <strong>Terrain</strong> layer); the cards follow below it. Old links to step 3 Profile open this page.",
+  "zh": "第 3 步把比赛对你的所有要求集中在一页上，并把它们与你的训练放在一起，让你知道比赛日之前需要练什么。海拔剖面图仍在页面顶部（新增 <strong>Terrain</strong> 图层），下面是各个卡片。指向原来第 3 步 Profile 的旧链接会打开这一页。"
+ },
+ "4d4ce73b15": {
+  "page": "instructions/index.html",
+  "en": "Card",
+  "zh": "卡片"
+ },
+ "b16057ec6e": {
+  "page": "instructions/index.html",
+  "en": "What you see or do",
+  "zh": "你会看到或可以做什么"
+ },
+ "5fa6985694": {
+  "page": "instructions/index.html",
+  "en": "Key numbers",
+  "zh": "Key numbers（关键数据）"
+ },
+ "b2d3428751": {
+  "page": "instructions/index.html",
+  "en": "Distance, D+ / D−, finish time; climbs, descents and flats (count, km, time, % of the race); the longest climb (+ m, grade, time, m/h), the steepest climb of 200 m+ or more, the longest descent; the highest point and the time above 1500 / 2500 / 3500 m; temperature along the race and WBGT; day, twilight and night hours; energy (kcal, carbs burned); time in each zone of My profile.",
+  "zh": "距离、累计爬升/下降、完赛时间；上坡、下坡和平路（数量、公里数、用时、占比赛的 %）；最长的上坡（爬升米数、坡度、用时、m/h）、爬升 200 米以上的最陡上坡、最长的下坡；最高点以及在 1500 / 2500 / 3500 米以上的时间；沿途气温和 WBGT；白天、晨昏和夜间的小时数；能量（kcal、消耗的碳水）；在“我的档案”各区间中的时间。"
+ },
+ "7ff5a6dafd": {
+  "page": "instructions/index.html",
+  "en": "Sections",
+  "zh": "Sections（路段）"
+ },
+ "676bef9f5b": {
+  "page": "instructions/index.html",
+  "en": "Every climb, descent and flat stretch (km from–to, distance, + / − m, grade, time), with its terrain. It moved here from 9 Totals.",
+  "zh": "每一段上坡、下坡和平路（起止公里、距离、爬升/下降米数、坡度、用时）及其地形。此表从第 9 步 Totals 移到了这里。"
+ },
+ "e7d721bc9a": {
+  "page": "instructions/index.html",
+  "en": "Terrain",
+  "zh": "Terrain（地形）"
+ },
+ "dd14cfccec": {
+  "page": "instructions/index.html",
+  "en": "The course cut into terrain parts, as in the Visualizer: Trail, Technical trail, Off trail, Mountain… (Ski: Track, Bootpack, Steep, Descent…), with a technical grade where the terrain has one. <strong>Suggest from the map</strong> reads OpenStreetMap trails and the ground slope; or <strong>Mark terrain</strong> by hand: tap the profile or the band to place a cut mark (or type its km), <strong>Split at the mark</strong>, <strong>Cut at the N climbs, descents and flats</strong>, drag along the band to make a selection a part, join parts. <strong>Save terrain</strong>, then Save the race. <strong>Time per terrain</strong> lists each terrain, longest first.",
+  "zh": "与可视化工具一样，把赛道切分成若干地形段：Trail、Technical trail、Off trail、Mountain……（滑雪：Track、Bootpack、Steep、Descent……），在有难度等级的地形上可填写技术等级。<strong>Suggest from the map</strong> 读取 OpenStreetMap 的步道和地面坡度；也可以用 <strong>Mark terrain</strong> 手动标记：点剖面图或地形条放置切分标记（或输入公里数），<strong>Split at the mark</strong>，<strong>Cut at the N climbs, descents and flats</strong>，沿地形条拖动把选中的一段设为一个地形段，合并地形段。点 <strong>Save terrain</strong>，然后保存比赛。<strong>Time per terrain</strong> 按用时从长到短列出各地形。"
+ },
+ "adb4966611": {
+  "page": "instructions/index.html",
+  "en": "A free text of what you race with (\"Poles from km 20, 2 kg pack, headlamp from 20:00\"), <strong>Poles</strong> (none / part of the race / all of it), <strong>Weight carried</strong> (the race's pack mass from step 2) and the Lab → Gear items you race with, with their km so far.",
+  "zh": "用文字写下你比赛时用的装备（“第 20 公里起用手杖，2 kg 背包，20:00 起戴头灯”）、<strong>Poles</strong>（不用 / 部分赛段 / 全程）、<strong>Weight carried</strong>（第 2 步中的背包重量），以及你比赛时使用的 Lab → Gear 物品及其已用公里数。"
+ },
+ "cfb6212c8b": {
+  "page": "instructions/index.html",
+  "en": "Race loads",
+  "zh": "Race loads（比赛负荷）"
+ },
+ "e7756d20d8": {
+  "page": "instructions/index.html",
+  "en": "The race in the same units as your Training log: NM (km-eq), Met., Heat (heat-min), O2 (%·h) and Cognitive. Tap one to see how it was worked out.",
+  "zh": "用与训练日志相同的单位表示这场比赛：NM（km-eq）、Met.、Heat（heat-min）、O2（%·h）和 Cognitive。点其中一项可查看计算方法。"
+ },
+ "628e3e0fab": {
+  "page": "instructions/index.html",
+  "en": "Race vs you",
+  "zh": "Race vs you（比赛与你）"
+ },
+ "e4b7b66935": {
+  "page": "instructions/index.html",
+  "en": "Each demand of the race (duration, longest climb, D+, D−, each terrain, heat, altitude, night, pack, poles, carbs) against your best session and your biggest week in the last 8 / 12 / 26 / 52 weeks: ✓ done, ≈ close, ✗ not yet.",
+  "zh": "比赛的每项要求（时长、最长上坡、累计爬升、累计下降、各种地形、高温、海拔、夜间、背包、手杖、碳水）与你过去 8 / 12 / 26 / 52 周内最好的一次训练和训练量最大的一周对比：✓ 已做到，≈ 接近，✗ 尚未做到。"
+ },
+ "204325b484": {
+  "page": "instructions/index.html",
+  "en": "Suggestions for the plan",
+  "zh": "Suggestions for the plan（训练计划建议）"
+ },
+ "32f04d2a76": {
+  "page": "instructions/index.html",
+  "en": "From the gaps: season goals for the 8 weeks before the race (heat, O2, NM sessions), season rows to fill in (Night h, D− m, the race's terrains, Pack kg) and library sessions (longest climb, longest descent, night run, heat session, long run with pack / poles). Nothing is ticked; tick what you want and tap <strong>Apply</strong>, then confirm. Nothing is written to your plan before that.",
+  "zh": "根据差距给出：比赛前 8 周的赛季目标（高温、O2、NM 训练课）、需要填写的赛季行（Night h、D− m、比赛中的地形、Pack kg），以及训练库中的训练课（最长上坡、最长下坡、夜跑、高温训练、带背包/手杖的长距离）。默认都不勾选；勾选你想要的，点 <strong>Apply</strong> 并确认。在此之前不会写入你的计划。"
+ },
+ "0571a8739a": {
+  "page": "instructions/index.html",
+  "en": "<strong>Simple</strong> fields (Account → Fields to fill in) fold Race loads and Race vs you under <strong>Advanced: race loads and race vs you</strong>.",
+  "zh": "选择 <strong>Simple</strong> 字段（Account → Fields to fill in）时，Race loads 和 Race vs you 会折叠在 <strong>Advanced: race loads and race vs you</strong> 下。"
+ },
+ "3991e99909": {
+  "page": "instructions/index.html",
+  "en": "The <strong>PDF</strong> and <strong>CSV</strong> exports end with a Demands of the event section (key numbers, time per terrain, gear).",
+  "zh": "<strong>PDF</strong> 和 <strong>CSV</strong> 导出的末尾有一个 Demands of the event 部分（关键数据、各地形用时、装备）。"
+ },
+ "ccb3bd851e": {
+  "page": "instructions/index.html",
+  "en": "Your coach sees the page through your coach link, with race vs you only when the link shares <strong>Training</strong>. A public shared race shows the race's demands without race vs you.",
+  "zh": "你的教练可以通过教练链接看到这一页；只有当链接共享了 <strong>Training</strong> 时才能看到 Race vs you。公开共享的比赛会显示比赛的要求，但没有 Race vs you。"
+ },
+ "79395a15c5": {
+  "page": "instructions/index.html",
+  "en": "The load constants are starting estimates: use them to compare a race with your own training, not with other athletes.",
+  "zh": "负荷的常数是初始估计值：用它们把比赛和你自己的训练对比，而不是和其他运动员对比。"
+ },
+ "f845543035": {
+  "page": "instructions/index.html",
+  "en": "Drink mix in the nutrition plan",
+  "zh": "营养计划中的能量饮料（Drink mix）"
+ },
+ "703dd2e6c0": {
+  "page": "instructions/index.html",
+  "en": "Besides gels and solid food, the nutrition plan can use a <strong>drink mix</strong>: a flask of a carb drink sipped over a set time. Spread over 30–60 minutes it gets carbs in where a gel taken at once would overload the gut, so on long climbs or a low gut capacity the plan can reach more carbs.",
+  "zh": "除了能量胶和固体食物，营养计划还可以使用<strong>能量饮料</strong>：一壶含碳水的饮料，在设定的时间内小口喝完。把它分摊到 30–60 分钟里，可以在一次吞下能量胶会让肠道超负荷的地方补进碳水，所以在长爬坡或肠道耐受能力较低时，计划能补到更多碳水。"
+ },
+ "3b407a0f33": {
+  "page": "instructions/index.html",
+  "en": "In <strong>6 Nutrition</strong>, under <em>Products in your pack</em>, turn on <strong>Drink 1</strong> (and <strong>Drink 2</strong> if you carry a second mix).",
+  "zh": "在 <strong>6 Nutrition</strong> 的 <em>Products in your pack</em> 下，打开 <strong>Drink 1</strong>（如果你带第二种饮料，再打开 <strong>Drink 2</strong>）。"
+ },
+ "19f07e4414": {
+  "page": "instructions/index.html",
+  "en": "For each: choose the <strong>drink</strong> (any drink with carbs in your product library, e.g. Maurten Drink Mix 160), the <strong>flask</strong> (150, 250, 330, 500 or 750 ml) and how long it is <strong>sipped over</strong> (10–90 min). The row shows the carbs per flask and per hour.",
+  "zh": "为每一项选择<strong>饮料</strong>（产品库中任何含碳水的饮料，例如 Maurten Drink Mix 160）、<strong>水壶</strong>（150、250、330、500 或 750 ml）以及<strong>小口喝完所需的时间</strong>（sipped over，10–90 分钟）。这一行会显示每壶和每小时的碳水。"
+ },
+ "74f9f6fd85": {
+  "page": "instructions/index.html",
+  "en": "<strong>When a gel and a flask both fit, prefer</strong> Balanced, Drinks or Gels. <em>Drinks</em> takes a flask first and a gel only where no flask fits; <em>Gels</em> the other way round. Solid food and fat food are never affected.",
+  "zh": "<strong>When a gel and a flask both fit, prefer</strong>：Balanced、Drinks 或 Gels。<em>Drinks</em> 优先用水壶，只在放不下水壶的地方用能量胶；<em>Gels</em> 则相反。固体食物和高脂食物不受影响。"
+ },
+ "f487f2ce60": {
+  "page": "instructions/index.html",
+  "en": "The plan places a flask like any other intake, only where the gut load stays under the limit, <strong>one flask at a time</strong>, and finished before the finish line.",
+  "zh": "计划像安排其他摄入一样安排水壶：只放在肠道负荷不超过上限的地方，<strong>一次一壶</strong>，并在终点前喝完。"
+ },
+ "97a2cc224f": {
+  "page": "instructions/index.html",
+  "en": "The flask is part of your fluid: drink plain water only to make up the rest. With <em>Take water &amp; osmolality into account</em> on, it needs no water before or after: its own water and concentration go into the stomach, and it replaces the plain water of the sweat plan while it is sipped.",
+  "zh": "这壶饮料计入你的补液量：只需再喝白水补足其余部分。打开 <em>Take water &amp; osmolality into account</em> 时，它前后不需要额外喝水：它自身的水分和浓度会进入胃，并在小口喝的这段时间里代替出汗计划中的白水。"
+ },
+ "2acf577bce": {
+  "page": "instructions/index.html",
+  "en": "In the plan table, PDF and CSV a flask reads like <code>Drink Mix 160 · 500 ml over 30 min</code>; on the intakes chart it is a teal bar along the stretch sipped, labelled carbs and minutes (<code>40 - 30'</code>).",
+  "zh": "在计划表、PDF 和 CSV 中，水壶显示为 <code>Drink Mix 160 · 500 ml over 30 min</code>；在摄入图上，它是一条沿小口饮用路段的青绿色条，标有碳水和分钟数（<code>40 - 30'</code>）。"
+ },
+ "f60437e557": {
+  "page": "instructions/index.html",
+  "en": "<strong>Add GI proposal</strong> (7 Aid stations) puts the flasks in the segment's flasks, and plain water only for the rest. The Packing list counts them.",
+  "zh": "<strong>Add GI proposal</strong>（7 Aid stations）会把水壶放进该赛段的水壶中，其余部分只用白水。Packing list 会统计它们。"
+ },
+ "7af79904ce": {
+  "page": "instructions/index.html",
+  "en": "After the race, Post-race replays a flask over its minutes; an Intake entry of a drink logged on the race card still counts at once.",
+  "zh": "赛后，Post-race 会按分钟重放一壶饮料；在比赛卡片上记录的饮料 Intake 条目仍按一次性摄入计算。"
  },
  "2caf3a3d0c": {
   "page": "instructions/index.html",
@@ -4399,10 +4609,10 @@
   "en": "6. Compare — activities on top of each other",
   "zh": "6. Compare — 叠加对比活动"
  },
- "17e723926c": {
+ "3d8e78d083": {
   "page": "instructions/index.html",
-  "en": "Compare overlays up to 4 activities on the same graphs, one colour each, so you can see how the same climb, test or session changed over weeks. Open it from <strong>Lab → Compare activities</strong>.",
-  "zh": "Compare 在同一组图表上叠加最多 4 个活动，每个一种颜色，让你看到同一段爬坡、同一项测试或同一种训练在几周内的变化。从 <strong>Lab → Compare activities</strong> 打开。"
+  "en": "Compare overlays up to 4 activities (20 in a study, see <a href=\"#studies\">below</a>) on the same graphs, one colour each, so you can see how the same climb, test or session changed over weeks. Open it from <strong>Lab → Compare activities</strong>.",
+  "zh": "Compare 在同一组图表上叠加最多 4 个活动（研究中最多 20 个，见<a href=\"#studies\">下文</a>），每个一种颜色，让你看到同一段爬坡、同一项测试或同一种训练在几周内的变化。从 <strong>Lab → Compare activities</strong> 打开。"
  },
  "5e63ba68d6": {
   "page": "instructions/index.html",
@@ -4474,6 +4684,66 @@
   "en": "A match covers at least 80 % of the part in one go, stays within 50 m of it and goes the same way. If you went over the place twice in one activity, each pass is tried. The first search may take a moment while older activities are prepared (once). For a part you run often, save it as a <strong>Segment</strong> in the Visualizer instead (section 4): it keeps every time for you.",
   "zh": "匹配项需要一次性覆盖该部分至少 80 %、始终在其 50 米范围内，并且方向相同。如果你在一个活动中两次经过这个地方，每一次都会被尝试。第一次搜索可能需要一点时间来准备较早的活动（只需一次）。对于你经常跑的路段，更好的做法是在可视化工具中把它保存为 <strong>Segment</strong>（第 4 节）：它会为你保留每一次成绩。"
  },
+ "f70fd31c2e": {
+  "page": "instructions/index.html",
+  "en": "Studies: several athletes' files",
+  "zh": "研究（Studies）：多名运动员的文件"
+ },
+ "478cf9fc14": {
+  "page": "instructions/index.html",
+  "en": "A <strong>study</strong> is a comparison of several athletes' files, for researchers and coaches. The files stay in the study: they are not added to your Visualizer or your Training log.",
+  "zh": "<strong>研究</strong>是对多名运动员文件的对比，面向研究人员和教练。这些文件只保存在研究中：不会加入你的可视化工具或训练日志。"
+ },
+ "970af6d93e": {
+  "page": "instructions/index.html",
+  "en": "In Compare, tap <strong>Import a study</strong>, then <strong>Choose files</strong> or <strong>Choose a folder</strong> (one sub-folder per athlete).",
+  "zh": "在 Compare 中点 <strong>Import a study</strong>，然后点 <strong>Choose files</strong> 或 <strong>Choose a folder</strong>（每名运动员一个子文件夹）。"
+ },
+ "59420871db": {
+  "page": "instructions/index.html",
+  "en": "Each file is recognised by its content: activity files (.fit, .tcx, .gpx, .csv), EEG (Mind Monitor, BrainBit), metabolic cart (SpiroFit, Calibre), Tymewear, and the <strong>DATA template</strong> (download it there: <code>athlete,time,type,value,unit,label,note</code>, time as a clock time or h:mm:ss from the athlete's first activity).",
+  "zh": "每个文件按内容识别：活动文件（.fit、.tcx、.gpx、.csv）、EEG（Mind Monitor、BrainBit）、代谢车（SpiroFit、Calibre）、Tymewear，以及 <strong>DATA template</strong>（在那里下载：<code>athlete,time,type,value,unit,label,note</code>，时间为时刻或从该运动员第一个活动开始的 h:mm:ss）。"
+ },
+ "fc76d2e35a": {
+  "page": "instructions/index.html",
+  "en": "A table lists every file with its kind, athlete, start and length. The athlete is guessed from the folder, the device serial or the file names, and can be changed; a file without a start asks for one; the same file twice is read once; <strong>Leave out</strong> skips a file. Tap <strong>Add to the study</strong>.",
+  "zh": "一个表格列出每个文件的类型、运动员、开始时间和时长。运动员会根据文件夹、设备序列号或文件名自动猜测，可以修改；没有开始时间的文件需要填写；同一文件只读取一次；<strong>Leave out</strong> 可跳过某个文件。点 <strong>Add to the study</strong>。"
+ },
+ "7fd57a6f99": {
+  "page": "instructions/index.html",
+  "en": "Files that overlap in time are merged only within one athlete, never across athletes. EEG and DATA go onto the athlete's activity they fall in (± 30 min), else into a slot of their own.",
+  "zh": "时间重叠的文件只在同一名运动员内合并，绝不跨运动员合并。EEG 和 DATA 会放到其时间所在的该运动员活动上（± 30 分钟），否则单独成为一个槽位。"
+ },
+ "c3977aafea": {
+  "page": "instructions/index.html",
+  "en": "Up to <strong>20</strong> activities (a normal comparison keeps 4), each with its colour and the athlete's initials; <strong>Hide / Show</strong> one at a time.",
+  "zh": "最多 <strong>20</strong> 个活动（普通对比仍为 4 个），每个有自己的颜色和运动员姓名首字母；<strong>Hide / Show</strong> 可逐个隐藏或显示。"
+ },
+ "44d5c254c2": {
+  "page": "instructions/index.html",
+  "en": "Line them up <strong>From each start</strong>, <strong>By the clock</strong> (time of day: athletes who started together stay together) or <strong>By the course</strong> (distance axis: each one placed on the same track, so a mass-start race lines up by km).",
+  "zh": "对齐方式：<strong>From each start</strong>（各自从开始）、<strong>By the clock</strong>（按时刻：一起出发的运动员保持在一起）或 <strong>By the course</strong>（按赛道：距离轴，每个活动都放到同一条轨迹上，因此集体出发的比赛按公里对齐）。"
+ },
+ "17c2e492cf": {
+  "page": "instructions/index.html",
+  "en": "<strong>+ DATA</strong> adds a value to one athlete's slot (the Training log's DATA types). <strong>Zones per athlete</strong> sets each athlete's own heart-rate limits, FTP and paces, so time in zones uses theirs, never yours.",
+  "zh": "<strong>+ DATA</strong> 为某名运动员的槽位添加数值（使用训练日志的 DATA 类型）。<strong>Zones per athlete</strong> 设置每名运动员自己的心率界限、FTP 和配速，因此区间用时使用他们自己的区间，而不是你的。"
+ },
+ "83ffdcfefc": {
+  "page": "instructions/index.html",
+  "en": "<strong>Downloads</strong>: a slot as CSV (one row a second, with EEG and the heart-rate zone) plus its DATA, or JSON; <strong>Download all</strong> as one ZIP (CSV or JSON) with every slot, an athletes list, a codebook, a README and the original files. Tick <strong>Crops only</strong> to export just the cropped parts.",
+  "zh": "<strong>下载</strong>：单个槽位为 CSV（每秒一行，含 EEG 和心率区间）及其 DATA，或 JSON；<strong>Download all</strong> 为一个 ZIP（CSV 或 JSON），包含所有槽位、运动员列表、字段说明（codebook）、README 和原始文件。勾选 <strong>Crops only</strong> 只导出裁剪的部分。"
+ },
+ "2baea871c1": {
+  "page": "instructions/index.html",
+  "en": "<strong>↗ Open alone</strong> opens a slot in the Visualizer, read only, with the athlete's zones, DATA and EEG (the EEG clock can be shifted and is saved in the study); ‹ › moves to the other slots.",
+  "zh": "<strong>↗ Open alone</strong> 在可视化工具中以只读方式打开一个槽位，带有该运动员的区间、DATA 和 EEG（EEG 时钟可以平移，并保存在研究中）；‹ › 切换到其他槽位。"
+ },
+ "0d54ee1e26": {
+  "page": "instructions/index.html",
+  "en": "Comparisons and studies are <strong>private</strong>: only you open them (admins cannot). A coach link that shares <strong>Compare activities</strong> can open and edit them.",
+  "zh": "对比和研究都是<strong>私密的</strong>：只有你能打开（管理员不能）。共享了 <strong>Compare activities</strong> 的教练链接可以打开并编辑它们。"
+ },
  "e97a0a2a2a": {
   "page": "instructions/index.html",
   "en": "7. Training log",
@@ -4494,110 +4764,145 @@
   "en": "<strong>Week / Month</strong> with <strong>‹ Today ›</strong> to move in time.",
   "zh": "<strong>Week / Month</strong>（周 / 月），用 <strong>‹ Today ›</strong> 前后切换时间。"
  },
- "ee51df10a5": {
+ "48e29cad05": {
   "page": "instructions/index.html",
-  "en": "<strong>Calendar</strong> — coloured bars per entry on each day, with weekly totals (time, km, m+, sessions, kcal) at the end of each week. Tap an entry to open or edit it.",
-  "zh": "<strong>Calendar</strong>——每天的每条记录显示为彩色条，每周末尾显示每周总计（时间、公里数、累计爬升、训练次数、千卡）。点某条记录可打开或编辑。"
+  "en": "<strong>Calendar</strong> — the cards of each day, by time, and a <strong>week column</strong> with the week day by day (see below). Tap a card to open or edit it.",
+  "zh": "<strong>Calendar</strong>——按时间排列每天的卡片，并有一个按天汇总本周的<strong>周栏</strong>（见下文）。点一张卡片即可打开或编辑。"
  },
  "04ede8c9e9": {
   "page": "instructions/index.html",
   "en": "<strong>Planned sessions</strong> — under today's and tomorrow's cards, the sessions planned for those two days that have no result yet appear after a <strong>PLANNED</strong> line: dashed border in the kind's colour, see-through fill, italic, so they never look like something you logged. Once you answer Done / Partially / Skipped, or the day is over, they disappear from the Log. They follow the filter (Training shows planned training, Food planned food…). Tap one to open it in the plan editor. Your coach sees them too.",
   "zh": "<strong>计划的训练课</strong>——在今天和明天的卡片下方，这两天中尚无结果的计划训练课会显示在 <strong>PLANNED</strong> 一行之后：边框为该类型颜色的虚线、半透明填充、斜体，因此绝不会被误认为是你已记录的内容。一旦你回答 Done / Partially / Skipped，或当天结束，它们就会从日志中消失。它们遵循筛选条件（Training 显示计划的训练，Food 显示计划的饮食……）。点其中一项可在计划编辑器中打开。你的教练也能看到。"
  },
- "cde95e8306": {
-  "page": "instructions/index.html",
-  "en": "<strong>List</strong> — a spreadsheet-like table with all fields as columns (sleep, sickness, injuries, environment, training, food, poop/pee, data, other). Training rows have a link to the activity (wearable platform if synchronized or the Visualizer if .fit uploaded or recorded).",
-  "zh": "<strong>List</strong>——类似电子表格的表格，所有字段都是列（睡眠、生病、伤病、环境、训练、饮食、大小便、数据、其他）。训练行带有指向活动的链接（如果已同步则链接到可穿戴设备平台，如果上传或记录了 .fit 文件则链接到可视化工具）。"
- },
  "0b076b9e76": {
   "page": "instructions/index.html",
   "en": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — weekly charts over 8, 12, 26 or 52 weeks: training time by sport (run, bike, gym, hike, ski, climb, others) with running distance, elevation and average weight, plus rows for period days (when sex is Female; the weeks with period days are shaded, hover for the highest pain), injury, sick days, altitude and heat days, sleep, energy, freshness, feeling, motivation, stress, resting HR and HRV. Above the chart, choose the view: <strong>Sports</strong> (time by sport), <strong>Intensity</strong> (time in Z1–Z5), <strong>Load</strong>, <strong>Response</strong> (both below, \"Load and Response\") <strong>Tests</strong> (the phone tests, see \"Phone tests\") or <strong>Readiness</strong>: stacked bars, each a share of its best (Energy, Freshness and Feeling out of 5; sleep and HRV against the best week shown; resting HR against the lowest), so a taller bar is a fresher week, plus two lines on a 1–5 scale: Motivation, and Stress / mental fatigue (higher = more stressed).</span>",
   "zh": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong>——8、12、26 或 52 周的每周图表：按运动项目分类的训练时间（跑步、骑行、健身房、徒步、滑雪、攀岩、其他），以及跑步距离、爬升和平均体重；下方还有经期天数（性别为女性时；有经期的周会加底色，悬停可查看最高疼痛程度）、伤病、生病天数、高海拔和高温天数、睡眠、精力、恢复程度、感受、动力、压力、静息心率和 HRV 等行。在图表上方选择视图：<strong>Sports</strong>（按运动项目的时间）、<strong>Intensity</strong>（Z1–Z5 各区间用时）、<strong>Load</strong>、<strong>Response</strong>（两者见下文“负荷与反应”）、<strong>Tests</strong>（手机测试，见“手机测试”）或 <strong>Readiness</strong>：堆叠柱，每一段是相对其最佳值的比例（精力、恢复程度和感受满分为 5；睡眠和 HRV 与显示范围内最好的一周比较；静息心率与最低值比较），因此柱越高表示那一周状态越好；另有两条 1–5 分的折线：动力，以及压力 / 精神疲劳（越高 = 压力越大）。</span>"
  },
- "aef7e92235": {
+ "e117dd8092": {
   "page": "instructions/index.html",
-  "en": "Filters <strong>All · Sleep · Training · Food · Other</strong> (with counts), and a line of totals for the period.",
-  "zh": "筛选 <strong>All · Sleep · Training · Food · Other</strong>（附带数量），以及该时间段的总计行。"
+  "en": "Filters <strong>All · Sleep · Training · Food · Other</strong> (with counts).",
+  "zh": "筛选 <strong>All · Sleep · Training · Food · Other</strong>（带数量）。"
  },
  "53c5a44943": {
   "page": "instructions/index.html",
   "en": "<strong>Search</strong>: search and filter the whole log, all years (see Search and filter below).",
   "zh": "<strong>Search</strong>：搜索和筛选整个日志的所有年份（见下文“搜索与筛选”）。"
  },
- "acb25655e1": {
+ "07cd18696f": {
   "page": "instructions/index.html",
-  "en": "Left: Calendar view, cards coloured by sport with weekly totals on the right. Right: Summary view (Sports tab) with training time by sport, running distance and elevation by week, and the injury and sick rows below.",
-  "zh": "左：Calendar 视图，卡片按运动项目着色，右侧为每周总计。右：Summary 视图（Sports 标签），按周显示各运动项目的训练时间、跑步距离和爬升，下方是伤病和生病行。"
+  "en": "Week view. Left: a race week on a computer, with the week column on the right. Right: the same week on a phone, the week column first.",
+  "zh": "周视图。左：电脑上的一个比赛周，周栏在右侧。右：同一周在手机上的样子，周栏在最上面。"
  },
- "1705ea6b21": {
+ "5ba4f3aaec": {
   "page": "instructions/index.html",
-  "en": "Colours and emojis on the cards",
-  "zh": "卡片上的颜色和表情符号"
+  "en": "How the cards show your training",
+  "zh": "卡片如何显示你的训练"
  },
- "98a93b6c9a": {
+ "3dd1707485": {
   "page": "instructions/index.html",
-  "en": "Training cards are coloured so a week reads at a glance. The <strong>card colour is the sport</strong> (the same soft colours as the Summary charts), the <strong>band on the left is the focus</strong> of the session, and some focuses add an <strong>emoji</strong>.",
-  "zh": "训练卡片带有颜色，让你一眼看清一周。<strong>卡片颜色代表运动项目</strong>（与汇总图相同的柔和色），<strong>左侧色带代表训练重点</strong>，有些重点还会加上一个<strong>表情符号</strong>。"
+  "en": "Training cards are drawn so a week reads at a glance: the <strong>colour of the header is the sport</strong>, the <strong>chips are the focus</strong> of the session and the <strong>line at the bottom is the session profile</strong>, coloured by intensity. There are no coloured bands on the side any more.",
+  "zh": "Training 卡片的设计让你一眼就能看懂一周：<strong>标题栏的颜色代表运动</strong>，<strong>标签代表这次训练的重点</strong>，<strong>底部的线是训练剖面图</strong>，按强度着色。卡片侧面不再有彩色竖条。"
  },
- "87ffaf1350": {
+ "dcd9468699": {
   "page": "instructions/index.html",
-  "en": "Cell colour (sport)",
-  "zh": "卡片颜色（运动项目）"
+  "en": "A Training card in the <strong>Week view</strong> reads, top to bottom:",
+  "zh": "在<strong>周视图</strong>中，一张 Training 卡片从上到下依次是："
  },
- "1ad2468aa8": {
+ "beeb0745a6": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A0C4BC;border:1px solid rgba(0,0,0,.12)\"></span>sage green",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A0C4BC;border:1px solid rgba(0,0,0,.12)\"></span>灰绿色"
+  "en": "A <strong>header bar</strong> in the sport's colour with the start time and the <strong>terrain</strong> (Trail, Open track, Indoor…; the sport when no terrain is set), and <strong>↗</strong> to open the activity.",
+  "zh": "运动颜色的<strong>标题栏</strong>，显示开始时间和<strong>地形</strong>（Trail、Open track、Indoor……；未设置地形时显示运动），以及打开活动的 <strong>↗</strong>。"
  },
- "c7db761990": {
+ "948cc841df": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#F3D3A8;border:1px solid rgba(0,0,0,.12)\"></span>sand",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#F3D3A8;border:1px solid rgba(0,0,0,.12)\"></span>沙色"
+  "en": "On the white body, one <strong>chip per focus</strong> (for example <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#000;color:#fff;font-weight:600;font-size:.9em\">🏁 Race</span> <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#880D1E;color:#fff;font-weight:600;font-size:.9em\">VO2max</span>).",
+  "zh": "白色卡片主体上，<strong>每个训练重点一个标签</strong>（例如 <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#000;color:#fff;font-weight:600;font-size:.9em\">🏁 Race</span> <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#880D1E;color:#fff;font-weight:600;font-size:.9em\">VO2max</span>）。"
  },
- "df616f633a": {
+ "fbba4e0c29": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#839DC8;border:1px solid rgba(0,0,0,.12)\"></span>blue",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#839DC8;border:1px solid rgba(0,0,0,.12)\"></span>蓝色"
+  "en": "Duration · distance · elevation · feel, then the first line of the description.",
+  "zh": "时长 · 距离 · 爬升 · 感受，然后是描述的第一行。"
+ },
+ "5307bbf5d1": {
+  "page": "instructions/index.html",
+  "en": "The <strong>session profile</strong>, when the card has an activity (below).",
+  "zh": "卡片有活动时，显示<strong>训练剖面图</strong>（见下文）。"
+ },
+ "5b616582e5": {
+  "page": "instructions/index.html",
+  "en": "Header colour (sport)",
+  "zh": "标题栏颜色（运动）"
+ },
+ "d533245ecf": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#3F7F70;border:1px solid rgba(0,0,0,.12)\"></span>green",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#3F7F70;border:1px solid rgba(0,0,0,.12)\"></span>绿色"
+ },
+ "c70088b6d4": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#3E5F9A;border:1px solid rgba(0,0,0,.12)\"></span>blue",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#3E5F9A;border:1px solid rgba(0,0,0,.12)\"></span>蓝色"
+ },
+ "7c2593be55": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#B9782A;border:1px solid rgba(0,0,0,.12)\"></span>ochre",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#B9782A;border:1px solid rgba(0,0,0,.12)\"></span>赭黄色"
  },
  "bc4359231d": {
   "page": "instructions/index.html",
   "en": "Gym",
   "zh": "健身房"
  },
- "8cabab0efd": {
+ "8b5689a8f3": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#DFA8B2;border:1px solid rgba(0,0,0,.12)\"></span>dusty pink",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#DFA8B2;border:1px solid rgba(0,0,0,.12)\"></span>灰粉色"
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A65468;border:1px solid rgba(0,0,0,.12)\"></span>raspberry",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A65468;border:1px solid rgba(0,0,0,.12)\"></span>树莓红"
  },
- "1758716137": {
+ "89bd8749af": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A699D0;border:1px solid rgba(0,0,0,.12)\"></span>lilac",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#A699D0;border:1px solid rgba(0,0,0,.12)\"></span>淡紫色"
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#6E5DAA;border:1px solid rgba(0,0,0,.12)\"></span>violet",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#6E5DAA;border:1px solid rgba(0,0,0,.12)\"></span>紫罗兰色"
  },
  "d877399fb0": {
   "page": "instructions/index.html",
   "en": "Other sports",
   "zh": "其他运动"
  },
- "a34ee4c63d": {
+ "5f33565cda": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#D5D5D5;border:1px solid rgba(0,0,0,.12)\"></span>light grey",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#D5D5D5;border:1px solid rgba(0,0,0,.12)\"></span>浅灰色"
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#7D7D7D;border:1px solid rgba(0,0,0,.12)\"></span>grey",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#7D7D7D;border:1px solid rgba(0,0,0,.12)\"></span>灰色"
  },
- "b54fca7089": {
+ "970bd36a1b": {
   "page": "instructions/index.html",
-  "en": "Left band (focus)",
-  "zh": "左侧色带（训练重点）"
+  "en": "The same sport colours are used in the week column and the Summary charts.",
+  "zh": "周栏和 Summary 图表使用同样的运动颜色。"
  },
- "e3d6a750ed": {
+ "d6f353a386": {
   "page": "instructions/index.html",
-  "en": "Race, PB or Project",
-  "zh": "Race、PB 或 Project"
+  "en": "Focus chip",
+  "zh": "训练重点标签"
  },
- "fd2c7c2bad": {
+ "0c10210e52": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#000000;border:1px solid rgba(0,0,0,.12)\"></span>black (always the first band)",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#000000;border:1px solid rgba(0,0,0,.12)\"></span>黑色（始终是第一条色带）"
+  "en": "🏁 Race, ⚡ PB, ⛰️ Project",
+  "zh": "🏁 Race、⚡ PB、⛰️ Project"
+ },
+ "a4f56ed66a": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#000000;border:1px solid rgba(0,0,0,.12)\"></span>black",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#000000;border:1px solid rgba(0,0,0,.12)\"></span>黑色"
+ },
+ "7f38af61cc": {
+  "page": "instructions/index.html",
+  "en": "⚠️ CloseCall",
+  "zh": "⚠️ CloseCall"
+ },
+ "9e1d5bff91": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#B26A00;border:1px solid rgba(0,0,0,.12)\"></span>amber",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#B26A00;border:1px solid rgba(0,0,0,.12)\"></span>琥珀色"
  },
  "d213c6edda": {
   "page": "instructions/index.html",
@@ -4684,40 +4989,165 @@
   "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#730E87;border:1px solid rgba(0,0,0,.12)\"></span>purple",
   "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#730E87;border:1px solid rgba(0,0,0,.12)\"></span>紫色"
  },
- "8ae58a30dc": {
+ "4fe6abe0ef": {
   "page": "instructions/index.html",
-  "en": "No focus",
-  "zh": "无重点"
+  "en": "Tech",
+  "zh": "Tech"
  },
- "6e9af2bdef": {
+ "c2366c316f": {
   "page": "instructions/index.html",
-  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#FFFFFF;border:1px solid rgba(0,0,0,.12)\"></span>white",
-  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#FFFFFF;border:1px solid rgba(0,0,0,.12)\"></span>白色"
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#5A5A5A;border:1px solid rgba(0,0,0,.12)\"></span>dark grey",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#5A5A5A;border:1px solid rgba(0,0,0,.12)\"></span>深灰色"
  },
- "60a0332387": {
+ "9ddd48d7c4": {
   "page": "instructions/index.html",
-  "en": "A card shows <strong>up to two bands</strong>: a session with Threshold + PB gets a black and a red band. With more than two focuses, the first two in the order above are shown. Tech has no colour.",
-  "zh": "一张卡片<strong>最多显示两条色带</strong>：Threshold + PB 的训练会有一条黑色和一条红色色带。重点超过两个时，按上表顺序显示前两个。Tech 没有颜色。"
+  "en": "Chips follow the order of the Focus list, with 🏁 Race, ⚡ PB, ⛰️ Project and ⚠️ CloseCall first, each with its emoji. A word typed outside the list (an old \"Z2\") shows as an outlined chip. Set the focus in a Training entry with the <strong>Focus</strong> chips (Race, Project, PB, CloseCall, Long, Tempo, Threshold, VO2max, Lac, RS, Heat, O2, NM, Tech); you can pick several.",
+  "zh": "标签按 Focus 列表的顺序排列，🏁 Race、⚡ PB、⛰️ Project 和 ⚠️ CloseCall 排在最前，并带有各自的表情符号。列表之外手动输入的词（例如以前的 \"Z2\"）显示为只有边框的标签。在 Training 记录中用 <strong>Focus</strong> 标签设置训练重点（Race、Project、PB、CloseCall、Long、Tempo、Threshold、VO2max、Lac、RS、Heat、O2、NM、Tech），可以多选。"
  },
- "0522b82873": {
+ "5c00e60c54": {
   "page": "instructions/index.html",
-  "en": "<strong>Emojis</strong>: 🏁 <strong>Race</strong>, ⚡ <strong>PB</strong>, ⛰️ <strong>Project</strong>, ⚠️ <strong>CloseCall</strong>. They show on the card before the focus name, and alone on the small month bars on a phone.",
-  "zh": "<strong>表情符号</strong>：🏁 <strong>Race</strong>、⚡ <strong>PB</strong>、⛰️ <strong>Project</strong>、⚠️ <strong>CloseCall</strong>。它们显示在卡片上重点名称之前；在手机的月视图小条上则单独显示。"
+  "en": "Session profile",
+  "zh": "训练剖面图"
  },
- "1f3cadf250": {
+ "b82fae1688": {
   "page": "instructions/index.html",
-  "en": "Each card reads, top to bottom: the <strong>terrain</strong> (Trail, Road, Gravel, Indoor…; the sport when no terrain is set) and the <strong>focus</strong> (e.g. <em>Trail · Threshold, ⚡ PB</em>); then duration · distance · elevation · feel; then the first line of the description. The ↗ opens the activity.",
-  "zh": "每张卡片从上到下依次为：<strong>地形</strong>（Trail、Road、Gravel、Indoor……；未设置地形时显示运动项目）和<strong>重点</strong>（例如 <em>Trail · Threshold, ⚡ PB</em>）；然后是时长 · 距离 · 爬升 · 感受；最后是描述的第一行。↗ 打开活动。"
+  "en": "In the Week view, a Training card with an activity (a .fit file, a COROS file, a recording) ends with a small line of the session along its time. Each stretch is coloured by its intensity in <strong>My profile</strong>'s zones:",
+  "zh": "在周视图中，有活动（.fit 文件、COROS 文件、一次记录）的 Training 卡片底部有一条沿时间展开的小线。每一段按 <strong>My profile</strong> 中的区间显示强度颜色："
  },
- "d7e0bad5ff": {
+ "f28563a477": {
   "page": "instructions/index.html",
-  "en": "Set the focus in a Training entry with the <strong>Focus</strong> chips (NM, Long, Tempo, Threshold, VO2max, Lac, RS, Race, Heat, O2, Tech, Project, PB, CloseCall); you can pick several.",
-  "zh": "在训练记录中用 <strong>Focus</strong> 标签设置重点（NM、Long、Tempo、Threshold、VO2max、Lac、RS、Race、Heat、O2、Tech、Project、PB、CloseCall）；可以多选。"
+  "en": "Colour",
+  "zh": "颜色"
  },
- "c405cdae1c": {
+ "902fbf8048": {
   "page": "instructions/index.html",
-  "en": "June 2025: sage-green runs and sand rides; 16 Jun Trail · Threshold + PB (black and red bands); 20 Jun Broken Arrow and 28 Jun Western States, 🏁 Race (black band).",
-  "zh": "2025 年 6 月：灰绿色为跑步，沙色为骑行；6 月 16 日 Trail · Threshold + PB（黑色和红色色带）；6 月 20 日 Broken Arrow 和 6 月 28 日 Western States，🏁 Race（黑色色带）。"
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#2e9d4b;border:1px solid rgba(0,0,0,.12)\"></span>green",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#2e9d4b;border:1px solid rgba(0,0,0,.12)\"></span>绿色"
+ },
+ "2eb281a465": {
+  "page": "instructions/index.html",
+  "en": "<strong>Low</strong> (Z1–Z2)",
+  "zh": "<strong>Low</strong>（Z1–Z2）"
+ },
+ "f3f1525c85": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#e98a15;border:1px solid rgba(0,0,0,.12)\"></span>orange",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#e98a15;border:1px solid rgba(0,0,0,.12)\"></span>橙色"
+ },
+ "9cff65d479": {
+  "page": "instructions/index.html",
+  "en": "<strong>Moderate</strong> (Z3)",
+  "zh": "<strong>Moderate</strong>（Z3）"
+ },
+ "88f1520424": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#d0342c;border:1px solid rgba(0,0,0,.12)\"></span>red",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#d0342c;border:1px solid rgba(0,0,0,.12)\"></span>红色"
+ },
+ "10e7b9b796": {
+  "page": "instructions/index.html",
+  "en": "<strong>High</strong> (Z4–Z5)",
+  "zh": "<strong>High</strong>（Z4–Z5）"
+ },
+ "aa8d078fb6": {
+  "page": "instructions/index.html",
+  "en": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#8a8a8a;border:1px solid rgba(0,0,0,.12)\"></span>grey",
+  "zh": "<span style=\"display:inline-block;width:1.4em;height:0.9em;border-radius:3px;vertical-align:-1px;margin-right:6px;background:#8a8a8a;border:1px solid rgba(0,0,0,.12)\"></span>灰色"
+ },
+ "e62e70ffe1": {
+  "page": "instructions/index.html",
+  "en": "no heart rate, pace or power to place it",
+  "zh": "没有心率、配速或功率可用来判断强度"
+ },
+ "b20a1d7623": {
+  "page": "instructions/index.html",
+  "en": "The line is the <strong>altitude</strong>, so a climb looks like a climb. A session that stays flat (a treadmill, a home trainer) draws the intensity itself instead.",
+  "zh": "这条线是<strong>海拔</strong>，所以上坡看起来就是上坡。基本平坦的训练（跑步机、骑行台）则改为画出强度本身。"
+ },
+ "d4d7304618": {
+  "page": "instructions/index.html",
+  "en": "The zone comes from <strong>heart rate</strong>, else <strong>GAP</strong> (your zone paces), else <strong>power</strong> (your FTP). Each moment takes the most common intensity of the 90 s around it, so a short surge does not break the line into pieces.",
+  "zh": "区间先按<strong>心率</strong>判断，没有心率时用 <strong>GAP</strong>（你的区间配速），再没有时用<strong>功率</strong>（你的 FTP）。每个时刻取其前后 90 秒内最常见的强度，所以一次短暂加速不会把线切得支离破碎。"
+ },
+ "2b55ea3df9": {
+  "page": "instructions/index.html",
+  "en": "A pause in the recording leaves a gap. Hover the profile (or hold it) to read the minutes in each: <em>Low 52′ · Moderate 31′ · High 16′</em>.",
+  "zh": "记录中的暂停会留下空缺。把鼠标悬停在剖面图上（或按住）可读到各强度的分钟数：<em>Low 52′ · Moderate 31′ · High 16′</em>。"
+ },
+ "38a5b6b5dc": {
+  "page": "instructions/index.html",
+  "en": "Change your zones in My profile and every card is coloured again.",
+  "zh": "在 My profile 中修改区间后，所有卡片都会重新着色。"
+ },
+ "447283a41f": {
+  "page": "instructions/index.html",
+  "en": "Week column",
+  "zh": "周栏"
+ },
+ "f7815dbbba": {
+  "page": "instructions/index.html",
+  "en": "On the right of the week on a computer (on top on a phone), the week column sums the week up, day by day:",
+  "zh": "在电脑上位于一周的右侧（手机上位于最上面），周栏按天汇总这一周："
+ },
+ "7362313e2c": {
+  "page": "instructions/index.html",
+  "en": "The week number, its dates and the <strong>total training time</strong>.",
+  "zh": "周数、日期和<strong>总训练时间</strong>。"
+ },
+ "06bdf0c7d7": {
+  "page": "instructions/index.html",
+  "en": "A <strong>bar per day</strong>, Monday to Sunday, stacked by sport in the cards' colours, with the day's time above it.",
+  "zh": "<strong>每天一根柱</strong>，周一到周日，按运动以卡片的颜色堆叠，上方标注当天的时间。"
+ },
+ "481dede229": {
+  "page": "instructions/index.html",
+  "en": "<strong>Run km</strong> and <strong>m+</strong>.",
+  "zh": "<strong>Run 公里数</strong>和<strong>爬升（m+）</strong>。"
+ },
+ "27abd8b0c0": {
+  "page": "instructions/index.html",
+  "en": "The <strong>key sessions</strong>: each focus of the week counted, as chips (<em>🏁 Race ×1 · VO2max ×2</em>).",
+  "zh": "<strong>关键训练课</strong>：统计本周每个训练重点的次数，以标签显示（<em>🏁 Race ×1 · VO2max ×2</em>）。"
+ },
+ "e8f059b8a6": {
+  "page": "instructions/index.html",
+  "en": "The time per sport, with its colour.",
+  "zh": "各运动的用时及其颜色。"
+ },
+ "061ff81816": {
+  "page": "instructions/index.html",
+  "en": "The <strong>intensity bar</strong>: the week's time Low / Moderate / High (green / orange / red), from the heart rate of the week's activity files, with the times under it.",
+  "zh": "<strong>强度条</strong>：本周 Low / Moderate / High（绿 / 橙 / 红）的时间，来自本周活动文件的心率，下方标注各自时间。"
+ },
+ "53bee9e0a5": {
+  "page": "instructions/index.html",
+  "en": "Time at altitude and in heat, when there is some.",
+  "zh": "有高海拔和高温时间时，也会显示。"
+ },
+ "e9454de893": {
+  "page": "instructions/index.html",
+  "en": "On a computer, the <strong>energy count of each day</strong> as small bars (a deficit down in red, a surplus in green), then <strong>Burned · Eaten · Energy</strong> for the week. Energy = calories eaten − calories burned in training − your BMR (My profile), counted only on days with food logged.",
+  "zh": "在电脑上，以小柱显示<strong>每天的能量收支</strong>（亏空向下为红色，盈余为绿色），然后是本周的 <strong>Burned · Eaten · Energy</strong>。Energy = 摄入热量 − 训练消耗热量 − 你的基础代谢率（My profile 中的 BMR），只计算记录了饮食的日子。"
+ },
+ "72d4fcdd8d": {
+  "page": "instructions/index.html",
+  "en": "Left: the week column of a race week. Right: the race card — 🏁 Race and VO2max chips, and the three climbs in red (high) with the descents in orange.",
+  "zh": "左：一个比赛周的周栏。右：比赛卡片——🏁 Race 和 VO2max 标签，三段上坡为红色（高强度），下坡为橙色。"
+ },
+ "c8772b5667": {
+  "page": "instructions/index.html",
+  "en": "Month view",
+  "zh": "月视图"
+ },
+ "afb4ede6c2": {
+  "page": "instructions/index.html",
+  "en": "Month view keeps each card to one line. On a computer, a Training card is its sport-coloured bar with the terrain, then a coloured <strong>dot per focus</strong> before the first line of the description. On a phone, a Training card is only the bar, with the focus emojis and up to two focus dots; tap a day to open its week. The session profile is shown only in the Week view. On a computer the week column is there too, with smaller day bars; on a phone the Month view has no week column.",
+  "zh": "月视图中每张卡片只占一行。在电脑上，Training 卡片是带地形名称的运动颜色横条，然后在描述第一行前每个训练重点显示一个彩色<strong>圆点</strong>。在手机上，Training 卡片只是一根横条，带训练重点的表情符号和最多两个重点圆点；点某一天可打开那一周。训练剖面图只在周视图中显示。电脑上月视图也有周栏，每日柱较小；手机上的月视图没有周栏。"
+ },
+ "13bae7ae63": {
+  "page": "instructions/index.html",
+  "en": "November 2026. Left: three weeks on a computer, with ⛰️ Project (14 Nov), ⚡ PB (22 Nov) and ⚠️ CloseCall (28 Nov) in the cards and in each week's key sessions. Right: the whole month on a phone.",
+  "zh": "2026 年 11 月。左：电脑上的三周，卡片中和每周关键训练课里有 ⛰️ Project（11 月 14 日）、⚡ PB（11 月 22 日）和 ⚠️ CloseCall（11 月 28 日）。右：手机上的整个月。"
  },
  "a3b2737ace": {
   "page": "instructions/index.html",
@@ -7439,6 +7869,16 @@
   "en": "Nuts, nut butter, cheese: released over 45 min.",
   "zh": "坚果、坚果酱、奶酪：在 45 分钟内释放。"
  },
+ "3e5caaf0ae": {
+  "page": "methods/index.html",
+  "en": "Drink mix",
+  "zh": "能量饮料（Drink mix）"
+ },
+ "704b1bcbe7": {
+  "page": "methods/index.html",
+  "en": "A flask released over the minutes it is sipped (10–90 min, chosen per race).",
+  "zh": "一壶饮料在小口喝完的时间内释放（10–90 分钟，每场比赛自行选择）。"
+ },
  "e7c9a66c9f": {
   "page": "methods/index.html",
   "en": "\\[ \\text{absorbed}_t = \\min\\!\\left(\\text{pool}_t,\\ \\frac{C_t}{60}\\right) \\]\n        \\[ \\text{gut load} = \\frac{\\text{pool} + 0.5 \\cdot \\text{pending}}{0.5\\, C} \\quad \\text{(share of what can be absorbed in the next 30 min)} \\]",
@@ -7448,6 +7888,16 @@
   "page": "methods/index.html",
   "en": "An intake is placed only where its peak gut load over the next 30 minutes stays at or under the plan's limit: <b>0.85</b> for the safe plan, <b>1.0</b> for the aggressive plan. Among the moments that fit, the earliest one on good terrain wins (not on a descent, before descents, lower on climbs). Each intake covers what was burned and not eaten plus the next 60 minutes of burn, up to the trained capacity.",
   "zh": "只有当某次摄入在之后 30 分钟内的肠道负荷峰值不超过计划上限时，才会安排在该时间点：安全计划为 <b>0.85</b>，激进计划为 <b>1.0</b>。在符合条件的时间点中，选择地形良好的最早时刻（不在下坡上、在下坡之前、在上坡的较低处）。每次摄入覆盖已消耗但尚未补充的量，再加上之后 60 分钟的消耗，最多不超过经过训练的耐受能力。"
+ },
+ "0022cdaf46": {
+  "page": "methods/index.html",
+  "en": "<b>Drink mix.</b> A flask is an intake whose carbs are the drink's carbs per ml × the flask volume, with the drink's fructose share. It is released into the gut evenly over its sipping time, like solid food over 25 minutes, and is offered in the same 30-minute search as gels and solid food, under the same gut-load limit (with water and osmolality on: \\(R \\le 1\\)). One flask at a time, finished before the finish. Without osmolality it is part of the fluid plan; with it, its own water and osmoles go into the stomach and it replaces the sweat plan's sips during its minutes (never added on top).",
+  "zh": "<b>能量饮料。</b>一壶饮料是一次摄入，其碳水 = 饮料每毫升的碳水 × 水壶容量，果糖比例取饮料的比例。它在小口饮用的时间内均匀释放到肠道中（就像固体食物在 25 分钟内释放一样），并与能量胶和固体食物在同一个 30 分钟搜索中、按同样的肠道负荷上限被安排（打开水分与渗透压时：\\(R \\le 1\\)）。一次一壶，并在终点前喝完。不考虑渗透压时，它属于补液计划的一部分；考虑渗透压时，它自身的水分和渗透压物质进入胃，并在它的饮用时间内代替出汗计划中的小口饮水（绝不额外叠加）。"
+ },
+ "aa2181a1eb": {
+  "page": "methods/index.html",
+  "en": "<b>Prefer drinks or gels.</b> When a gel and a flask both fit at the same minute, the kind not preferred gets a penalty of 10 added to its placement score, so the preferred one is taken. Across different minutes the score alone decides, so with <i>Drinks</i> a gel can still top up while a flask is being sipped, and with <i>Gels</i> a flask is still used where no gel fits. Solid and fat food are never affected. <i>Balanced</i> adds no penalty.",
+  "zh": "<b>优先饮料还是能量胶。</b>当能量胶和一壶饮料在同一分钟都放得下时，未被优先的那一种在安排评分上加 10 的惩罚，因此会选优先的那一种。在不同的分钟之间只由评分决定，所以选 <i>Drinks</i> 时，在喝一壶饮料的同时仍可用能量胶补充；选 <i>Gels</i> 时，在放不下能量胶的地方仍会用水壶。固体食物和高脂食物不受影响。<i>Balanced</i> 不加任何惩罚。"
  },
  "486418830b": {
   "page": "methods/index.html",
