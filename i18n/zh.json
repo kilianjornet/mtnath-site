@@ -4609,10 +4609,10 @@
   "en": "6. Compare — activities on top of each other",
   "zh": "6. Compare — 叠加对比活动"
  },
- "3d8e78d083": {
+ "b47a6bea85": {
   "page": "instructions/index.html",
-  "en": "Compare overlays up to 4 activities (20 in a study, see <a href=\"#studies\">below</a>) on the same graphs, one colour each, so you can see how the same climb, test or session changed over weeks. Open it from <strong>Lab → Compare activities</strong>.",
-  "zh": "Compare 在同一组图表上叠加最多 4 个活动（研究中最多 20 个，见<a href=\"#studies\">下文</a>），每个一种颜色，让你看到同一段爬坡、同一项测试或同一种训练在几周内的变化。从 <strong>Lab → Compare activities</strong> 打开。"
+  "en": "Compare overlays up to 4 activities (25 in a study, see <a href=\"#studies\">below</a>) on the same graphs, one colour each, so you can see how the same climb, test or session changed over weeks. Open it from <strong>Lab → Compare activities</strong>.",
+  "zh": "Compare 在同一组图表上叠加最多 4 个活动（研究中最多 25 个，见<a href=\"#studies\">下文</a>），每个一种颜色，让你看到同一段爬坡、同一项测试或同一种训练在几周内的变化。从 <strong>Lab → Compare activities</strong> 打开。"
  },
  "5e63ba68d6": {
   "page": "instructions/index.html",
@@ -4648,6 +4648,11 @@
   "page": "instructions/index.html",
   "en": "Three rides overlaid, one colour each; on the phone, the chosen activities sit above the graphs.",
   "zh": "三次骑行叠加，每次一种颜色；在手机上，选中的活动位于图表上方。"
+ },
+ "121f14ddd3": {
+  "page": "instructions/index.html",
+  "en": "<strong>Performance curve.</strong> Under Time in zones, open the <strong>Performance curve</strong> card (folded at first). The app works out each activity's performance curve and incline curve on <strong>its crop or the zoomed part</strong> only, one line per activity in its colour, with tabs <strong>Curve</strong> (the measures the activities have: power, GAP, pace, VAM…) and <strong>Incline</strong> (VAM, Pace or GAP at 2′ … 40′). Use it to compare, for example, how two attempts on the same climb held their pace, or how a new shoe changes your speed on steep ground. It loads the full 1 s data, so it may take a moment with many activities.",
+  "zh": "<strong>表现曲线。</strong>在 Time in zones 下方打开 <strong>Performance curve</strong> 卡片（默认折叠）。应用只在每个活动<strong>裁剪的部分或放大的部分</strong>上计算它的表现曲线和坡度曲线，每个活动一条线，用它自己的颜色，分为两个标签：<strong>Curve</strong>（这些活动具有的指标：功率、GAP、配速、VAM……）和 <strong>Incline</strong>（2′ … 40′ 的 VAM、Pace 或 GAP）。可用来比较例如同一段爬坡的两次尝试各自如何保持配速，或一双新鞋如何改变你在陡坡上的速度。它会加载完整的逐秒数据，活动较多时可能需要一点时间。"
  },
  "b770b6b045": {
   "page": "instructions/index.html",
@@ -4714,10 +4719,10 @@
   "en": "Files that overlap in time are merged only within one athlete, never across athletes. EEG and DATA go onto the athlete's activity they fall in (± 30 min), else into a slot of their own.",
   "zh": "时间重叠的文件只在同一名运动员内合并，绝不跨运动员合并。EEG 和 DATA 会放到其时间所在的该运动员活动上（± 30 分钟），否则单独成为一个槽位。"
  },
- "c3977aafea": {
+ "ce773da453": {
   "page": "instructions/index.html",
-  "en": "Up to <strong>20</strong> activities (a normal comparison keeps 4), each with its colour and the athlete's initials; <strong>Hide / Show</strong> one at a time.",
-  "zh": "最多 <strong>20</strong> 个活动（普通对比仍为 4 个），每个有自己的颜色和运动员姓名首字母；<strong>Hide / Show</strong> 可逐个隐藏或显示。"
+  "en": "Up to <strong>25</strong> activities (a normal comparison keeps 4), each with its colour and the athlete's initials; <strong>Hide / Show</strong> one at a time.",
+  "zh": "最多 <strong>25</strong> 个活动（普通对比仍为 4 个），每个有自己的颜色和运动员姓名首字母；<strong>Hide / Show</strong> 可逐个隐藏或显示。"
  },
  "44d5c254c2": {
   "page": "instructions/index.html",
@@ -6264,10 +6269,10 @@
   "en": "Performance curve and best efforts",
   "zh": "表现曲线与最佳成绩"
  },
- "5a948c612d": {
+ "0a31168d77": {
   "page": "instructions/index.html",
-  "en": "At the bottom of <strong>Summary</strong>, the performance curve shows your best for every duration from 5 seconds to 10 hours (5″, 15″, 60″, 2′, 5′, 10′, 20′, 30′, 1 h, 2 h, 3 h, 4 h, 6 h, 10 h) over a period, and <strong>Best efforts</strong> lists your fastest benchmark efforts. Move over (or touch) the curve to read each value; the date under a best opens that activity.",
-  "zh": "在 <strong>Summary</strong> 底部，表现曲线显示在一段时间内你从 5 秒到 10 小时每个时长的最佳成绩（5″、15″、60″、2′、5′、10′、20′、30′、1 h、2 h、3 h、4 h、6 h、10 h），<strong>Best efforts</strong> 列出你最快的基准成绩。在曲线上移动（或触摸）即可读取每个数值；最佳成绩下方的日期可打开对应活动。"
+  "en": "At the bottom of <strong>Summary</strong>, the performance curve shows your best for every duration from 5 seconds to 15 hours (5″, 15″, 60″, 2′, 5′, 10′, 20′, 30′, 1 h, 2 h, 3 h, 4 h, 6 h, 10 h, 15 h) over a period, and <strong>Best efforts</strong> lists your fastest benchmark efforts. Move over (or touch) the curve to read each value; the date under a best opens that activity.",
+  "zh": "在 <strong>Summary</strong> 底部，表现曲线显示在一段时间内你从 5 秒到 15 小时每个时长的最佳成绩（5″、15″、60″、2′、5′、10′、20′、30′、1 h、2 h、3 h、4 h、6 h、10 h、15 h），<strong>Best efforts</strong> 列出你最快的基准成绩。在曲线上移动（或触摸）即可读取每个数值；最佳成绩下方的日期可打开对应活动。"
  },
  "28cc583724": {
   "page": "instructions/index.html",
@@ -6299,10 +6304,10 @@
   "en": "GAP (all)",
   "zh": "GAP（全部）"
  },
- "cb06884107": {
+ "b694b200c7": {
   "page": "instructions/index.html",
-  "en": "Fastest average grade-adjusted pace: speed on every second × the GAP factor of its gradient (from the file's grade, or from altitude over at least 20 m; gradient limited to ±45%, speed to 30 km/h). For durations up to 2 min, stretches that run downhill are left out.",
-  "zh": "最快的平均坡度调整配速：每秒的速度 × 其坡度的 GAP 系数（坡度来自文件，或根据至少 20 米范围内的海拔计算；坡度限制在 ±45%，速度限制在 30 km/h）。对于 2 分钟以内的时长，排除下坡路段。"
+  "en": "Fastest average grade-adjusted pace: speed on every second × the GAP factor of its gradient (from the file's grade, or from altitude over the last 30 m; gradient limited to ±45%, speed to 30 km/h). For durations up to 2 min, stretches that run downhill are left out.",
+  "zh": "最快的平均坡度调整配速：每秒的速度 × 其坡度的 GAP 系数（坡度来自文件，或根据最近 30 米范围内的海拔计算；坡度限制在 ±45%，速度限制在 30 km/h）。对于 2 分钟以内的时长，排除下坡路段。"
  },
  "369f62ec74": {
   "page": "instructions/index.html",
@@ -6394,15 +6399,90 @@
   "en": "<strong>Leave out an activity that spoils the curve.</strong> A ride in a car, a lift, a GPS jump or a mislabelled sport can create impossible bests. Open the activity in the Visualizer and tick <strong>Exclude from performance curve</strong> at the bottom. It disappears from the curve and best efforts; the log, the totals and time in zones still count it. Untick to bring it back. Changing a card's sport (e.g. Run to Bike) recalculates the activity's curve for the new sport.",
   "zh": "<strong>排除让曲线失真的活动。</strong>乘车、乘缆车、GPS 跳点或运动项目标错，都可能产生不可能的最佳成绩。在可视化工具中打开该活动，勾选底部的 <strong>Exclude from performance curve</strong>。它会从曲线和最佳成绩中消失；日志、总计和各区间用时仍然计入。取消勾选即可恢复。修改卡片的运动项目（例如从 Run 改为 Bike）会按新的运动项目重新计算该活动的曲线。"
  },
- "f73ea6fd6f": {
+ "1d2161855b": {
   "page": "instructions/index.html",
-  "en": "<strong>Compare months and years.</strong> The first line sets the period: <strong>30 days</strong> (the last 30 days), <strong>Month</strong> or <strong>Year</strong>; with Month or Year, ‹ › move to the previous or next one. Tap <strong>+ Compare another period</strong> to add a second line in another colour (e.g. this month against September, or 2026 against 2025); add more the same way, and × removes one. Each line shows how many activities it counts. Best efforts gets one column per period, so you can see where you are faster or slower.",
-  "zh": "<strong>比较不同月份和年份。</strong>第一行设置时间段：<strong>30 days</strong>（最近 30 天）、<strong>Month</strong>（月）或 <strong>Year</strong>（年）；选择 Month 或 Year 时，用 ‹ › 切换到上一个或下一个。点 <strong>+ Compare another period</strong> 可添加另一种颜色的第二条线（例如本月对比 9 月，或 2026 年对比 2025 年）；用同样的方式可以添加更多，× 可删除。每条线都会显示它计入了多少个活动。Best efforts 每个时间段一列，让你看到自己在哪些地方更快或更慢。"
+  "en": "<strong>Compare months and years.</strong> The first line sets the period: <strong>30 days</strong> (the last 30 days), <strong>Month</strong>, <strong>Year</strong> or <strong>All time</strong> (every activity up to today); with Month or Year, ‹ › move to the previous or next one. Tap <strong>+ Compare another period</strong> to add a second line in another colour (e.g. this month against September, or 2026 against 2025); add more the same way, and × removes one. Each line shows how many activities it counts. Best efforts gets one column per period, so you can see where you are faster or slower.",
+  "zh": "<strong>比较不同月份和年份。</strong>第一行设置时间段：<strong>30 days</strong>（最近 30 天）、<strong>Month</strong>（月）、<strong>Year</strong>（年）或 <strong>All time</strong>（截至今天的所有活动）；选择 Month 或 Year 时，用 ‹ › 切换到上一个或下一个。点 <strong>+ Compare another period</strong> 可添加另一种颜色的第二条线（例如本月对比 9 月，或 2026 年对比 2025 年）；用同样的方式可以添加更多，× 可删除。每条线都会显示它计入了多少个活动。Best efforts 每个时间段一列，让你看到自己在哪些地方更快或更慢。"
  },
  "723f933e49": {
   "page": "instructions/index.html",
   "en": "Run · GAP (all): the last 30 days (green) against September 2026 (orange), with best efforts per period below.",
   "zh": "Run · GAP (all)：最近 30 天（绿色）对比 2026 年 9 月（橙色），下方是各时间段的最佳成绩。"
+ },
+ "000adfa3df": {
+  "page": "instructions/index.html",
+  "en": "<strong>Not only the best.</strong> The line is your best activity at each duration; the <strong>2nd, 3rd… activities</strong> are drawn as dots, paler the further down they rank (one dot per activity: its best window). Choose <strong>Top 10</strong>, <strong>Top 25</strong> or <strong>All</strong>. The readout lists the next ones (their dates open them) and the median, so you can see whether a best is a one-off or where you usually are.",
+  "zh": "<strong>不只是最佳。</strong>线条是你在每个时长上的最佳活动；<strong>第 2、第 3……个活动</strong>以圆点显示，排名越靠后颜色越浅（每个活动一个点：它的最佳时段）。可选 <strong>Top 10</strong>、<strong>Top 25</strong> 或 <strong>All</strong>。读数会列出后面的几个（点日期可打开）和中位数，让你看出一个最佳成绩是偶然一次，还是你平时就在那个水平。"
+ },
+ "41a8ccbde7": {
+  "page": "instructions/index.html",
+  "en": "A switch above the graph changes the view: <strong>Curve</strong> (above), <strong>Incline</strong> and <strong>Altitude</strong>.",
+  "zh": "图表上方的切换按钮可改变视图：<strong>Curve</strong>（上文）、<strong>Incline</strong> 和 <strong>Altitude</strong>。"
+ },
+ "ada5c1ff73": {
+  "page": "instructions/index.html",
+  "en": "Incline curve",
+  "zh": "坡度曲线"
+ },
+ "56c48e10ed": {
+  "page": "instructions/index.html",
+  "en": "Run and Ski. How fast you go on each slope: the x axis is the incline, from −50 % to +80 % in 2 % bands, and the y axis is <strong>VAM</strong> (m/h, below 0 on descents), <strong>Pace</strong> or <strong>GAP</strong> (Run; shown between −45 % and +45 %). Pick the duration: <strong>2′, 5′, 10′, 20′ or 40′</strong>.",
+  "zh": "适用于 Run 和 Ski。你在每种坡度上有多快：x 轴为坡度，从 −50 % 到 +80 %，每 2 % 一档；y 轴为 <strong>VAM</strong>（m/h，下坡时低于 0）、<strong>Pace</strong> 或 <strong>GAP</strong>（Run；在 −45 % 到 +45 % 之间显示）。选择时长：<strong>2′、5′、10′、20′ 或 40′</strong>。"
+ },
+ "d063b5e891": {
+  "page": "instructions/index.html",
+  "en": "A band's point is the fastest window of that duration whose grade falls in the band and that was <strong>steady</strong>: at least 70 % of its distance on a slope within ± 4 % of the band, and moving at least 90 % of the time. A lift or a car is left out.",
+  "zh": "每一档的点是该时长内坡度落在这一档、并且<strong>稳定</strong>的最快时段：至少 70 % 的距离在该档 ± 4 % 以内的坡度上，并且至少 90 % 的时间在移动。缆车或汽车会被排除。"
+ },
+ "03d8a1ae20": {
+  "page": "instructions/index.html",
+  "en": "For each period, the best activity is a line and the next ones are dots (Top 10 / 25 / All), as on the curve.",
+  "zh": "每个时间段中，最佳活动是一条线，后面的活动是圆点（Top 10 / 25 / All），与表现曲线相同。"
+ },
+ "807bac6b23": {
+  "page": "instructions/index.html",
+  "en": "The dashed line is the <strong>general GAP formula</strong> started from your flat best. On the GAP view a flat line means the formula fits you; where your points drop below it, those slopes cost you more than the formula says.",
+  "zh": "虚线是从你平路最佳出发的<strong>通用 GAP 公式</strong>。在 GAP 视图中，一条平直的线表示公式适合你；你的点落到虚线以下的坡度，对你来说比公式预计的更费力。"
+ },
+ "c69dd30c02": {
+  "page": "instructions/index.html",
+  "en": "<strong>Your GAP from training</strong> (Run). From the incline curve at the duration chosen, the app works out your own GAP factor for each grade (your flat speed ÷ your speed on that grade, the median of your best 3 activities) and fits it to the race planner's GAP shape over 2–20 %. A table shows the general formula, the one from your training and the one in My profile now. <strong>Use as my GAP</strong> writes it to My profile after you confirm; the race planner then says \"from your training\". New races use it, and saved races take it with <strong>Refresh from my profile</strong>. It needs at least 4 grades with data besides the flat.",
+  "zh": "<strong>来自训练的 GAP</strong>（Run）。根据所选时长的坡度曲线，应用计算出你在每种坡度上自己的 GAP 系数（你的平路速度 ÷ 你在该坡度上的速度，取你最好的 3 个活动的中位数），并按比赛规划器的 GAP 形式在 2–20 % 范围内拟合。一张表列出通用公式、来自训练的公式和 My profile 中当前的公式。确认后 <strong>Use as my GAP</strong> 会把它写入 My profile；比赛规划器随后显示 \"from your training\"。新比赛会使用它，已保存的比赛通过 <strong>Refresh from my profile</strong> 采用。除平路外至少需要 4 个有数据的坡度档。"
+ },
+ "40aea7c6e0": {
+  "page": "instructions/index.html",
+  "en": "Altitude curve",
+  "zh": "海拔曲线"
+ },
+ "d7a7739441": {
+  "page": "instructions/index.html",
+  "en": "How your performance changes with altitude. The x axis is altitude in bands centred on 0, 1000, 2000, 3000 and 4000 m, then every 500 m up to 8000 m (\"3000 m\" = 2500–3500 m); a window counts in the band of its <strong>mean altitude</strong>. The y axis is <strong>GAP</strong> or <strong>VAM</strong> (climbing windows) for Run, VAM for Ski and <strong>power</strong> for Bike, at <strong>5′, 10′, 20′, 40′ or 1 h</strong>.",
+  "zh": "你的表现如何随海拔变化。x 轴为海拔分档，中心为 0、1000、2000、3000 和 4000 m，之后每 500 m 一档直到 8000 m（\"3000 m\" = 2500–3500 m）；一个时段计入其<strong>平均海拔</strong>所在的档。y 轴在 Run 中为 <strong>GAP</strong> 或 <strong>VAM</strong>（爬升时段），Ski 为 VAM，Bike 为<strong>功率</strong>，时长可选 <strong>5′、10′、20′、40′ 或 1 h</strong>。"
+ },
+ "deac5b69f5": {
+  "page": "instructions/index.html",
+  "en": "For each period, the best activity is a line (broken where a band is empty) and the next ones are dots. A band with fewer than 3 activities is drawn hollow; from 5500 m the chart is shaded, since it shows only what you did there.",
+  "zh": "每个时间段中，最佳活动是一条线（某档没有数据时断开），后面的活动是圆点。少于 3 个活动的档画成空心；5500 m 以上的区域有阴影，因为它只显示你在那里做过的内容。"
+ },
+ "635c65be3a": {
+  "page": "instructions/index.html",
+  "en": "<strong>% of low</strong> shows each value as a share of your best below 1500 m, with a dashed line for the loss the race planner expects from your SpO2 table in My profile. Points above the line: you hold your performance better at altitude than the model says.",
+  "zh": "<strong>% of low</strong> 把每个数值显示为你在 1500 m 以下最佳成绩的百分比，并用虚线表示比赛规划器根据 My profile 中你的 SpO2 表预计的下降。点在虚线以上：你在高海拔保持表现的能力比模型预计的更好。"
+ },
+ "d0cbc4543a": {
+  "page": "instructions/index.html",
+  "en": "Windows mostly on demanding terrain (Run Off trail / Mountain, Ski Technical / Steep, from the terrain parts) are left out, so a slow scramble does not read as altitude loss; tick <strong>Include technical terrain</strong> to count them.",
+  "zh": "大部分在高难度地形上的时段（Run 的 Off trail / Mountain、Ski 的 Technical / Steep，来自地形分段）会被排除，这样一段缓慢的攀爬不会被当成海拔造成的下降；勾选 <strong>Include technical terrain</strong> 可把它们计入。"
+ },
+ "ce87282347": {
+  "page": "instructions/index.html",
+  "en": "The readout gives the date, the mean, lowest and highest altitude of the window, the terrain, the % of low and the next activities.",
+  "zh": "读数显示日期、该时段的平均、最低和最高海拔、地形、% of low 以及后面的几个活动。"
+ },
+ "473686f40d": {
+  "page": "instructions/index.html",
+  "en": "Your coach sees the three views on the coach link when Training is shared.",
+  "zh": "共享 Training 时，教练可以在教练链接中看到这三种视图。"
  },
  "11828469af": {
   "page": "instructions/index.html",
