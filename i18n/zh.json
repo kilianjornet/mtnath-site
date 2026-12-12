@@ -1924,6 +1924,11 @@
   "en": "Performance curve and best efforts on computer and phone: running GAP, last 30 days compared with September 2026",
   "zh": "电脑和手机上的表现曲线和最佳成绩：跑步 GAP，最近 30 天与 2026 年 9 月对比"
  },
+ "c1038c6690": {
+  "page": "instructions/index.html",
+  "en": "Altitude curve on computer and phone: Run GAP at 20 minutes over all time as % of the low best, the best line falling from 100 % below 1000 m to about 89 % at 4000 m, under the dashed line of the app's rule; below it, Your altitude factor from training: +1.6 % per point of SpO2 below 95 against the app's 0.6 %, a table of 2000, 3000 and 4000 m with seen, from training and the app, and the Use as my altitude factor button",
+  "zh": "电脑和手机上的海拔曲线：全部时间内 20 分钟的跑步 GAP，以低海拔最佳值的百分比显示，最佳线从 1000 m 以下的 100 % 降至 4000 m 时约 89 %，位于应用规则的虚线之下；下方是 Your altitude factor from training：每低于 95 的一个 SpO2 点慢 +1.6 %，而应用的数值为 0.6 %；一张 2000、3000 和 4000 m 的表格，列出实际观察值、训练得出值和应用值，以及 Use as my altitude factor 按钮"
+ },
  "979f7d0041": {
   "page": "instructions/index.html",
   "en": "Training plan on computer and phone: month calendar of sessions and a week with plan versus log",
@@ -2604,10 +2609,10 @@
   "en": "<strong>Races longer than your curve</strong> use your <strong>long runs</strong> (4 h or more): the starting pace comes from recent long runs that cover at least 40 % of the race's grade-adjusted km, the most recent and longest counting most; the Fatigue % comes from the long run closest in length, scaled up to the race's length (and fitted to you once you have three long runs of different lengths). Above 60 % the line warns you.",
   "zh": "<strong>比你的表现曲线更长的比赛</strong>使用你的<strong>长距离跑</strong>（4 小时以上）：起始配速来自近期覆盖比赛坡度调整距离至少 40 % 的长跑，越近、越长的权重越大；Fatigue % 来自长度最接近的那次长跑，再按比赛长度放大（当你有三次不同长度的长跑后，会按你自己的数据拟合）。超过 60 % 时会给出提醒。"
  },
- "f8058a8864": {
+ "7399dbf874": {
   "page": "instructions/index.html",
-  "en": "<strong>Adjusted for this race</strong> against the runs the pace came from: <strong>Terrain</strong> (the race's terrain from Demands of the event, against your own pace on each terrain from your saved terrain parts), <strong>Altitude</strong> (from 1500 m, from the SpO₂ table in My profile), <strong>Heat</strong> (WBGT above 18 °C), <strong>Night</strong> (the hours in the dark) and <strong>Pack</strong> (the weight you carry). Details lists each one with its minutes and a tick to leave it out. Heat and Pack start left out until they have been checked against real races.",
-  "zh": "<strong>针对这场比赛的调整</strong>，与配速所依据的那些跑步相比：<strong>Terrain</strong>（地形：来自 Demands of the event 的比赛地形，对比你已保存的地形段中你在各地形上的配速）、<strong>Altitude</strong>（海拔：1500 米以上，依据“我的档案”中的 SpO₂ 表）、<strong>Heat</strong>（高温：WBGT 高于 18 °C）、<strong>Night</strong>（夜间：天黑的时长）和 <strong>Pack</strong>（背负重量）。Details 列出每一项及其分钟数，并可勾选不计入。Heat 和 Pack 默认不计入，直到它们经过真实比赛的检验。"
+  "en": "<strong>Adjusted for this race</strong> against the runs the pace came from: <strong>Terrain</strong> (the race's terrain from Demands of the event, against your own pace on each terrain from your saved terrain parts), <strong>Altitude</strong> (from 1500 m, from the SpO₂ table in My profile, and your own <a href=\"#altitude-curve\">altitude factor from training</a> once you use it), <strong>Heat</strong> (WBGT above 18 °C), <strong>Night</strong> (the hours in the dark) and <strong>Pack</strong> (the weight you carry). Details lists each one with its minutes and a tick to leave it out. Heat and Pack start left out until they have been checked against real races.",
+  "zh": "<strong>针对这场比赛的调整</strong>，以配速来源的那些跑步为参照：<strong>Terrain</strong>（来自 Demands of the event 的比赛地形，对照你在已保存地形分段中每种地形上的配速）、<strong>Altitude</strong>（从 1500 m 起，依据 My profile 中的 SpO₂ 表，以及启用后你自己的<a href=\"#altitude-curve\">训练得出的海拔系数</a>）、<strong>Heat</strong>（WBGT 高于 18 °C）、<strong>Night</strong>（处于黑暗中的小时数）和 <strong>Pack</strong>（你背负的重量）。Details 列出每一项及其分钟数，并可勾选将其排除。Heat 和 Pack 默认排除，直到它们经过真实比赛的检验。"
  },
  "2e2007882e": {
   "page": "instructions/index.html",
@@ -6643,6 +6648,41 @@
   "page": "instructions/index.html",
   "en": "The readout gives the date, the mean, lowest and highest altitude of the window, the terrain, the % of low and the next activities.",
   "zh": "读数显示日期、该时段的平均、最低和最高海拔、地形、% of low 以及后面的几个活动。"
+ },
+ "3b3b4d8ebb": {
+  "page": "instructions/index.html",
+  "en": "<strong>Your altitude factor from training</strong> (Run, GAP, at 10′, 20′ or 40′). Under the chart, the app checks how much slower you have actually been high up, using the first period:",
+  "zh": "<strong>训练得出的海拔系数</strong>（Run，GAP，10′、20′ 或 40′）。在图表下方，应用会用第一个时间段检查你在高海拔时实际慢了多少："
+ },
+ "c12667e2c0": {
+  "page": "instructions/index.html",
+  "en": "Your <strong>low GAP</strong> is the median of your best 3 below 1500 m. In each band from 1500 m to 5500 m that has at least 3 activities, your GAP there is the median of the best 3.",
+  "zh": "你的<strong>低海拔 GAP</strong> 是 1500 m 以下最好 3 次的中位数。从 1500 m 到 5500 m、至少有 3 次活动的每个海拔区间，该区间的 GAP 也取最好 3 次的中位数。"
+ },
+ "4af6949482": {
+  "page": "instructions/index.html",
+  "en": "These are fitted to the race target's own rule: a <strong>% slower per point of SpO₂ below 95</strong>, with the SpO₂ at each band taken from your table in My profile. The app's starting value is 0.6 %. It needs at least 2 bands, and a result outside 0.2–2 % is not used: it more likely shows easy days high than altitude.",
+  "zh": "这些数据按比赛目标自身的规则拟合：<strong>SpO₂ 每低于 95 一个点慢多少 %</strong>，每个区间的 SpO₂ 取自 My profile 中的表格。应用的初始值是 0.6 %。至少需要 2 个区间；结果超出 0.2–2 % 时不采用：那更可能反映的是在高海拔的轻松训练日，而不是海拔本身。"
+ },
+ "9ba93eb8a6": {
+  "page": "instructions/index.html",
+  "en": "A table shows, for each band, how much slower you were (<strong>Seen</strong>, with the number of activities and the SpO₂), what <strong>From training</strong> gives and what <strong>The app</strong> gives.",
+  "zh": "一张表格逐个区间显示你实际慢了多少（<strong>Seen</strong>，附活动次数和 SpO₂）、<strong>From training</strong> 给出的值，以及 <strong>The app</strong> 给出的值。"
+ },
+ "f5c2b64c6b": {
+  "page": "instructions/index.html",
+  "en": "<strong>Use as my altitude factor</strong> saves it in My profile after a confirmation. The dashed line then follows it. The race target time uses it for new races; a saved race takes it with <strong>Refresh from my profile</strong> (race ⋯ menu). When the box says \"Not worked out\", it says what is missing.",
+  "zh": "<strong>Use as my altitude factor</strong> 在确认后将其保存到 My profile。之后虚线会随之改变。比赛目标时间会在新比赛中使用它；已保存的比赛通过 <strong>Refresh from my profile</strong>（比赛 ⋯ 菜单）获取它。如果框中显示“Not worked out”，会说明缺少什么。"
+ },
+ "f1bcb4b240": {
+  "page": "instructions/index.html",
+  "en": "Take it as an upper bound. Training high is rarely as hard as training low, and snow, a pack or a long day slow you too. A year of runs makes it steadier.",
+  "zh": "请把它视为上限。在高海拔训练很少像在低海拔那样拼尽全力，而且雪地、背包或长时间训练也会让你变慢。一年的跑步数据会让它更稳定。"
+ },
+ "eef13424c8": {
+  "page": "instructions/index.html",
+  "en": "Run · GAP · 20′ · % of low, over all time: slower high up than the app's rule (dashed), so the factor from training is +1.6 % per point instead of 0.6 %.",
+  "zh": "Run · GAP · 20′ · % of low，全部时间：在高海拔比应用的规则（虚线）更慢，因此训练得出的系数是每点 +1.6 %，而不是 0.6 %。"
  },
  "473686f40d": {
   "page": "instructions/index.html",
