@@ -1834,6 +1834,11 @@
   "en": "Blood tests on computer and phone: the table of markers by test date with the Add test menu, and the one-test view on a phone",
   "zh": "电脑和手机上的 Blood tests：按检测日期排列的指标表格和 Add test 菜单，以及手机上的单次检测视图"
  },
+ "151148fe5c": {
+  "page": "instructions/index.html",
+  "en": "Injury body map on computer and phone: front and back views of the body, with the right achilles in deep red, the chest, shoulders, lower back, hamstring, calves, left knee and left foot in orange, and a scale of days injured from 0 to 126",
+  "zh": "电脑和手机上的伤病身体图：身体的正面和背面视图，右侧跟腱为深红色，胸部、双肩、下背、腘绳肌、小腿、左膝和左脚为橙色，下方是 0 到 126 天的受伤天数色标"
+ },
  "570bb4aff0": {
   "page": "instructions/index.html",
   "en": "Injuries on computer and phone: counts, today's check-in with pain 0–10, As planned / Adjusted / Stopped and treatment",
@@ -4063,6 +4068,11 @@
   "page": "instructions/index.html",
   "en": "<strong>All injuries</strong>: a table with start, resolved, days, highest and last pain, days stopped and adjusted, and the number of check-ins.",
   "zh": "<strong>All injuries</strong>：一张表，包括开始日期、痊愈日期、天数、最高和最近一次疼痛、停训和调整的天数，以及自评次数。"
+ },
+ "53e4e9c29d": {
+  "page": "instructions/index.html",
+  "en": "Where, All time: the right Achilles (two episodes) is the deepest red; a calf strain marked Both colours both calves.",
+  "zh": "Where，All time：右侧跟腱（两次发作）颜色最深；标为 Both 的小腿拉伤给两侧小腿都着色。"
  },
  "aabb79caee": {
   "page": "instructions/index.html",
