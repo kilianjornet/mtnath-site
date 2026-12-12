@@ -47,6 +47,13 @@ li { margin-bottom: 6px; }
 .tool h3 { margin: 0 0 6px; font-size: 17px; }
 .tool p { margin: 0; color: var(--muted); font-size: 15px; }
 .tool .ico { font-size: 22px; display: block; margin-bottom: 8px; }
+.highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.highlight { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--green); border-radius: 12px; padding: 18px 20px 8px; }
+.highlight h3 { margin: 0 0 8px; font: 600 20px/1.2 var(--display); letter-spacing: .5px; color: var(--ink); }
+.highlight .ico { font-size: 22px; display: block; margin-bottom: 8px; }
+.highlight ul { margin: 0; padding-left: 18px; }
+.highlight li { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
+.highlight li strong { color: var(--ink); }
 .principles { counter-reset: p; list-style: none; padding: 0; display: grid; gap: 12px; }
 .principles li { counter-increment: p; background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; padding: 14px 18px; margin: 0; }
 .principles li::before { content: counter(p, decimal-leading-zero); font: 600 14px var(--display); color: var(--accent); letter-spacing: 1px; margin-right: 10px; }
