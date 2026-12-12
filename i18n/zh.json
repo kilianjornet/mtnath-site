@@ -174,6 +174,96 @@
   "en": "Wearables feed the log; connect your own Claude to ask questions across your data.",
   "zh": "可穿戴设备自动同步到日志；连接你自己的 Claude，就能针对你的全部数据提问。"
  },
+ "0c5ba882ee": {
+  "page": "index.html",
+  "en": "Who it is for",
+  "zh": "适用对象"
+ },
+ "ae4f940d49": {
+  "page": "index.html",
+  "en": "Mountain athletes",
+  "zh": "山地运动员"
+ },
+ "477eb9b881": {
+  "page": "index.html",
+  "en": "<strong>Built for the mountains.</strong> It gives your own altitude factor, and splits your activities by terrain: trail, technical, off trail, bootpack… The incline and altitude curves show your bests on each slope and at each altitude band.",
+  "zh": "<strong>为山地而生。</strong>它给出你自己的海拔系数，并把你的活动按地形划分：越野小径、技术路段、无路地形、背板攀登……坡度曲线和海拔曲线显示你在每种坡度和每个海拔区间的最佳表现。"
+ },
+ "62448ba81a": {
+  "page": "index.html",
+  "en": "<strong>A race planner that knows your body.</strong> It plans the gut-safe fuelling plan, water and osmolality, liver glycogen and caffeine. It also suggests a target time and Fatigue % from your own curves and past races.",
+  "zh": "<strong>了解你身体的比赛规划器。</strong>它规划对肠胃安全的补给方案、水分和渗透压、肝糖原和咖啡因。它还根据你自己的表现曲线和以往比赛，建议目标时间和 Fatigue %。"
+ },
+ "fee762b395": {
+  "page": "index.html",
+  "en": "<strong>More than one kind of training load.</strong> Neuromuscular, metabolic, heat, oxygen, cognitive and hydration are tracked separately. Each comes with signs of how your body is responding, not just a single \"training stress\" number.",
+  "zh": "<strong>不止一种训练负荷。</strong>神经肌肉、代谢、热、氧、认知和水合分别追踪。每一项都附有你身体如何反应的迹象，而不只是一个单一的“训练压力”数字。"
+ },
+ "a05d1b59f5": {
+  "page": "index.html",
+  "en": "<strong>Everything in one place.</strong> Lab tests, your physiological profiles, sleep, food, hydration, blood tests, supplements, injuries, gym strength, phone tests (CMJ, balance, reaction) and the activities themselves all feed the same model.",
+  "zh": "<strong>一切集中在一处。</strong>实验室测试、你的生理档案、睡眠、饮食、水合、血液检测、补剂、伤病、力量训练、手机测试（CMJ、平衡、反应）以及活动本身，全部汇入同一个模型。"
+ },
+ "17d4e28bb9": {
+  "page": "index.html",
+  "en": "<strong>Your data stays yours.</strong> You choose what a coach sees, and you can download or delete everything.",
+  "zh": "<strong>你的数据属于你。</strong>由你决定教练能看到什么，你可以下载或删除全部数据。"
+ },
+ "8e370c6083": {
+  "page": "index.html",
+  "en": "Coaches and teams",
+  "zh": "教练与团队"
+ },
+ "c937b25108": {
+  "page": "index.html",
+  "en": "<strong>One link per athlete,</strong> and the athlete decides what it opens: training, races, lab, blood, injuries, EEG and so on.",
+  "zh": "<strong>每位运动员一个链接，</strong>由运动员决定它开放哪些内容：训练、比赛、实验室、血液、伤病、EEG 等。"
+ },
+ "007b0decd8": {
+  "page": "index.html",
+  "en": "<strong>The coach can edit the plan and races.</strong> You can change the season, the weekly sessions, the library and the race plans. Then you see done vs planned and how each session went.",
+  "zh": "<strong>教练可以编辑计划和比赛。</strong>你可以修改赛季、每周训练课、训练库和比赛计划，然后查看完成与计划的对比，以及每次训练的情况。"
+ },
+ "be4869c161": {
+  "page": "index.html",
+  "en": "<strong>Team page.</strong> All your athletes together: a \"Now\" table shows load, readiness and injury or sickness flags at a glance. Below it sit a season grid for the whole group and a shared library you can send to several athletes' plans at once.",
+  "zh": "<strong>Team 页面。</strong>所有运动员集中在一起：“Now”表格一眼显示负荷、准备状态以及伤病或生病标记。下方是整个团队的赛季网格，以及一个可同时发送到多位运动员计划中的共享训练库。"
+ },
+ "c50deace0d": {
+  "page": "index.html",
+  "en": "<strong>Race vs you.</strong> For each race it shows the gaps between what the race demands and what the athlete has done so far. It can then suggest goals and sessions to close those gaps.",
+  "zh": "<strong>比赛与你的对比。</strong>对每场比赛，它显示比赛的要求与运动员目前已完成训练之间的差距，并可建议目标和训练课来缩小这些差距。"
+ },
+ "28309caf32": {
+  "page": "index.html",
+  "en": "<strong>Works with Claude.</strong> Coach and athlete can ask questions in plain language, and the answers use the app's own numbers.",
+  "zh": "<strong>可与 Claude 配合使用。</strong>教练和运动员可以用日常语言提问，回答使用的是应用自己的数据。"
+ },
+ "8ebe2d9157": {
+  "page": "index.html",
+  "en": "Researchers",
+  "zh": "研究人员"
+ },
+ "5c2d0b4abd": {
+  "page": "index.html",
+  "en": "<strong>Data from many sources lined up on one clock.</strong> Watch files, metabolic cart, Tymewear, CORE, oximeter, lactate and other readings, EEG (Muse, BrainBit) and how the athlete felt are all on the same timeline.",
+  "zh": "<strong>多来源数据对齐在同一时钟上。</strong>手表文件、代谢车、Tymewear、CORE、血氧仪、乳酸及其他读数、EEG（Muse、BrainBit）以及运动员的主观感受，都在同一条时间线上。"
+ },
+ "b3f662b1f0": {
+  "page": "index.html",
+  "en": "<strong>Ready-to-use files.</strong> One link per race or study period gives the 1 s activity data, the original files, a codebook and README, the weekly loads and the race plan, with no account needed.",
+  "zh": "<strong>即用型文件。</strong>每场比赛或每个研究时段一个链接，提供 1 秒活动数据、原始文件、编码手册和 README、每周负荷以及比赛计划，无需账号。"
+ },
+ "9b5ff788f9": {
+  "page": "index.html",
+  "en": "<strong>Compare studies.</strong> Import files from up to 25 athletes, and they are merged within each athlete only. You can line them up from each start, by the clock or along the course, give each athlete their own zones, and export everything.",
+  "zh": "<strong>比较研究。</strong>导入多达 25 位运动员的文件，只在同一运动员内部合并。你可以按各自起点、按时钟或沿赛道对齐，为每位运动员设定各自的区间，并导出全部数据。"
+ },
+ "f31b1aac1a": {
+  "page": "index.html",
+  "en": "<strong>Clear about the methods.</strong> Formulas are written out, starting values are labelled as starting values, and checks against reference measures are built in (EEG checks, CMJ against a jump mat). Consent is per data kind, and private kinds are off by default.",
+  "zh": "<strong>方法透明。</strong>公式完整写出，初始值标明为初始值，并内置与参考测量的校验（EEG 校验、CMJ 与测跳垫对比）。按数据类型逐项同意，私密类型默认关闭。"
+ },
  "aaf48cff13": {
   "page": "index.html",
   "en": "How the tools connect",
