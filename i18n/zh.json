@@ -1844,6 +1844,11 @@
   "en": "Injuries on computer and phone: counts, today's check-in with pain 0–10, As planned / Adjusted / Stopped and treatment",
   "zh": "电脑和手机上的 Injuries：统计数、今天的 0–10 疼痛自评、As planned / Adjusted / Stopped 和治疗"
  },
+ "2d17f80cc1": {
+  "page": "instructions/index.html",
+  "en": "Neuromuscular profile on computer and phone: the profile chart with the last 30 days against all time across max strength, CMJ and strength endurance; the strength per exercise table with best, ÷ body weight, last, left / right and symmetry, where the Bulgarian split squat shows 89 % with the right leg weaker in red; on the phone, the body map by symmetry with the right quadriceps and glute in red",
+  "zh": "电脑和手机上的 Neuromuscular profile：Profile 图表对比最近 30 天与全部时间的最大力量、CMJ 和力量耐力；Strength per exercise 表格列出最佳值、÷ 体重、最近一次、左 / 右和对称性，其中保加利亚分腿蹲显示 89 %，右腿较弱，标为红色；手机上是按 Symmetry 着色的身体图，右侧股四头肌和臀部为红色"
+ },
  "02fdd2bbe2": {
   "page": "instructions/index.html",
   "en": "New situation form: date, linked training card, type, nature chips and the four text fields",
@@ -1883,6 +1888,11 @@
   "page": "instructions/index.html",
   "en": "Search the log on computer and phone: text box, Type, Sport and Focus chips with Race and PB selected, and the list of 40 cards",
   "zh": "电脑和手机上的日志搜索：文本框、Type、Sport 和 Focus 标签（已选 Race 和 PB），以及 40 张卡片的列表"
+ },
+ "47a1c49427": {
+  "page": "instructions/index.html",
+  "en": "Gym exercises on a Training card, on computer and phone: Romanian deadlift with Sets differ ticked and three sets of 80, 85 and 90 kg at RIR 1; Bulgarian split squat with 2×16 kg, side R and RIR 2; a new row where typing sentadilla opens a list with Sentadilla búlgara (your name for Bulgarian split squat), Back squat, Front squat and Single-leg squat",
+  "zh": "电脑和手机上 Training 卡片的 Gym 动作：罗马尼亚硬拉勾选了 Sets differ，三组分别为 80、85 和 90 kg，RIR 1；保加利亚分腿蹲 2×16 kg，侧 R，RIR 2；在新的一行输入 sentadilla 时弹出列表：Sentadilla búlgara（你为保加利亚分腿蹲起的名字）、Back squat、Front squat 和 Single-leg squat"
  },
  "d222cba6ee": {
   "page": "instructions/index.html",
@@ -3669,10 +3679,10 @@
   "en": "4. Lab",
   "zh": "4. Lab（实验室）"
  },
- "6b55bc410a": {
+ "8f59a6fe41": {
   "page": "instructions/index.html",
-  "en": "Lab holds what describes you as an athlete. Its tests turn treadmill test files into your personal zones, VT1/VT2 thresholds and your own grade-adjusted pace (GAP) curve, which Races then uses. Repeat the tests at the end of each training block to track change. The Lab page has My profile, Goals, Blood tests, Gear, Injuries, Risk and behavior analysis, Segments, Summits and Share data at the top, then your saved tests and five buttons: three test types, the Recorder (section 5) and Compare (section 6).",
-  "zh": "Lab 保存描述你作为运动员的一切。其中的测试会把跑步机测试文件转换成你个人的心率区间、VT1/VT2 阈值和你自己的坡度调整配速（GAP）曲线，供 Races 使用。在每个训练周期结束时重复测试，以跟踪变化。Lab 页面顶部有 My profile、Goals、Blood tests、Gear、Injuries、Risk and behavior analysis、Segments、Summits 和 Share data，下方是你已保存的测试和五个按钮：三种测试类型、记录器（第 5 节）和对比（第 6 节）。"
+  "en": "Lab holds what describes you as an athlete. Its tests turn treadmill test files into your personal zones, VT1/VT2 thresholds and your own grade-adjusted pace (GAP) curve, which Races then uses. Repeat the tests at the end of each training block to track change. The Lab page has My profile, Goals, Blood tests, Gear, Injuries, Neuromuscular profile, Risk and behavior analysis, Segments, Summits and Share data at the top, then your saved tests and five buttons: three test types, the Recorder (section 5) and Compare (section 6).",
+  "zh": "Lab 存放描述你作为运动员的一切。其中的测试把跑步机测试文件转换成你的个人区间、VT1/VT2 阈值和你自己的坡度调整配速（GAP）曲线，Races 随后会使用它们。在每个训练周期结束时重复测试以跟踪变化。Lab 页面顶部有 My profile、Goals、Blood tests、Gear、Injuries、Neuromuscular profile、Risk and behavior analysis、Segments、Summits 和 Share data，下面是你保存的测试和五个按钮：三种测试类型、Recorder（第 5 节）和 Compare（第 6 节）。"
  },
  "49903eacbb": {
   "page": "instructions/index.html",
@@ -4078,6 +4088,101 @@
   "page": "instructions/index.html",
   "en": "Today's check-in for an open knee injury: pain 2/10, how training went and treatment.",
   "zh": "一处未愈膝伤的今日自评：疼痛 2/10、训练情况和治疗。"
+ },
+ "62de7c243d": {
+  "page": "instructions/index.html",
+  "en": "Neuromuscular profile",
+  "zh": "Neuromuscular profile（神经肌肉档案）"
+ },
+ "2fee321c7b": {
+  "page": "instructions/index.html",
+  "en": "Lab → <strong>Neuromuscular profile</strong> shows your strength, power and left / right balance. It is built from the <a href=\"#log-something\">Gym exercises</a> of your Training cards, your <a href=\"#phone-tests\">CMJ</a> and the short bests of your <a href=\"#performance-curve-and-best-efforts\">performance curves</a>. There is nothing to type here: it follows what you log. Your coach sees it through the coach link when it shares Training, and Claude can read it.",
+  "zh": "Lab → <strong>Neuromuscular profile</strong> 展示你的力量、爆发力和左 / 右平衡。它来自你 Training 卡片上的 <a href=\"#log-something\">Gym 动作</a>、你的 <a href=\"#phone-tests\">CMJ</a> 以及你<a href=\"#performance-curve-and-best-efforts\">表现曲线</a>中的短时最佳成绩。这里无需输入任何内容：它跟随你的记录自动更新。教练链接共享 Training 时，教练可以看到它；Claude 也能读取它。"
+ },
+ "3f861fe73c": {
+  "page": "instructions/index.html",
+  "en": "<strong>Profile</strong>: one chart running from slow, heavy force to fast force. It shows:",
+  "zh": "<strong>Profile</strong>：一张从慢速大力量到快速力量排列的图表，包括："
+ },
+ "7289f990fd": {
+  "page": "instructions/index.html",
+  "en": "<strong>Max strength</strong> for each movement pattern: squat, single leg, hinge, hamstring, calf &amp; foot, quadriceps, adductor / core, upper pull, upper push.",
+  "zh": "每种动作模式的 <strong>Max strength</strong>（最大力量）：深蹲、单腿、髋铰链、腘绳肌、小腿与足部、股四头肌、内收肌 / 核心、上肢拉、上肢推。"
+ },
+ "5768829f33": {
+  "page": "instructions/index.html",
+  "en": "<strong>Explosive</strong>: CMJ on both legs, left and right.",
+  "zh": "<strong>Explosive</strong>（爆发力）：双腿、左腿和右腿的 CMJ。"
+ },
+ "802735febe": {
+  "page": "instructions/index.html",
+  "en": "<strong>Field</strong>, from your performance curves: bike power 5″ and 15″, run GAP 15″, uphill GAP 2′, ski climbing 2′.",
+  "zh": "<strong>Field</strong>（场地），来自你的表现曲线：自行车 5″ 和 15″ 功率、跑步 GAP 15″、上坡 GAP 2′、滑雪爬升 2′。"
+ },
+ "1b22496aa4": {
+  "page": "instructions/index.html",
+  "en": "<strong>Strength endurance</strong>: exercises measured in reps or time, such as Nordic curl or Copenhagen plank.",
+  "zh": "<strong>Strength endurance</strong>（力量耐力）：以次数或时间计量的动作，例如北欧腿弯举或哥本哈根平板支撑。"
+ },
+ "2ad65fbd33": {
+  "page": "instructions/index.html",
+  "en": "Each point is a percentage of your own best. Compare up to 4 periods; it opens on the last 30 days and all time. A hollow dot is an estimate and a full dot was measured. Tap a point to see its value, its date and the card or activity it came from.",
+  "zh": "每个点都是你自己最佳值的百分比。最多可对比 4 个时间段；默认显示最近 30 天和全部时间。空心点是估算值，实心点是实测值。点击一个点可查看其数值、日期以及来源卡片或活动。"
+ },
+ "9da3399ae5": {
+  "page": "instructions/index.html",
+  "en": "<strong>Strength per exercise</strong>, with one row per exercise:",
+  "zh": "<strong>Strength per exercise</strong>（各动作力量），每个动作一行："
+ },
+ "73dab18cde": {
+  "page": "instructions/index.html",
+  "en": "The best, either an estimated 1RM (from the last set's reps + RIR) or a test result, and that best ÷ body weight.",
+  "zh": "最佳值：估算的 1RM（根据最后一组的次数 + RIR）或测试结果，以及最佳值 ÷ 体重。"
+ },
+ "9518362762": {
+  "page": "instructions/index.html",
+  "en": "The last result and its percentage of the best.",
+  "zh": "最近一次结果及其占最佳值的百分比。"
+ },
+ "5733e8b3ee": {
+  "page": "instructions/index.html",
+  "en": "The best left and right and their <strong>symmetry</strong>: the weaker side ÷ the stronger, from the latest left and right logged within 7 days of each other. It shows in red below 90 %.",
+  "zh": "左、右两侧的最佳值及其<strong>对称性</strong>：较弱侧 ÷ 较强侧，取 7 天内记录的最近一次左侧和右侧。低于 90 % 时显示为红色。"
+ },
+ "ec78891648": {
+  "page": "instructions/index.html",
+  "en": "Hard sets and all sets.",
+  "zh": "高强度组数和总组数。"
+ },
+ "bf73063d27": {
+  "page": "instructions/index.html",
+  "en": "Tap a value to open its card.",
+  "zh": "点击一个数值可打开对应的卡片。"
+ },
+ "f5dfe5cea8": {
+  "page": "instructions/index.html",
+  "en": "<strong>Body map</strong>: front and back views coloured by one of three measures. <strong>Strength</strong> is the best of the last 12 weeks as a percentage of your best ever. <strong>Volume</strong> is hard sets a week over the last 4 weeks. <strong>Symmetry</strong> is weaker ÷ stronger. Tap a muscle to see its numbers and exercises.",
+  "zh": "<strong>Body map</strong>（身体图）：正面和背面视图，按三种指标之一着色。<strong>Strength</strong> 是最近 12 周的最佳值占你历史最佳值的百分比。<strong>Volume</strong> 是最近 4 周每周的高强度组数。<strong>Symmetry</strong> 是较弱侧 ÷ 较强侧。点击一块肌肉可查看其数值和动作。"
+ },
+ "a99e5851e0": {
+  "page": "instructions/index.html",
+  "en": "<strong>CMJ</strong>: your jump height over time (both legs, left and right) and the last left ÷ right.",
+  "zh": "<strong>CMJ</strong>：你的跳跃高度随时间的变化（双腿、左腿和右腿）以及最近一次的左 ÷ 右。"
+ },
+ "a43acd67c4": {
+  "page": "instructions/index.html",
+  "en": "<strong>Not in the profile</strong>: your custom exercises and the names not mapped yet, each with <strong>Map to…</strong> and <strong>Keep as custom</strong>.",
+  "zh": "<strong>Not in the profile</strong>：你的自定义动作和尚未映射的名称，每项都有 <strong>Map to…</strong> 和 <strong>Keep as custom</strong>。"
+ },
+ "bb475badb1": {
+  "page": "instructions/index.html",
+  "en": "<strong>How it is worked out.</strong> The 1RM is weight × (1 + (reps + RIR) / 30) (Epley). It is worked out only when reps + RIR is at most 12 and RIR is at most 4. A 1RM, 3RM or 5RM test is used as it is. The weight is what you hold, meaning the bar or dumbbells. For pull-ups, dips, push-ups, Nordics and single-leg squats, it is part of your body weight plus anything added. Body weight comes from the nearest weigh-in within 14 days, else from My profile. A set counts as <strong>hard</strong> when its RIR is 4 or less, or when it is a test. These limits are starting values.",
+  "zh": "<strong>计算方法。</strong> 1RM = 重量 × (1 + (次数 + RIR) / 30)（Epley 公式）。仅在次数 + RIR 不超过 12 且 RIR 不超过 4 时计算。1RM、3RM 或 5RM 测试直接采用测试结果。重量是你所负荷的重量，即杠铃或哑铃。对于引体向上、双杠臂屈伸、俯卧撑、北欧腿弯举和单腿深蹲，重量是体重的一部分加上额外负重。体重取 14 天内最近一次称重，否则取 My profile 中的体重。RIR 为 4 或以下，或该组为测试时，计为<strong>高强度</strong>组。这些限值是初始值。"
+ },
+ "509851df48": {
+  "page": "instructions/index.html",
+  "en": "The last 30 days against all time. The right leg has fallen behind in the split squat, and the body map shows it in red.",
+  "zh": "最近 30 天对比全部时间。右腿在分腿蹲中落后了，身体图用红色标出。"
  },
  "e2d1461d52": {
   "page": "instructions/index.html",
@@ -5399,10 +5504,50 @@
   "en": "Environment (altitude and time at altitude, temperature and time in heat); poop &amp; pee (Bristol stool chart, urine color); data (weight, fat %, HR, HRV, Lactate, sO2, RPE, Tº, supplement / medication, custom data, etc.); notes",
   "zh": "环境（海拔及在该海拔的时间、温度及在高温中的时间）；大小便（布里斯托大便分类法、尿液颜色）；数据（体重、体脂 %、心率、HRV、乳酸、sO2、RPE、体温、补剂 / 药物、自定义数据等）；备注"
  },
- "fd975370ab": {
+ "aea1fb14b3": {
   "page": "instructions/index.html",
-  "en": "<strong>Gym sessions.</strong> When the sport of a Training card is <strong>Gym</strong>, the card gets an <strong>Exercises</strong> list, one row per exercise: <strong>Exercise</strong>, <strong>Sets</strong> × <strong>Reps</strong>, <strong>kg</strong> and a <strong>Comment</strong> for anything else (occlusion, stair height…). <strong>+ Add exercise</strong> adds a row and ✕ removes one. The same list is on Training cards in the Plan.",
-  "zh": "<strong>健身房训练。</strong>当训练卡片的运动项目为 <strong>Gym</strong> 时，卡片会有一个 <strong>Exercises</strong> 列表，每个动作一行：<strong>Exercise</strong>（动作）、<strong>Sets</strong>（组数）× <strong>Reps</strong>（次数）、<strong>kg</strong> 和用于其他信息的 <strong>Comment</strong>（加压训练、台阶高度……）。<strong>+ Add exercise</strong> 添加一行，✕ 删除一行。计划中的训练卡片上也有相同的列表。"
+  "en": "<strong>Gym sessions.</strong> When the sport of a Training card is <strong>Gym</strong>, the card gets an <strong>Exercises</strong> list with one row per exercise. Training items in the Plan have the same rows. What you log here feeds Lab → <a href=\"#neuromuscular-profile\">Neuromuscular profile</a>.",
+  "zh": "<strong>Gym 训练。</strong> 当 Training 卡片的运动为 <strong>Gym</strong> 时，卡片会有一个 <strong>Exercises</strong> 列表，每个动作一行。Plan 中的 Training 项目也有相同的行。这里记录的内容会进入 Lab → <a href=\"#neuromuscular-profile\">Neuromuscular profile</a>。"
+ },
+ "1f24f1fcea": {
+  "page": "instructions/index.html",
+  "en": "<strong>Exercise</strong>: as you type, a list opens under the field with the profile's exercises and your own names that match, in several languages (\"sentadilla\" finds Back squat, Front squat and Single-leg squat). Tap one, or type any other name. The line under the field says what the app makes of it: \"✓ Single leg\" (in the profile) or \"Custom exercise — not in the neuromuscular profile\".",
+  "zh": "<strong>Exercise</strong>：输入时，字段下方会弹出列表，显示与输入相符的档案动作和你自己的名称，支持多种语言（输入“sentadilla”会找到 Back squat、Front squat 和 Single-leg squat）。点选其中一个，或输入任何其他名称。字段下方的一行说明应用如何识别它：“✓ Single leg”（在档案中）或“Custom exercise — not in the neuromuscular profile”。"
+ },
+ "b24ed46bf4": {
+  "page": "instructions/index.html",
+  "en": "<strong>Your own names</strong>: the app asks once about a name it does not know, when you leave the field. <strong>Map to…</strong> a catalogue exercise to have it counted like that exercise; it is then offered in the list as \"your name\". <strong>Keep as custom</strong> to log it without counting it. <strong>Change</strong> undoes the choice. Your coach can add names too (\"added by the coach\").",
+  "zh": "<strong>你自己的名称</strong>：对于不认识的名称，应用会在你离开字段时询问一次。选择 <strong>Map to…</strong> 某个目录中的动作，它就会按该动作计算；之后它会以“your name”出现在列表中。选择 <strong>Keep as custom</strong> 则只记录不计算。<strong>Change</strong> 可撤销选择。教练也可以添加名称（“added by the coach”）。"
+ },
+ "b236fe99ff": {
+  "page": "instructions/index.html",
+  "en": "<strong>Sets × Reps</strong> and <strong>kg</strong>: type \"2x16\" for two 16 kg dumbbells and \"+10\" for weight added to your body (pull-ups, dips). Tick <strong>Sets differ</strong> to get one row per set (8 @ 80, 8 @ 85, 6 @ 90).",
+  "zh": "<strong>Sets × Reps</strong> 和 <strong>kg</strong>：输入“2x16”表示两只 16 kg 哑铃，输入“+10”表示在体重之外额外增加的负重（引体向上、双杠臂屈伸）。勾选 <strong>Sets differ</strong> 可为每组单独一行（8 @ 80、8 @ 85、6 @ 90）。"
+ },
+ "581911bb87": {
+  "page": "instructions/index.html",
+  "en": "<strong>Side</strong> (single-leg exercises): <strong>Both</strong>, <strong>L</strong>, <strong>R</strong> or <strong>Each side</strong> (the same numbers on each side). When the two sides differ, log them as two rows so the profile can compare them.",
+  "zh": "<strong>Side</strong>（单腿动作）：<strong>Both</strong>、<strong>L</strong>、<strong>R</strong> 或 <strong>Each side</strong>（两侧数字相同）。两侧不同时，请分两行记录，以便档案进行比较。"
+ },
+ "b4a8806a9b": {
+  "page": "instructions/index.html",
+  "en": "<strong>RIR</strong> 0–4: reps in reserve after the last set (0 = to failure). With an RIR the exercise gives an estimated 1RM; without one it counts in volume only.",
+  "zh": "<strong>RIR</strong> 0–4：最后一组后保留的次数（0 = 力竭）。有 RIR 时该动作会给出估算的 1RM；没有 RIR 时只计入训练量。"
+ },
+ "fc12e91873": {
+  "page": "instructions/index.html",
+  "en": "<strong>Test</strong>: 1RM, 3RM, 5RM, max reps or max time, when the set was a test.",
+  "zh": "<strong>Test</strong>：当该组是测试时，选择 1RM、3RM、5RM、max reps 或 max time。"
+ },
+ "278975bffc": {
+  "page": "instructions/index.html",
+  "en": "<strong>Comment</strong> for anything else (occlusion, box height…). <strong>+ Add exercise</strong> adds a row and ✕ removes one.",
+  "zh": "<strong>Comment</strong> 用于其他信息（血流限制、跳箱高度…）。<strong>+ Add exercise</strong> 添加一行，✕ 删除一行。"
+ },
+ "6061b82eb8": {
+  "page": "instructions/index.html",
+  "en": "A Gym card: sets that differ, a side and an RIR per exercise, and the list that opens as you type.",
+  "zh": "一张 Gym 卡片：各组不同的重量、每个动作的侧别和 RIR，以及输入时弹出的列表。"
  },
  "0cc3dd8f60": {
   "page": "instructions/index.html",
@@ -6659,10 +6804,10 @@
   "en": "Choose Training, Food or Other.",
   "zh": "选择 Training、Food 或 Other。"
  },
- "3015a9836f": {
+ "39f84a27a6": {
   "page": "instructions/index.html",
-  "en": "Fill name, kind of session (Neuromuscular, Metabolic basic, Metabolic key, Altitude, Heat), sport (Run, Ski, Climb, Bike, Swim, Gym), intensity (Z1–Z5), start time, duration, distance, elevation, calories, description and key metrics to watch. With sport <strong>Gym</strong>, add the <strong>exercises</strong> (exercise, sets, reps, kg, comment).",
-  "zh": "填写名称、训练类型（Neuromuscular 神经肌肉、Metabolic basic 基础代谢、Metabolic key 关键代谢、Altitude 海拔、Heat 热）、运动项目（Run、Ski、Climb、Bike、Swim、Gym）、强度（Z1–Z5）、开始时间、时长、距离、爬升、热量、描述和需要关注的关键指标。运动项目为 <strong>Gym</strong> 时，添加<strong>训练动作</strong>（动作、组数、次数、kg、备注）。"
+  "en": "Fill name, kind of session (Neuromuscular, Metabolic basic, Metabolic key, Altitude, Heat), sport (Run, Ski, Climb, Bike, Swim, Gym), intensity (Z1–Z5), start time, duration, distance, elevation, calories, description and key metrics to watch. With sport <strong>Gym</strong>, add the <strong>exercises</strong>, with the same rows as on a Log card (see Gym sessions).",
+  "zh": "填写名称、训练类型（Neuromuscular、Metabolic basic、Metabolic key、Altitude、Heat）、运动（Run、Ski、Climb、Bike、Swim、Gym）、强度（Z1–Z5）、开始时间、时长、距离、爬升、卡路里、描述和需要关注的关键指标。运动为 <strong>Gym</strong> 时，添加<strong>动作</strong>，与 Log 卡片上的行相同（见 Gym 训练）。"
  },
  "20417eb032": {
   "page": "instructions/index.html",
@@ -7184,10 +7329,10 @@
   "en": "Lab tests and their results, blood tests",
   "zh": "实验室测试及其结果、血液检测"
  },
- "aa7aa9e619": {
+ "d53586074f": {
   "page": "instructions/index.html",
-  "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries",
-  "zh": "日志、每周汇总、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病"
+  "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries, gym sets and the neuromuscular profile",
+  "zh": "日志、每周总结、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病、力量训练组数和神经肌肉档案"
  },
  "59c98afde9": {
   "page": "instructions/index.html",
@@ -7344,10 +7489,10 @@
   "en": "Edit",
   "zh": "编辑"
  },
- "52e359f338": {
+ "bf245eb050": {
   "page": "instructions/index.html",
-  "en": "Edit the plan, season and library of sessions; see the log, its cards, the weekly summary and the Visualizer",
-  "zh": "编辑计划、赛季和训练库；查看日志、其中的卡片、每周汇总和可视化工具"
+  "en": "Edit the plan, season and library of sessions; see the log, its cards, the weekly summary, the Visualizer and the neuromuscular profile",
+  "zh": "编辑计划、赛季和训练库；查看日志、卡片、每周总结、Visualizer 和神经肌肉档案"
  },
  "2ef66bd7b9": {
   "page": "instructions/index.html",
