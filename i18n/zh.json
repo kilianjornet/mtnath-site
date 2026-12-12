@@ -6584,10 +6584,10 @@
   "en": "<strong>Not only the best.</strong> The line is your best activity at each duration; the <strong>2nd, 3rd… activities</strong> are drawn as dots, paler the further down they rank (one dot per activity: its best window). Choose <strong>Top 10</strong>, <strong>Top 25</strong> or <strong>All</strong>. The readout lists the next ones (their dates open them) and the median, so you can see whether a best is a one-off or where you usually are.",
   "zh": "<strong>不只是最佳。</strong>线条是你在每个时长上的最佳活动；<strong>第 2、第 3……个活动</strong>以圆点显示，排名越靠后颜色越浅（每个活动一个点：它的最佳时段）。可选 <strong>Top 10</strong>、<strong>Top 25</strong> 或 <strong>All</strong>。读数会列出后面的几个（点日期可打开）和中位数，让你看出一个最佳成绩是偶然一次，还是你平时就在那个水平。"
  },
- "41a8ccbde7": {
+ "777c99ae6a": {
   "page": "instructions/index.html",
-  "en": "A switch above the graph changes the view: <strong>Curve</strong> (above), <strong>Incline</strong> and <strong>Altitude</strong>.",
-  "zh": "图表上方的切换按钮可改变视图：<strong>Curve</strong>（上文）、<strong>Incline</strong> 和 <strong>Altitude</strong>。"
+  "en": "A switch above the graph changes the view: <strong>Curve</strong> (above), <strong>Incline</strong>, <strong>Altitude</strong> and <strong>Progress</strong>.",
+  "zh": "图表上方的切换按钮用于更换视图：<strong>Curve</strong>（上文）、<strong>Incline</strong>、<strong>Altitude</strong> 和 <strong>Progress</strong>。"
  },
  "ada5c1ff73": {
   "page": "instructions/index.html",
@@ -6684,10 +6684,60 @@
   "en": "Run · GAP · 20′ · % of low, over all time: slower high up than the app's rule (dashed), so the factor from training is +1.6 % per point instead of 0.6 %.",
   "zh": "Run · GAP · 20′ · % of low，全部时间：在高海拔比应用的规则（虚线）更慢，因此训练得出的系数是每点 +1.6 %，而不是 0.6 %。"
  },
- "473686f40d": {
+ "1b90271d66": {
   "page": "instructions/index.html",
-  "en": "Your coach sees the three views on the coach link when Training is shared.",
-  "zh": "共享 Training 时，教练可以在教练链接中看到这三种视图。"
+  "en": "Progress",
+  "zh": "Progress（进展）"
+ },
+ "029a70a20b": {
+  "page": "instructions/index.html",
+  "en": "Are you improving, holding or losing fitness? <strong>Progress</strong> (Run, Bike, Ski) compares the <strong>last 4 weeks</strong> (now) with the <strong>8 weeks before</strong> (before). In each window a point's value is the median of your <strong>3 best</strong> activities, so one lucky day does not count as progress.",
+  "zh": "你的体能是在提升、保持还是下降？<strong>Progress</strong>（Run、Bike、Ski）将<strong>最近 4 周</strong>（现在）与<strong>之前的 8 周</strong>（之前）进行比较。在每个时间窗口中，一个点的数值是你<strong>最好 3 次</strong>活动的中位数，因此偶然的一次好状态不会被算作进步。"
+ },
+ "da06323738": {
+  "page": "instructions/index.html",
+  "en": "<strong>Areas.</strong> The table has one row per area:",
+  "zh": "<strong>区域。</strong>表格中每个区域一行："
+ },
+ "d9d9be044d": {
+  "page": "instructions/index.html",
+  "en": "Every sport has <strong>Short 15″–2′</strong> (speed and power), <strong>Middle 5′–20′</strong> (threshold) and <strong>Long 1–4 h</strong> (endurance). These come from the curve: GAP for Run, power for Bike, vertical speed for Ski. Ski's short area is 1′–2′, since shorter vertical speeds are barometer noise.",
+  "zh": "每种运动都有 <strong>Short 15″–2′</strong>（速度和爆发力）、<strong>Middle 5′–20′</strong>（阈值）和 <strong>Long 1–4 h</strong>（耐力）。这些数据来自表现曲线：Run 用 GAP，Bike 用功率，Ski 用爬升速度。Ski 的短区域为 1′–2′，因为更短时间的爬升速度主要是气压计的噪声。"
+ },
+ "158057503a": {
+  "page": "instructions/index.html",
+  "en": "Run also has four slope areas: <strong>Flat</strong> (±2 %, GAP at 10′), <strong>Uphill</strong> (+10 to +28 %, GAP at 10′), <strong>Steep</strong> (+30 % and steeper, vertical speed at 10′) and <strong>Downhill</strong> (−10 to −30 %, speed at 5′).",
+  "zh": "Run 还有四个坡度区域：<strong>Flat</strong>（±2 %，10′ 的 GAP）、<strong>Uphill</strong>（+10 至 +28 %，10′ 的 GAP）、<strong>Steep</strong>（+30 % 及以上，10′ 的爬升速度）和 <strong>Downhill</strong>（−10 至 −30 %，5′ 的速度）。"
+ },
+ "393fbda95b": {
+  "page": "instructions/index.html",
+  "en": "<strong>Verdict.</strong> The change is now ÷ before, averaged over the area's points. Up by 2 % or more reads <strong>Improving</strong>; within ±2 % reads <strong>Maintaining</strong>. A drop reads <strong>Declining</strong> only when you tested that area in the last 4 weeks: a session whose Focus aims at it, or an effort within 2 % of before. Otherwise it reads <strong>Not tested</strong>, since no hard effort is not the same as lost fitness.",
+  "zh": "<strong>结论。</strong>变化值为现在 ÷ 之前，在该区域的各点上取平均。提升 2 % 或以上为 <strong>Improving</strong>；在 ±2 % 以内为 <strong>Maintaining</strong>。只有当你在最近 4 周测试过该区域时，下降才会显示为 <strong>Declining</strong>：即有一次 Focus 针对该区域的训练，或一次与之前相差不超过 2 % 的努力。否则显示为 <strong>Not tested</strong>，因为没有高强度努力并不等于体能下降。"
+ },
+ "a26efc5caa": {
+  "page": "instructions/index.html",
+  "en": "Each row also shows <strong>% of your 12-month best</strong> (the median of the 3 best of the last 365 days) and a <strong>26-week trend</strong>. Tap a row to see its runs now and before; their dates open the Visualizer.",
+  "zh": "每一行还显示<strong>占你 12 个月最佳值的百分比</strong>（最近 365 天最好 3 次的中位数）和 <strong>26 周趋势</strong>。点击一行可查看现在和之前的各次活动；点击日期会在 Visualizer 中打开它们。"
+ },
+ "227a81e0a5": {
+  "page": "instructions/index.html",
+  "en": "<strong>Aerobic signals</strong> (Run and Bike): your <strong>HR at the reference output</strong> (your Z2 pace for Run, 65 % of FTP for Bike) and your <strong>decoupling</strong> (Pa:HR), now and before. Lower is better for both; a change of 2 bpm or 1.5 points counts.",
+  "zh": "<strong>有氧指标</strong>（Run 和 Bike）：你在<strong>参考输出下的心率</strong>（Run 为你的 Z2 配速，Bike 为 FTP 的 65 %）以及你的<strong>脱耦</strong>（Pa:HR），分别显示现在和之前的数值。两者都是越低越好；变化达到 2 bpm 或 1.5 个百分点才算数。"
+ },
+ "85b67be80a": {
+  "page": "instructions/index.html",
+  "en": "<strong>Training done</strong> per week in each window: sessions, hours, km, m+, time in Z3 and in Z4–Z5, and key sessions by Focus. This lets you see what training led to the change.",
+  "zh": "每个时间窗口中每周<strong>完成的训练</strong>：训练次数、小时数、公里数、爬升米数、Z3 以及 Z4–Z5 的时间，以及按 Focus 统计的关键训练。这样你可以看到是哪些训练带来了变化。"
+ },
+ "c6719a3163": {
+  "page": "instructions/index.html",
+  "en": "Nothing is stored: it is worked out from your curves each time you open it. Claude reads the same table.",
+  "zh": "不保存任何数据：每次打开时都根据你的表现曲线重新计算。Claude 读取的是同一张表格。"
+ },
+ "805152e26c": {
+  "page": "instructions/index.html",
+  "en": "Your coach sees the four views on the coach link when Training is shared.",
+  "zh": "当共享 Training 时，你的教练可以在教练链接中看到这四个视图。"
  },
  "11828469af": {
   "page": "instructions/index.html",
