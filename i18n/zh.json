@@ -1834,6 +1834,11 @@
   "en": "Blood tests on computer and phone: the table of markers by test date with the Add test menu, and the one-test view on a phone",
   "zh": "电脑和手机上的 Blood tests：按检测日期排列的指标表格和 Add test 菜单，以及手机上的单次检测视图"
  },
+ "151148fe5c": {
+  "page": "instructions/index.html",
+  "en": "Injury body map on computer and phone: front and back views of the body, with the right achilles in deep red, the chest, shoulders, lower back, hamstring, calves, left knee and left foot in orange, and a scale of days injured from 0 to 126",
+  "zh": "电脑和手机上的伤病身体图：身体的正面和背面视图，右侧跟腱为深红色，胸部、双肩、下背、腘绳肌、小腿、左膝和左脚为橙色，下方是 0 到 126 天的受伤天数色标"
+ },
  "570bb4aff0": {
   "page": "instructions/index.html",
   "en": "Injuries on computer and phone: counts, today's check-in with pain 0–10, As planned / Adjusted / Stopped and treatment",
@@ -4044,15 +4049,30 @@
   "en": "<strong>+ New injury</strong>: body part, name (e.g. Achilles, TFL, plantar fascia), side (Left, Right, Both), kind (muscle, tendon, joint / ligament, bone, skin, other), started, resolved (empty = still there), how it happened and a note.",
   "zh": "<strong>+ New injury</strong>：身体部位、名称（例如跟腱、阔筋膜张肌、足底筋膜）、侧别（Left、Right、Both）、类型（肌肉、肌腱、关节 / 韧带、骨骼、皮肤、其他）、开始日期、痊愈日期（留空 = 尚未痊愈）、受伤经过和备注。"
  },
- "1f4f3221a0": {
+ "908d5b2232": {
   "page": "instructions/index.html",
-  "en": "<strong>Time line</strong>: one bar per injury across the years.",
-  "zh": "<strong>Time line</strong>：跨越多年，每处伤病一条横条。"
+  "en": "<strong>It's back</strong>: when an injury you had comes back, don't reopen the old one (the healthy days between would count as injured). Tap <strong>It's back</strong> in the old injury's sheet, or under <strong>Came back?</strong> on the day's injury sheet in the log: a new <strong>episode</strong> starts that day, filled in from the old one and linked to it. You can also link or unlink episodes by hand with <strong>Comes back from</strong> in the form. Episodes show a \"2nd time\" tag, stay together in the list, and the injury's sheet lists each episode with how long it lasted, its highest pain and how many days later it came back, plus the totals over all of them.",
+  "zh": "<strong>It's back</strong>：以前的伤病复发时，不要重新打开旧的记录（中间健康的日子会被算作受伤）。在旧伤病的详情中点 <strong>It's back</strong>，或在日志中当天伤病面板的 <strong>Came back?</strong> 下点它：当天开始一个新的<strong>发作期</strong>，信息从旧记录填入并与之关联。也可以在表单中用 <strong>Comes back from</strong> 手动关联或取消关联。各发作期带有 \"2nd time\" 标签，在列表中排在一起；伤病详情会列出每个发作期的持续时间、最高疼痛以及隔了多少天复发，并给出所有发作期的合计。"
+ },
+ "88254fcb90": {
+  "page": "instructions/index.html",
+  "en": "<strong>Where</strong> (body map): a front and a back view of the body, each body part coloured by the <strong>number of days you had an injury there</strong>, from pale amber to deep red (grey = never). The side counts: a left Achilles colours only the left one; Both, or no side, colours both. Parts with no front or back of their own (knee, hip, shoulder, ankle…) show on both views. Choose <strong>All time</strong>, <strong>Last 2 years</strong> or <strong>This year</strong>. Tap a part to list its injuries, and tap one to open it. Injuries with the body part \"Other\" or none are counted under the map as \"N not on the map\". Use it to see where you keep getting hurt.",
+  "zh": "<strong>Where</strong>（身体图）：身体的正面和背面视图，每个身体部位按<strong>你在该部位有伤病的天数</strong>着色，从浅琥珀色到深红色（灰色 = 从未）。左右会区分：左侧跟腱只给左侧着色；Both 或未选侧别则两侧都着色。没有正反面之分的部位（膝、髋、肩、踝……）在两个视图中都显示。可选 <strong>All time</strong>、<strong>Last 2 years</strong> 或 <strong>This year</strong>。点一个部位可列出它的伤病，再点其中一个即可打开。身体部位为 \"Other\" 或未填的伤病在图下方计为 \"N not on the map\"。用它来看出你反复受伤的部位。"
+ },
+ "89010220bc": {
+  "page": "instructions/index.html",
+  "en": "<strong>Time line</strong>: one bar per injury across the years; the episodes of an injury that came back share one row (\"×3\").",
+  "zh": "<strong>Time line</strong>：每个伤病一根横条，跨越多年；复发伤病的各发作期共用一行（\"×3\"）。"
  },
  "08b4c99fd7": {
   "page": "instructions/index.html",
   "en": "<strong>All injuries</strong>: a table with start, resolved, days, highest and last pain, days stopped and adjusted, and the number of check-ins.",
   "zh": "<strong>All injuries</strong>：一张表，包括开始日期、痊愈日期、天数、最高和最近一次疼痛、停训和调整的天数，以及自评次数。"
+ },
+ "53e4e9c29d": {
+  "page": "instructions/index.html",
+  "en": "Where, All time: the right Achilles (two episodes) is the deepest red; a calf strain marked Both colours both calves.",
+  "zh": "Where，All time：右侧跟腱（两次发作）颜色最深；标为 Both 的小腿拉伤给两侧小腿都着色。"
  },
  "aabb79caee": {
   "page": "instructions/index.html",
