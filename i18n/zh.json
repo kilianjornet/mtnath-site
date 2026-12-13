@@ -4139,10 +4139,10 @@
   "en": "<strong>⋯</strong> → <strong>Export CSV (the table)</strong> or <strong>Export CSV (one value per row)</strong>.",
   "zh": "<strong>⋯</strong> → <strong>Export CSV (the table)</strong> 或 <strong>Export CSV (one value per row)</strong>。"
  },
- "5f12380c0b": {
+ "4bd3565021": {
   "page": "instructions/index.html",
-  "en": "<strong>Read a lab report with Claude.</strong> Upload the lab's PDF or photos of the paper report. Claude reads the date, lab, markers, values, units and reference ranges and fills a review step; nothing is saved until you check it and tap <strong>Save</strong>. Names and units from any lab are put on the app's own markers, so every test lines up in the same rows. Values read by Claude show <strong>AI</strong> until you edit them, and the test is labelled <strong>Read by Claude</strong>. The file is only used for the read and is kept only if you choose to keep the original.",
-  "zh": "<strong>用 Claude 读取化验报告。</strong>上传化验机构的 PDF 或纸质报告的照片。Claude 会读取日期、化验机构、指标、数值、单位和参考范围，并填入一个审核步骤；在你检查并点 <strong>Save</strong> 之前，不会保存任何内容。任何化验机构的名称和单位都会对应到应用自己的指标上，因此每次检测都排在相同的行。Claude 读取的数值会显示 <strong>AI</strong>，直到你修改为止，该次检测会被标记为 <strong>Read by Claude</strong>。文件只用于读取，只有在你选择保留原件时才会保存。"
+  "en": "<strong>Read a lab report with Claude.</strong> Upload the lab's PDF or photos of the paper report. Claude reads the date, lab, markers, values, units and reference ranges and fills a review step; nothing is saved until you check it and tap <strong>Save</strong>. Names and units from any lab are put on the app's own markers, so every test lines up in the same rows. Values read by Claude show <strong>AI</strong> until you edit them, and the test is labelled <strong>Read by Claude</strong>. The file is only used for the read and is kept only if you choose to keep the original. Reading with Claude is in <strong>Full</strong> mode only (Account → Fields to fill in); in Simple, add a test by typing values or importing a CSV.",
+  "zh": "<strong>用 Claude 读取化验报告。</strong>上传化验机构的 PDF 或纸质报告的照片。Claude 会读取日期、化验机构、指标、数值、单位和参考范围，并填入一个审核步骤；在你检查并点 <strong>Save</strong> 之前，不会保存任何内容。任何化验机构的名称和单位都会对应到应用自己的指标上，因此每次检测都排在相同的行。Claude 读取的数值会显示 <strong>AI</strong>，直到你修改为止，该次检测会被标记为 <strong>Read by Claude</strong>。文件只用于读取，只有在你选择保留原件时才会保存。用 Claude 读取仅在 <strong>Full</strong> 模式下可用（Account → Fields to fill in）；在 Simple 模式下，请手动输入数值或导入 CSV 来添加检测。"
  },
  "cb00b327bb": {
   "page": "instructions/index.html",
@@ -6024,10 +6024,10 @@
   "en": "Estimating food with Claude (text or photo)",
   "zh": "用 Claude 估算饮食（文字或照片）"
  },
- "3549fc0452": {
+ "39c4729bac": {
   "page": "instructions/index.html",
-  "en": "Instead of typing calories and macros, let Claude estimate them:",
-  "zh": "无需手动输入热量和宏量营养素，让 Claude 来估算："
+  "en": "Instead of typing calories and macros, let Claude estimate them. This is in <strong>Full</strong> mode only (Account → Fields to fill in): in Simple the Estimate with Claude and camera buttons are hidden, and you type the values yourself.",
+  "zh": "无需手动输入热量和宏量营养素，让 Claude 来估算。此功能仅在 <strong>Full</strong> 模式下可用（Account → Fields to fill in）：在 Simple 模式下，Estimate with Claude 和相机按钮会被隐藏，需要你自己输入数值。"
  },
  "2b9abcfdeb": {
   "page": "instructions/index.html",
@@ -6224,10 +6224,10 @@
   "en": "The values are <strong>saved at once</strong> as DATA entries, at the moment you tapped, on the card that + → DATA would use (today's session card, made if needed). The line at the top confirms them, e.g. \"🎤 Saved 07:42: Lactate 1.5 mmol/L · Gel 30 g\", with <strong>Undo</strong> to remove them (and the card, if it was made for them). They show like any other DATA: on the card, in the Visualizer and for Claude.",
   "zh": "这些数值会<strong>立即保存</strong>为 DATA 记录，时间为你点击的那一刻，保存在 + → DATA 会使用的那张卡片上（今天的训练卡片，需要时会自动创建）。顶部的一行会确认，例如 “🎤 Saved 07:42: Lactate 1.5 mmol/L · Gel 30 g”，并带有 <strong>Undo</strong> 用于删除它们（如果卡片是为它们创建的，卡片也会一起删除）。它们像其他 DATA 一样显示：在卡片上、在可视化工具中，以及供 Claude 读取。"
  },
- "17ed587b12": {
+ "5b21919f9a": {
   "page": "instructions/index.html",
-  "en": "<strong>How it works.</strong> Your phone turns speech into text (Apple's recogniser on iPhone, Google's on Android), in English and your device's language. If speech recognition isn't available or the microphone is refused, a text box opens instead: type, or use the keyboard's 🎤 to dictate. The app then reads the text itself. Only when part of it isn't understood, and you are online, is the text (never the audio) sent to Claude to read; neither the audio nor the text is stored. Voice works on your own log, for today.",
-  "zh": "<strong>工作原理。</strong>你的手机把语音转换成文字（iPhone 上用 Apple 的识别器，Android 上用 Google 的），支持英语和你设备的语言。如果语音识别不可用或麦克风权限被拒绝，会改为打开一个文本框：直接输入，或用键盘上的 🎤 听写。然后应用自己解读文字。只有当部分内容无法理解且你处于联网状态时，才会把文字（绝不是音频）发送给 Claude 解读；音频和文字都不会被保存。语音功能只适用于你自己的日志，且只针对今天。"
+  "en": "<strong>How it works.</strong> Your phone turns speech into text (Apple's recogniser on iPhone, Google's on Android), in English and your device's language. If speech recognition isn't available or the microphone is refused, a text box opens instead: type, or use the keyboard's 🎤 to dictate. The app then reads the text itself. Only when part of it isn't understood, you are online and you use <strong>Full</strong> mode (Account → Fields to fill in), is the text (never the audio) sent to Claude to read. In Simple the app's own reader is the only one, and anything it can't read is shown as not understood; neither the audio nor the text is stored. Voice works on your own log, for today.",
+  "zh": "<strong>工作原理。</strong>你的手机把语音转换成文字（iPhone 上用 Apple 的识别器，Android 上用 Google 的），支持英语和你设备的语言。如果语音识别不可用或麦克风权限被拒绝，会改为打开一个文本框：直接输入，或用键盘上的 🎤 听写。然后应用自己解读文字。只有当部分内容无法理解、你处于联网状态并且使用 <strong>Full</strong> 模式（Account → Fields to fill in）时，才会把文字（绝不是音频）发送给 Claude 解读。在 Simple 模式下只使用应用自己的解读，无法解读的内容会显示为未理解；音频和文字都不会被保存。语音功能只适用于你自己的日志，且只针对今天。"
  },
  "edf2199c91": {
   "page": "instructions/index.html",
@@ -7463,6 +7463,11 @@
   "page": "instructions/index.html",
   "en": "<strong>My tools</strong>: tick the tools you want in the menu (Races, Routes, Tests, Training, and Team for coaches, which is off by default; keep at least one), choose <strong>Open the app on</strong>, and tap <strong>Save my tools</strong>. If the start tool is turned off, the app opens on the first tool shown.",
   "zh": "<strong>My tools</strong>：勾选你想在菜单中显示的工具（Races、Routes、Tests、Training，以及面向教练、默认关闭的 Team；至少保留一个），选择 <strong>Open the app on</strong>，然后点 <strong>Save my tools</strong>。如果启动工具被关闭，应用会打开显示的第一个工具。"
+ },
+ "89cf97c3b7": {
+  "page": "instructions/index.html",
+  "en": "<strong>Fields to fill in</strong>: <strong>Simple</strong> shows the main fields of each card and of My profile; <strong>Full</strong> (the default) shows them all. Hidden fields keep their values. Reading with Claude (food estimates, blood test reports, and voice that the app can't read itself) is only in Full.",
+  "zh": "<strong>Fields to fill in</strong>：<strong>Simple</strong> 显示每张卡片和 My profile 的主要字段；<strong>Full</strong>（默认）显示全部字段。隐藏的字段会保留其数值。用 Claude 读取（饮食估算、血液检测报告，以及应用自己无法解读的语音）仅在 Full 模式下可用。"
  },
  "73e18f8fda": {
   "page": "instructions/index.html",
