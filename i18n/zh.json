@@ -1934,10 +1934,25 @@
   "en": "Injuries on computer and phone: counts, today's check-in with pain 0–10, As planned / Adjusted / Stopped and treatment",
   "zh": "电脑和手机上的 Injuries：统计数、今天的 0–10 疼痛自评、As planned / Adjusted / Stopped 和治疗"
  },
+ "41a2922e98": {
+  "page": "instructions/index.html",
+  "en": "Isotope test on computer and phone: the results chart of exogenous carbohydrate oxidation in g/h over 180 minutes, rising through the shaded first 60 minutes to a plateau near 76 g/h under the 90 g/h intake, with each stage's plateau, efficiency and race planner ceiling; on the phone, the Stage 1 form with times, % VO2max, carbs drunk, fructose and the drink",
+  "zh": "电脑和手机上的 Isotope test：外源性碳水化合物氧化（g/h）在 180 分钟内的结果图，在阴影标出的前 60 分钟内上升，然后在 90 g/h 摄入量之下约 76 g/h 处形成平台，并列出每个阶段的平台值、效率和赛事规划器上限；手机上是 Stage 1 表单，包含时间、% VO2max、饮用碳水、果糖和饮料"
+ },
+ "27bc577cc3": {
+  "page": "instructions/index.html",
+  "en": "Menstrual cycle on computer and phone: averages of cycle length, period, ovulation day and luteal phase; today's cycle day, next period and fertile window; ten cycles as rows of days coloured menstrual, follicular, ovulation and luteal with LH test marks; night temperature across the cycle rising about 0.3 °C after ovulation; on the phone, night HRV falling and night resting HR rising in the luteal phase",
+  "zh": "电脑和手机上的 Menstrual cycle：周期长度、经期、排卵日和黄体期的平均值；今天的周期日、下次经期和易孕窗口；十个周期按行显示，每天按经期、卵泡期、排卵期和黄体期着色，并带有 LH 测试标记；整个周期中的夜间体温在排卵后上升约 0.3 °C；手机上可见黄体期夜间 HRV 下降、夜间静息心率上升"
+ },
  "2d17f80cc1": {
   "page": "instructions/index.html",
   "en": "Neuromuscular profile on computer and phone: the profile chart with the last 30 days against all time across max strength, CMJ and strength endurance; the strength per exercise table with best, ÷ body weight, last, left / right and symmetry, where the Bulgarian split squat shows 89 % with the right leg weaker in red; on the phone, the body map by symmetry with the right quadriceps and glute in red",
   "zh": "电脑和手机上的 Neuromuscular profile：Profile 图表对比最近 30 天与全部时间的最大力量、CMJ 和力量耐力；Strength per exercise 表格列出最佳值、÷ 体重、最近一次、左 / 右和对称性，其中保加利亚分腿蹲显示 89 %，右腿较弱，标为红色；手机上是按 Symmetry 着色的身体图，右侧股四头肌和臀部为红色"
+ },
+ "c9aa742393": {
+  "page": "instructions/index.html",
+  "en": "Nutrition diary on computer and phone: my targets; a week of days with eaten against target kcal, protein g and g/kg, fibre and water, two days marked calories and protein low in red; carbohydrate and fibre per day with sugars, starch, glucose, fructose and soluble, insoluble and fermentable fibre; on the phone, protein through the day as dots per meal, minerals and the plants eaten that week",
+  "zh": "电脑和手机上的营养日记：我的目标；一周每天的摄入与目标千卡、蛋白质 g 与 g/kg、纤维和饮水，其中两天以红色标出热量和蛋白质偏低；每天的碳水化合物与纤维，包括糖、淀粉、葡萄糖、果糖以及可溶、不可溶和可发酵纤维；手机上以每餐圆点显示全天蛋白质分布、矿物质以及当周吃过的植物"
  },
  "02fdd2bbe2": {
   "page": "instructions/index.html",
@@ -3099,6 +3114,11 @@
   "en": "1 − 0.25 × impact (impact = speed × gradient² ÷ 0.16, 0–1; zero on climbs)",
   "zh": "1 − 0.25 × 冲击（冲击 = 速度 × 坡度² ÷ 0.16，取值 0–1；上坡为零）"
  },
+ "f4671aa1f8": {
+  "page": "instructions/index.html",
+  "en": "<strong>With an isotope test.</strong> When My profile uses your <a href=\"#isotope-test\">isotope test</a>, the trained gut capacity is replaced by the ceiling measured in the lab. With one stage, the ceiling holds flat up to VT2 and then drops as the intensity factor above does. With stages at several intensities, the intensity curve is scaled to pass through your measured points. Heat, altitude and impact then lower it as usual, and the nutrition plan tops up to that ceiling. Step 5 shows \"Gut ceiling (isotope test)\". Without a test, or with the tick off, the model is unchanged.",
+  "zh": "<strong>使用同位素测试时。</strong>当 My profile 使用你的 <a href=\"#isotope-test\">同位素测试</a> 时，训练后的肠道容量会被实验室测得的上限取代。只有一个阶段时，该上限在 VT2 以下保持不变，之后按上面的强度因子下降。有多个不同强度的阶段时，强度曲线会被缩放以穿过你测得的各点。然后高温、海拔和冲击照常降低它，营养计划补充到该上限为止。第 5 步显示 \"Gut ceiling (isotope test)\"。没有测试或未勾选时，模型不变。"
+ },
  "ed96e9280d": {
   "page": "instructions/index.html",
   "en": "Gut load = intake ÷ capacity, measured over 30 minutes: green below 0.85, orange 0.85–1.0, red above 1.0 (carbohydrate piling up in the gut: nausea, diarrhoea). The strip under the GI profile shows the load if you ate everything you burn; it is information, not the plan.",
@@ -3774,10 +3794,10 @@
   "en": "4. Lab",
   "zh": "4. Lab（实验室）"
  },
- "8f59a6fe41": {
+ "eb4eed4015": {
   "page": "instructions/index.html",
-  "en": "Lab holds what describes you as an athlete. Its tests turn treadmill test files into your personal zones, VT1/VT2 thresholds and your own grade-adjusted pace (GAP) curve, which Races then uses. Repeat the tests at the end of each training block to track change. The Lab page has My profile, Goals, Blood tests, Gear, Injuries, Neuromuscular profile, Risk and behavior analysis, Segments, Summits and Share data at the top, then your saved tests and five buttons: three test types, the Recorder (section 5) and Compare (section 6).",
-  "zh": "Lab 存放描述你作为运动员的一切。其中的测试把跑步机测试文件转换成你的个人区间、VT1/VT2 阈值和你自己的坡度调整配速（GAP）曲线，Races 随后会使用它们。在每个训练周期结束时重复测试以跟踪变化。Lab 页面顶部有 My profile、Goals、Blood tests、Gear、Injuries、Neuromuscular profile、Risk and behavior analysis、Segments、Summits 和 Share data，下面是你保存的测试和五个按钮：三种测试类型、Recorder（第 5 节）和 Compare（第 6 节）。"
+  "en": "Lab holds what describes you as an athlete. Its tests turn treadmill test files into your personal zones, VT1/VT2 thresholds and your own grade-adjusted pace (GAP) curve, which Races then uses. Repeat the tests at the end of each training block to track change. The Lab page has My profile, Goals, Blood tests, Gear, Injuries, Isotope test, Menstrual cycle (when your sex in My profile is Female), Neuromuscular profile, Nutrition (in Full mode), Risk and behavior analysis, Segments, Summits and Share data at the top, then your saved tests and five buttons: three test types, the Recorder (section 5) and Compare (section 6).",
+  "zh": "Lab 存放描述你这名运动员的内容。其测试将跑步机测试文件转化为你的个人区间、VT1/VT2 阈值以及你自己的坡度调整配速（GAP）曲线，供 Races 使用。在每个训练阶段结束时重复测试，以跟踪变化。Lab 页面顶部有 My profile、Goals、Blood tests、Gear、Injuries、Isotope test、Menstrual cycle（当你在 My profile 中的性别为女性时）、Neuromuscular profile、Nutrition（Full 模式下）、Risk and behavior analysis、Segments、Summits 和 Share data，下方是你保存的测试和五个按钮：三种测试类型、Recorder（第 5 节）和 Compare（第 6 节）。"
  },
  "49903eacbb": {
   "page": "instructions/index.html",
@@ -3834,10 +3854,10 @@
   "en": "Gut &amp; fuelling",
   "zh": "Gut &amp; fuelling（肠道与补能）"
  },
- "0ac7759262": {
+ "7f769f79eb": {
   "page": "instructions/index.html",
-  "en": "Trained gut capacity (g CHO/h), core temperature in race (+0.05 °C per °C of air above 20 °C)",
-  "zh": "经过训练的肠道耐受能力（g CHO/h）、比赛中的核心体温（气温高于 20 °C 时每 1 °C 加 0.05 °C）"
+  "en": "Trained gut capacity (g CHO/h), or your <a href=\"#isotope-test\">isotope test</a> instead; core temperature in race (+0.05 °C per °C of air above 20 °C)",
+  "zh": "训练后的肠道容量（g CHO/h），或改用你的 <a href=\"#isotope-test\">同位素测试</a>；比赛中的核心体温（气温每高于 20 °C 一度 +0.05 °C）"
  },
  "9bcd9251c8": {
   "page": "instructions/index.html",
@@ -4184,6 +4204,111 @@
   "en": "Today's check-in for an open knee injury: pain 2/10, how training went and treatment.",
   "zh": "一处未愈膝伤的今日自评：疼痛 2/10、训练情况和治疗。"
  },
+ "1271aaf5b5": {
+  "page": "instructions/index.html",
+  "en": "Isotope test (¹³C)",
+  "zh": "同位素测试（¹³C）"
+ },
+ "67f2c5b093": {
+  "page": "instructions/index.html",
+  "en": "A ¹³C isotope test measures how many of the carbs you drink your body really burns (exogenous carbohydrate oxidation). In the lab you drink a carb drink with a known ¹³C signal while you exercise, and your breath shows how much of it is oxidised. Lab → <strong>Isotope test</strong> keeps these tests, and the race planner can use the result as your gut ceiling instead of the trained gut capacity you estimated.",
+  "zh": "¹³C 同位素测试测量你喝下的碳水中有多少真正被身体燃烧（外源性碳水化合物氧化）。在实验室中，你在运动时饮用带有已知 ¹³C 信号的碳水饮料，呼气显示其中有多少被氧化。Lab → <strong>Isotope test</strong> 保存这些测试，赛事规划器可以用其结果作为你的肠道上限，取代你估计的训练后肠道容量。"
+ },
+ "3eabb719bd": {
+  "page": "instructions/index.html",
+  "en": "<strong>+ Add test</strong>: date, lab, sport or ergometer, note.",
+  "zh": "<strong>+ Add test</strong>：日期、实验室、运动或测功仪、备注。"
+ },
+ "e8cce4d495": {
+  "page": "instructions/index.html",
+  "en": "<strong>Stages</strong>: for each stage, from and to (minutes from the start of exercise), intensity as <strong>% VO2max</strong> (the planner reads this; W, km/h and HR are kept for you), carbs drunk (g/h), fructose % and the drink. <strong>+ Add stage</strong> for more.",
+  "zh": "<strong>Stages</strong>：每个阶段填写起止时间（从运动开始算起的分钟数）、强度 <strong>% VO2max</strong>（规划器读取此值；W、km/h 和心率仅供你保存）、饮用的碳水（g/h）、果糖百分比和饮料。点 <strong>+ Add stage</strong> 添加更多。"
+ },
+ "de4ae62d30": {
+  "page": "instructions/index.html",
+  "en": "<strong>Exogenous oxidation</strong>, in one of two ways:",
+  "zh": "<strong>Exogenous oxidation</strong>，两种方式之一："
+ },
+ "b0ce652e35": {
+  "page": "instructions/index.html",
+  "en": "<strong>From the lab's report</strong>: the g/min at each time point, typed or pasted from the report (time and g/min per line) with <strong>Paste from the report</strong>.",
+  "zh": "<strong>From the lab's report</strong>：每个时间点的 g/min，手动输入，或用 <strong>Paste from the report</strong> 从报告粘贴（每行一个时间和 g/min）。"
+ },
+ "f965437297": {
+  "page": "instructions/index.html",
+  "en": "<strong>Raw breath data</strong>: <strong>Load breath data (.csv)</strong> with time, VCO2 and δ13C, plus the δ13C of the drink and of your breath before the drink (typed, or the mean of the samples at or before minute 0). The app works out the g/min itself.",
+  "zh": "<strong>Raw breath data</strong>：用 <strong>Load breath data (.csv)</strong> 载入包含时间、VCO2 和 δ13C 的文件，再填写饮料的 δ13C 以及饮用前呼气的 δ13C（手动输入，或取第 0 分钟及之前样本的平均值）。应用会自行算出 g/min。"
+ },
+ "66645576a6": {
+  "page": "instructions/index.html",
+  "en": "<strong>Save</strong>.",
+  "zh": "<strong>Save</strong>。"
+ },
+ "d2a3c81f42": {
+  "page": "instructions/index.html",
+  "en": "<strong>Results per stage.</strong> The <strong>plateau</strong> is the mean of the stage's last 30 minutes. The first 60 minutes of exercise never count, because ¹³CO₂ is still held in the body then (shaded on the chart). Each stage also shows its efficiency (the plateau as a share of what you drank) and when it reached 90 %. The race planner's <strong>ceiling</strong> is the plateau + 10 %, because some of what is absorbed is stored rather than burned. It is never more than what you drank. A chart shows g/h over time with the intake dashed.",
+  "zh": "<strong>每个阶段的结果。</strong><strong>平台值</strong>是该阶段最后 30 分钟的平均值。运动的前 60 分钟永远不计入，因为那时 ¹³CO₂ 仍滞留在体内（图中阴影部分）。每个阶段还显示其效率（平台值占所饮用量的比例）以及何时达到 90%。赛事规划器的<strong>上限</strong>是平台值 + 10%，因为吸收的一部分被储存而不是燃烧。它永远不会超过你所喝的量。图表显示随时间变化的 g/h，摄入量以虚线表示。"
+ },
+ "30a1de70ff": {
+  "page": "instructions/index.html",
+  "en": "<strong>Use it in races.</strong> In <strong>My profile → Gut &amp; fuelling</strong>, choose the test and tick <strong>Use my isotope test of … instead of the trained gut capacity</strong>. New races take it from there, each race keeps its own tick, and <strong>⋯ → Refresh from my profile</strong> lists the change. How the planner uses it: see <a href=\"#how-the-race-planner-calculates\">How the race planner calculates</a>. Your coach sees it with My profile, and Claude can read it.",
+  "zh": "<strong>在比赛中使用。</strong>在 <strong>My profile → Gut &amp; fuelling</strong> 中选择测试，并勾选 <strong>Use my isotope test of … instead of the trained gut capacity</strong>。新比赛从这里取值，每场比赛保留自己的勾选，<strong>⋯ → Refresh from my profile</strong> 会列出这一变化。规划器如何使用它：见 <a href=\"#how-the-race-planner-calculates\">赛事规划器如何计算</a>。你的教练随 My profile 一起看到它，Claude 也可以读取。"
+ },
+ "3b16880c2a": {
+  "page": "instructions/index.html",
+  "en": "Two stages at 55 % and 70 % VO2max with 90 g/h drunk: plateaus of 76 and 75 g/h give race-planner ceilings of 84 and 82 g/h.",
+  "zh": "两个阶段分别为 55% 和 70% VO2max，饮用 90 g/h：平台值 76 和 75 g/h，对应赛事规划器上限 84 和 82 g/h。"
+ },
+ "f48dcef736": {
+  "page": "instructions/index.html",
+  "en": "Menstrual cycle",
+  "zh": "月经周期"
+ },
+ "4412c7194b": {
+  "page": "instructions/index.html",
+  "en": "Lab → <strong>Menstrual cycle</strong> (shown when <strong>sex</strong> in My profile is Female) reads what you log on Sleep cards: period days, ovulation tests, symptoms and night temperature (see <a href=\"#log-something\">Log something</a>). It finds your cycles and shows how your body and training numbers change across them. Choose the last 6, 12 or 24 months.",
+  "zh": "Lab → <strong>Menstrual cycle</strong>（当 My profile 中的<strong>性别</strong>为女性时显示）读取你在 Sleep 卡片上记录的内容：经期天数、排卵测试、症状和夜间体温（见 <a href=\"#log-something\">记录内容</a>）。它找出你的周期，并显示你的身体和训练数据在周期中如何变化。可选择最近 6、12 或 24 个月。"
+ },
+ "d96d88f0c3": {
+  "page": "instructions/index.html",
+  "en": "<strong>Your cycle</strong>: average cycle length (± SD), period length, ovulation day and luteal phase; today's cycle day and phase, the next period (or how many days late), and the fertile window. Predictions come from your own past cycles. <strong>They are not contraception.</strong>",
+  "zh": "<strong>Your cycle</strong>：平均周期长度（± 标准差）、经期长度、排卵日和黄体期；今天的周期日和阶段、下次经期（或晚了几天）以及易孕窗口。预测来自你自己过去的周期。<strong>它们不能用于避孕。</strong>"
+ },
+ "1403b00731": {
+  "page": "instructions/index.html",
+  "en": "<strong>Cycles</strong>: one row per cycle and one cell per day, coloured by phase (menstrual, follicular, ovulation, luteal); ● marks an LH peak, ○ an LH high and · a symptom. Paler means the ovulation was estimated or predicted.",
+  "zh": "<strong>Cycles</strong>：每个周期一行、每天一格，按阶段着色（经期、卵泡期、排卵期、黄体期）；● 表示 LH 峰值，○ 表示 LH 偏高，· 表示症状。颜色较浅表示排卵是估计或预测的。"
+ },
+ "668ff48c83": {
+  "page": "instructions/index.html",
+  "en": "<strong>Across the cycle</strong>: by cycle day, how far each value sits from that cycle's own mean. It shows night temperature, night HRV, night resting HR, energy burned (BMR + the day's training kcal) and energy eaten.",
+  "zh": "<strong>Across the cycle</strong>：按周期日显示每个数值偏离该周期自身平均值多少。包括夜间体温、夜间 HRV、夜间静息心率、能量消耗（BMR + 当天训练千卡）和摄入能量。"
+ },
+ "6c9513b4a3": {
+  "page": "instructions/index.html",
+  "en": "<strong>By phase</strong>: the mean of each value per phase, and luteal − follicular in one sentence each.",
+  "zh": "<strong>By phase</strong>：每个阶段各数值的平均值，以及黄体期 − 卵泡期，每项一句话。"
+ },
+ "c4c41bb7ce": {
+  "page": "instructions/index.html",
+  "en": "<strong>Symptoms by phase</strong>: the share of each phase's days with each symptom.",
+  "zh": "<strong>Symptoms by phase</strong>：每个阶段中出现各症状的天数比例。"
+ },
+ "35c690e98a": {
+  "page": "instructions/index.html",
+  "en": "<strong>How it is worked out.</strong> A cycle starts on a period day with no period in the 10 days before; cycles of 15–60 days count as regular, and the averages use the last 6. Ovulation is the day after the cycle's first LH peak (else its first LH high). Without a test, it is the day before a night-temperature rise: 3 nights at least 0.2 °C above the highest of the 6 before. Without either, it is estimated as the next period − 14 days. The ovulation phase is ovulation ± 1 day; the fertile window is ovulation − 5 to + 1 day. These rules are starting values.",
+  "zh": "<strong>计算方法。</strong>周期从一个经期日开始，且此前 10 天内没有经期；15–60 天的周期视为规律，平均值取最近 6 个。排卵日是该周期第一次 LH 峰值（否则第一次 LH 偏高）的次日。没有测试时，取夜间体温上升的前一天：连续 3 晚比之前 6 晚的最高值至少高 0.2 °C。两者都没有时，估计为下次经期 − 14 天。排卵期为排卵日 ± 1 天；易孕窗口为排卵日 − 5 至 + 1 天。这些规则是初始值。"
+ },
+ "0c862f384b": {
+  "page": "instructions/index.html",
+  "en": "Private: admins cannot see it. Your coach sees it only when you tick <strong>Menstrual cycle</strong> in Share with coach (off by default). Claude can read it.",
+  "zh": "私密：管理员看不到。只有当你在 Share with coach 中勾选 <strong>Menstrual cycle</strong>（默认关闭）时，你的教练才能看到。Claude 可以读取。"
+ },
+ "e08b50cb30": {
+  "page": "instructions/index.html",
+  "en": "Ten cycles from the Sleep cards: the night temperature rises after ovulation, while night HRV drops and resting HR goes up in the luteal phase.",
+  "zh": "来自 Sleep 卡片的十个周期：夜间体温在排卵后上升，而黄体期夜间 HRV 下降、静息心率上升。"
+ },
  "62de7c243d": {
   "page": "instructions/index.html",
   "en": "Neuromuscular profile",
@@ -4278,6 +4403,81 @@
   "page": "instructions/index.html",
   "en": "The last 30 days against all time. The right leg has fallen behind in the split squat, and the body map shows it in red.",
   "zh": "最近 30 天对比全部时间。右腿在分腿蹲中落后了，身体图用红色标出。"
+ },
+ "b3c68d7af3": {
+  "page": "instructions/index.html",
+  "en": "Nutrition",
+  "zh": "营养"
+ },
+ "aca1b7e7b8": {
+  "page": "instructions/index.html",
+  "en": "Lab → <strong>Nutrition</strong> is a nutrition diary built from your Food cards, the food on your Training cards, what you take during sessions and your supplements. It needs <strong>Account → Fields to fill in = Full</strong>: in Full, <strong>Estimate with Claude</strong> also gives the detailed nutrients below (see <a href=\"#estimating-food-with-claude-text-or-photo\">Estimating food with Claude</a>). Choose 7, 28 or 90 days and move with ‹ ›.",
+  "zh": "Lab → <strong>Nutrition</strong> 是一本营养日记，由你的 Food 卡片、Training 卡片上的饮食、训练中的摄入以及补剂构成。它需要 <strong>Account → Fields to fill in = Full</strong>：在 Full 模式下，<strong>Estimate with Claude</strong> 还会给出下面的详细营养素（见 <a href=\"#estimating-food-with-claude-text-or-photo\">用 Claude 估算饮食</a>）。可选择 7、28 或 90 天，并用 ‹ › 切换。"
+ },
+ "527d1aa543": {
+  "page": "instructions/index.html",
+  "en": "<strong>My targets</strong>: calories as a range around BMR (My profile) + the day's training kcal; protein in g/kg (min – max); fibre in g/day (min – max); different vegetables a week (minimum). A value is marked only when it is outside a target you typed. Nothing is judged against general thresholds.",
+  "zh": "<strong>My targets</strong>：热量为 BMR（My profile）+ 当天训练千卡附近的一个范围；蛋白质 g/kg（最小 – 最大）；纤维 g/天（最小 – 最大）；每周不同蔬菜的种数（最少）。只有当某个数值超出你输入的目标时才会被标出。不会依据通用阈值做任何判断。"
+ },
+ "b247ca99c6": {
+  "page": "instructions/index.html",
+  "en": "<strong>Days</strong>: eaten against the target kcal, protein in g and g/kg, fibre, water and the number of cards. Tap a day to see its meals and open their cards. Body weight for g/kg is the day's weight, else the last one logged before, else My profile's.",
+  "zh": "<strong>Days</strong>：摄入与目标千卡对比、蛋白质 g 和 g/kg、纤维、饮水和卡片数。点一天可查看当天的各餐并打开对应卡片。g/kg 所用体重为当天体重，否则为此前最后一次记录的体重，否则为 My profile 中的体重。"
+ },
+ "a630af8e54": {
+  "page": "instructions/index.html",
+  "en": "<strong>Carbohydrate &amp; fibre</strong>: sugars and starch, glucose and fructose, soluble, insoluble and fermentable fibre.",
+  "zh": "<strong>Carbohydrate &amp; fibre</strong>：糖和淀粉、葡萄糖和果糖、可溶、不可溶和可发酵纤维。"
+ },
+ "bb316b2bf9": {
+  "page": "instructions/index.html",
+  "en": "<strong>Fat</strong>: saturated, mono- and polyunsaturated, EPA + DHA.",
+  "zh": "<strong>Fat</strong>：饱和、单不饱和和多不饱和脂肪，EPA + DHA。"
+ },
+ "1eb53ba1ad": {
+  "page": "instructions/index.html",
+  "en": "<strong>Protein through the day</strong>: a dot for each card on a 0–24 h line, so you see how it is spread over your meals.",
+  "zh": "<strong>Protein through the day</strong>：每张卡片在 0–24 小时线上一个圆点，让你看到蛋白质在各餐中的分布。"
+ },
+ "a5527d9693": {
+  "page": "instructions/index.html",
+  "en": "<strong>Minerals &amp; vitamin D</strong> per week: iron (heme and non-heme), vitamin D, zinc, magnesium, sodium and potassium, split into food, session intakes and supplements. Ferritin and 25-OH vitamin D from your blood tests of that week sit beside them.",
+  "zh": "<strong>Minerals &amp; vitamin D</strong>（每周）：铁（血红素铁和非血红素铁）、维生素 D、锌、镁、钠和钾，分为食物、训练中摄入和补剂。同一周血液检测的铁蛋白和 25-OH 维生素 D 显示在旁边。"
+ },
+ "0abc0c41ac": {
+  "page": "instructions/index.html",
+  "en": "<strong>Plants</strong>: the plant foods eaten, by kind (vegetables, fruit, legumes, grains, nuts &amp; seeds, herbs &amp; spices). Vegetables are checked against your target only when at least 3 days were estimated.",
+  "zh": "<strong>Plants</strong>：吃过的植物性食物，按类别（蔬菜、水果、豆类、谷物、坚果与种子、香草与香料）。只有至少 3 天经过估算时，才会用目标检查蔬菜。"
+ },
+ "b58beb649b": {
+  "page": "instructions/index.html",
+  "en": "<strong>Around long sessions</strong>: for each Training card with Focus Long, Race or RS, side by side: the 48 h before it (insoluble and fermentable fibre, saturated fat, sodium, the largest protein meal), what you took during it (carbs g/h, glucose : fructose, sodium and water per hour) and its GI check. It gives no verdict; use it to see what came before a good or a bad gut day.",
+  "zh": "<strong>Around long sessions</strong>：对每张 Focus 为 Long、Race 或 RS 的 Training 卡片并排显示：训练前 48 小时（不可溶和可发酵纤维、饱和脂肪、钠、最大的一餐蛋白质）、训练中的摄入（碳水 g/h、葡萄糖 : 果糖、每小时钠和水）以及它的 GI 检查。它不给结论；用它来看在肠胃状况好或不好的日子之前吃了什么。"
+ },
+ "1a2085e57f": {
+  "page": "instructions/index.html",
+  "en": "<strong>Poop &amp; pee</strong>: Bristol types and urine colours of the period, per day; the first pee after waking is outlined.",
+  "zh": "<strong>Poop &amp; pee</strong>：该时段的 Bristol 类型和尿液颜色，按天显示；起床后的第一次排尿带轮廓。"
+ },
+ "824f94f77f": {
+  "page": "instructions/index.html",
+  "en": "<strong>Supplements count too.</strong> In <strong>My supplements &amp; medication</strong> (Full mode), each supplement can have <strong>Contains</strong>: what one usual dose holds, typed from the label (iron, vitamin D, zinc, magnesium, sodium, potassium, EPA + DHA). When the name and unit say it alone, <strong>Use: …</strong> fills it in one tap. A logged dose counts in proportion to the usual dose of the same unit; a daily one counts one dose a day. Carbs, glucose, fructose and sodium of the Intake entries during a session come from the product library.",
+  "zh": "<strong>补剂也计入。</strong>在 <strong>My supplements &amp; medication</strong>（Full 模式）中，每种补剂可以填写 <strong>Contains</strong>：一次常用剂量所含成分，从标签上输入（铁、维生素 D、锌、镁、钠、钾、EPA + DHA）。当名称和单位本身已足以说明时，<strong>Use: …</strong> 一键填好。记录的剂量按同一单位的常用剂量折算；每日补剂每天按一次剂量计。训练中 Intake 条目的碳水、葡萄糖、果糖和钠来自产品库。"
+ },
+ "c3e1421f10": {
+  "page": "instructions/index.html",
+  "en": "<strong>In the weekly summary.</strong> Once you set a target, the Summary has a <strong>Nutrition flags</strong> row (in <strong>Rows → Body &amp; food</strong>): the days of each week with food outside a target, in soft red (\"+v\" = too few vegetables). The line under the chart says the selected week's flags in words, with <strong>Open in Lab → Nutrition</strong>.",
+  "zh": "<strong>在每周汇总中。</strong>设定目标后，Summary 中会出现 <strong>Nutrition flags</strong> 行（位于 <strong>Rows → Body &amp; food</strong>）：每周饮食超出目标的天数，以浅红色显示（\"+v\" = 蔬菜过少）。图表下方的文字说明所选周的标记，并附 <strong>Open in Lab → Nutrition</strong>。"
+ },
+ "fe06da9eb5": {
+  "page": "instructions/index.html",
+  "en": "A week against my targets: the long-run day and Wednesday fell short on calories and protein. The phone shows protein meal by meal and the plants of the week.",
+  "zh": "对照我的目标的一周：长跑日和周三的热量和蛋白质不足。手机上显示每餐的蛋白质和本周吃过的植物。"
+ },
+ "172db0e29b": {
+  "page": "instructions/index.html",
+  "en": "Your coach sees the diary with Training shared, view only (ferritin and vitamin D only when Blood tests are shared too). Claude can read it.",
+  "zh": "共享 Training 时，你的教练可以查看日记（仅查看；铁蛋白和维生素 D 仅在同时共享 Blood tests 时可见）。Claude 可以读取。"
  },
  "e2d1461d52": {
   "page": "instructions/index.html",
@@ -4999,10 +5199,10 @@
   "en": "<strong>Planned sessions</strong> — under today's and tomorrow's cards, the sessions planned for those two days that have no result yet appear after a <strong>PLANNED</strong> line: dashed border in the kind's colour, see-through fill, italic, so they never look like something you logged. Once you answer Done / Partially / Skipped, or the day is over, they disappear from the Log. They follow the filter (Training shows planned training, Food planned food…). Tap one to open it in the plan editor. Your coach sees them too.",
   "zh": "<strong>计划的训练课</strong>——在今天和明天的卡片下方，这两天中尚无结果的计划训练课会显示在 <strong>PLANNED</strong> 一行之后：边框为该类型颜色的虚线、半透明填充、斜体，因此绝不会被误认为是你已记录的内容。一旦你回答 Done / Partially / Skipped，或当天结束，它们就会从日志中消失。它们遵循筛选条件（Training 显示计划的训练，Food 显示计划的饮食……）。点其中一项可在计划编辑器中打开。你的教练也能看到。"
  },
- "0b076b9e76": {
+ "5ccbb9d60c": {
   "page": "instructions/index.html",
-  "en": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — weekly charts over 8, 12, 26 or 52 weeks: training time by sport (run, bike, gym, hike, ski, climb, others) with running distance, elevation and average weight, plus rows for period days (when sex is Female; the weeks with period days are shaded, hover for the highest pain), injury, sick days, altitude and heat days, sleep, energy, freshness, feeling, motivation, stress, resting HR and HRV. Above the chart, choose the view: <strong>Sports</strong> (time by sport), <strong>Intensity</strong> (time in Z1–Z5), <strong>Load</strong>, <strong>Response</strong> (both below, \"Load and Response\") <strong>Tests</strong> (the phone tests, see \"Phone tests\") or <strong>Readiness</strong>: stacked bars, each a share of its best (Energy, Freshness and Feeling out of 5; sleep and HRV against the best week shown; resting HR against the lowest), so a taller bar is a fresher week, plus two lines on a 1–5 scale: Motivation, and Stress / mental fatigue (higher = more stressed).</span>",
-  "zh": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong>——8、12、26 或 52 周的每周图表：按运动项目分类的训练时间（跑步、骑行、健身房、徒步、滑雪、攀岩、其他），以及跑步距离、爬升和平均体重；下方还有经期天数（性别为女性时；有经期的周会加底色，悬停可查看最高疼痛程度）、伤病、生病天数、高海拔和高温天数、睡眠、精力、恢复程度、感受、动力、压力、静息心率和 HRV 等行。在图表上方选择视图：<strong>Sports</strong>（按运动项目的时间）、<strong>Intensity</strong>（Z1–Z5 各区间用时）、<strong>Load</strong>、<strong>Response</strong>（两者见下文“负荷与反应”）、<strong>Tests</strong>（手机测试，见“手机测试”）或 <strong>Readiness</strong>：堆叠柱，每一段是相对其最佳值的比例（精力、恢复程度和感受满分为 5；睡眠和 HRV 与显示范围内最好的一周比较；静息心率与最低值比较），因此柱越高表示那一周状态越好；另有两条 1–5 分的折线：动力，以及压力 / 精神疲劳（越高 = 压力越大）。</span>"
+  "en": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — weekly charts over 8, 12, 26 or 52 weeks: training time by sport (run, bike, gym, hike, ski, climb, others) with running distance, elevation and average weight, plus rows for period days (when sex is Female; the weeks with period days are shaded, hover for the highest pain), injury, sick days, altitude and heat days, sleep, energy, freshness, feeling, motivation, stress, resting HR and HRV. Above the chart, choose the view: <strong>Sports</strong> (time by sport), <strong>Intensity</strong> (time in Z1–Z5), <strong>Load</strong>, <strong>Response</strong> (both below, \"Load and Response\") <strong>Tests</strong> (the phone tests, see \"Phone tests\") or <strong>Readiness</strong>: stacked bars, each a share of its best (Energy, Freshness and Feeling out of 5; sleep and HRV against the best week shown; resting HR against the lowest), so a taller bar is a fresher week, plus two lines on a 1–5 scale: Motivation, and Stress / mental fatigue (higher = more stressed). <strong>Rows</strong> (above the chart) shows or hides the rows under it, in groups (Days, Period &amp; focus, Zones, Loads, Readiness, Heart, Body &amp; food): tick a group or open it with ▸ to tick single rows; <strong>Show all</strong> brings them back. The choice is kept on the device.</span>",
+  "zh": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — 8、12、26 或 52 周的每周图表：按运动划分的训练时间（跑步、骑行、健身房、徒步、滑雪、攀岩、其他），以及跑步距离、爬升和平均体重，另有以下各行：经期天数（性别为女性时；有经期的周加阴影，悬停可看最高疼痛）、伤病、生病天数、海拔和高温天数、睡眠、精力、肌肉新鲜度、感受、动力、压力、静息心率和 HRV。在图表上方选择视图：<strong>Sports</strong>（按运动的时间）、<strong>Intensity</strong>（Z1–Z5 时间）、<strong>Load</strong>、<strong>Response</strong>（两者见下文\"Load and Response\"）、<strong>Tests</strong>（手机测试，见\"Phone tests\"）或 <strong>Readiness</strong>：堆叠柱，每项为其最佳值的比例（Energy、Freshness 和 Feeling 满分 5；睡眠和 HRV 与所示最佳周相比；静息心率与最低值相比），柱越高表示那一周越新鲜，另有两条 1–5 分的线：Motivation，以及 Stress / mental fatigue（越高 = 压力越大）。<strong>Rows</strong>（图表上方）按组显示或隐藏图表下方的各行（Days、Period &amp; focus、Zones、Loads、Readiness、Heart、Body &amp; food）：勾选一个组，或用 ▸ 展开后勾选单行；<strong>Show all</strong> 恢复全部。该选择保存在设备上。</span>"
  },
  "e117dd8092": {
   "page": "instructions/index.html",
@@ -5559,10 +5759,10 @@
   "en": "Sleep",
   "zh": "睡眠"
  },
- "ac8fee884e": {
+ "f4cc2ea361": {
   "page": "instructions/index.html",
-  "en": "Fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best); <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value; sick; injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>Period</strong> and <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), shown when <strong>sex</strong> in My profile is set to Female",
-  "zh": "入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会自动算出跨午夜的睡眠时长（你仍可自己输入睡眠时长）；精力、肌肉恢复程度和动力（1–5，1 = 最差，5 = 最好）；<strong>压力</strong>（1–5，1 = 没有压力，5 = 压力很大——唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence（信心）：较早的卡片保留并显示其 Confidence 数值；生病；伤病（对每处未愈伤病的自评：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>Period</strong>（经期）和 <strong>Period pain</strong>（经期疼痛，0 无 · 1 轻度 · 2 中度 · 3 重度），在“我的档案”中<strong>性别</strong>设为女性时显示"
+  "en": "Fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best); <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value; sick; injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>night temperature</strong> (°C, in Data); <strong>Period</strong>, <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), <strong>Ovulation test (LH)</strong> and <strong>Cycle symptoms</strong>, shown when <strong>sex</strong> in My profile is set to Female",
+  "zh": "入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会跨午夜填入睡眠时长（你仍可自己输入睡眠时长）；精力、肌肉新鲜度和动力（1–5，1 = 最差，5 = 最好）；<strong>压力</strong>（1–5，1 = 无压力，5 = 压力很大 — 唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence：旧卡片保留并显示其 Confidence 值；生病；伤病（每个未愈伤病的打卡：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>夜间体温</strong>（°C，在 Data 中）；<strong>Period</strong>、<strong>Period pain</strong>（0 None · 1 Mild · 2 Moderate · 3 Severe）、<strong>Ovulation test (LH)</strong> 和 <strong>Cycle symptoms</strong>，在 My profile 中<strong>性别</strong>设为女性时显示"
  },
  "b52b9952a1": {
   "page": "instructions/index.html",
@@ -5644,10 +5844,10 @@
   "en": "A Gym card: sets that differ, a side and an RIR per exercise, and the list that opens as you type.",
   "zh": "一张 Gym 卡片：各组不同的重量、每个动作的侧别和 RIR，以及输入时弹出的列表。"
  },
- "0cc3dd8f60": {
+ "8772686761": {
   "page": "instructions/index.html",
-  "en": "<strong>Menstrual cycle.</strong> When <strong>sex</strong> in My profile (Body &amp; zones) is set to Female, Sleep cards ask for <strong>Period</strong> (tick it on the days you have it) and <strong>Period pain</strong> (0–3). The weekly Summary then has a Period row, so you can read the cycle next to training, sleep, energy and the rest.",
-  "zh": "<strong>月经周期。</strong>当“我的档案”（Body &amp; zones）中的<strong>性别</strong>设为女性时，睡眠卡片会询问 <strong>Period</strong>（在经期的日子勾选）和 <strong>Period pain</strong>（0–3）。每周汇总中会有一行经期，让你把周期与训练、睡眠、精力等对照查看。"
+  "en": "<strong>Menstrual cycle.</strong> When <strong>sex</strong> in My profile (Body &amp; zones) is set to Female, Sleep cards ask for <strong>Period</strong> (tick it on the days you have it), <strong>Period pain</strong> (0–3), the <strong>Ovulation test (LH)</strong> (Negative, High or Peak) and <strong>Cycle symptoms</strong> (tick any, e.g. cramps, bloating; other words you type are kept). Every Sleep card, for men and women, also has <strong>Night temperature</strong> in its Data section: your basal temperature on waking or your watch's night skin temperature. The card reads e.g. \"Period · mild pain · LH peak · cramps\". The weekly Summary then has a Period row, so you can read the cycle next to training, sleep, energy and the rest, and Lab → <a href=\"#menstrual-cycle\">Menstrual cycle</a> finds your cycles and phases.",
+  "zh": "<strong>月经周期。</strong>当 My profile（Body &amp; zones）中的<strong>性别</strong>设为女性时，Sleep 卡片会询问 <strong>Period</strong>（在经期的日子勾选）、<strong>Period pain</strong>（0–3）、<strong>Ovulation test (LH)</strong>（Negative、High 或 Peak）和 <strong>Cycle symptoms</strong>（可勾选任意项，如痉挛、腹胀；你输入的其他词会被保留）。每张 Sleep 卡片（男女皆有）的 Data 部分还有 <strong>Night temperature</strong>：起床时的基础体温，或手表测得的夜间皮肤温度。卡片显示如 \"Period · mild pain · LH peak · cramps\"。每周 Summary 中会有 Period 行，你可以把周期与训练、睡眠、精力等放在一起看；Lab → <a href=\"#menstrual-cycle\">Menstrual cycle</a> 会找出你的周期和各阶段。"
  },
  "92431bba98": {
   "page": "instructions/index.html",
@@ -5733,6 +5933,11 @@
   "page": "instructions/index.html",
   "en": "Others are logged when you take them: <strong>+ DATA → Supplement / medication</strong>. Your list shows as quick chips, and <strong>↻ Repeat yesterday's supplements</strong> logs yesterday's set in one tap.",
   "zh": "其他项目在服用时记录：<strong>+ DATA → Supplement / medication</strong>。你的清单会显示为快捷标签，<strong>↻ Repeat yesterday's supplements</strong> 一键记录昨天的整套补剂。"
+ },
+ "e8e54b2b6b": {
+  "page": "instructions/index.html",
+  "en": "<strong>Contains</strong> (Full mode): what one usual dose holds, so the <a href=\"#nutrition\">nutrition diary</a> can count it.",
+  "zh": "<strong>Contains</strong>（Full 模式）：一次常用剂量所含的成分，让 <a href=\"#nutrition\">营养日记</a> 可以计入。"
  },
  "bfa0655fc7": {
   "page": "instructions/index.html",
@@ -5853,6 +6058,11 @@
   "page": "instructions/index.html",
   "en": "Products in your Product library (gels, drink mixes, bars) are counted with their label values.",
   "zh": "你产品库中的产品（能量胶、饮料冲剂、能量棒）按其标签数值计算。"
+ },
+ "1a08cdb6f9": {
+  "page": "instructions/index.html",
+  "en": "<strong>Detailed nutrients</strong> (Account → Fields to fill in = Full): Claude also estimates sugars and starch, glucose and fructose, soluble, insoluble and fermentable fibre, fat types, EPA + DHA, heme and non-heme iron, vitamin D, zinc, magnesium, sodium, potassium and the plant foods, with how sure it is for each group. They are estimates only, never typed; they fold open in <strong>Details</strong>, are added to the CSV export and feed Lab → <a href=\"#nutrition\">Nutrition</a>. If you change the description or the numbers afterwards, they are marked out of date until you tap <strong>Estimate again</strong>.",
+  "zh": "<strong>详细营养素</strong>（Account → Fields to fill in = Full）：Claude 还会估算糖和淀粉、葡萄糖和果糖、可溶、不可溶和可发酵纤维、脂肪类型、EPA + DHA、血红素铁和非血红素铁、维生素 D、锌、镁、钠、钾以及植物性食物，并给出每组的把握程度。它们只是估算，从不手动输入；在 <strong>Details</strong> 中展开，会加入 CSV 导出，并输入 Lab → <a href=\"#nutrition\">Nutrition</a>。如果之后修改了描述或数字，它们会被标为过时，直到你点 <strong>Estimate again</strong>。"
  },
  "37ef394232": {
   "page": "instructions/index.html",
@@ -7504,15 +7714,15 @@
   "en": "Tests",
   "zh": "测试"
  },
- "cb72bbe0da": {
+ "4846420d40": {
   "page": "instructions/index.html",
-  "en": "Lab tests and their results, blood tests",
-  "zh": "实验室测试及其结果、血液检测"
+  "en": "Lab tests and their results, blood tests, isotope tests (as the gut ceiling in My profile)",
+  "zh": "实验室测试及其结果、血液检测、同位素测试（作为 My profile 中的肠道上限）"
  },
- "d53586074f": {
+ "66be2dbab7": {
   "page": "instructions/index.html",
-  "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries, gym sets and the neuromuscular profile",
-  "zh": "日志、每周总结、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病、力量训练组数和神经肌肉档案"
+  "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries, gym sets and the neuromuscular profile, the menstrual cycle, the nutrition diary",
+  "zh": "日志、每周汇总、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病、力量训练组和神经肌肉档案、月经周期、营养日记"
  },
  "59c98afde9": {
   "page": "instructions/index.html",
@@ -7669,10 +7879,10 @@
   "en": "Edit",
   "zh": "编辑"
  },
- "bf245eb050": {
+ "29ed864301": {
   "page": "instructions/index.html",
-  "en": "Edit the plan, season and library of sessions; see the log, its cards, the weekly summary, the Visualizer and the neuromuscular profile",
-  "zh": "编辑计划、赛季和训练库；查看日志、卡片、每周总结、Visualizer 和神经肌肉档案"
+  "en": "Edit the plan, season and library of sessions; see the log, its cards, the weekly summary, the Visualizer, the neuromuscular profile and the nutrition diary",
+  "zh": "编辑计划、赛季和训练库；查看日志、卡片、每周汇总、Visualizer、神经肌肉档案和营养日记"
  },
  "2ef66bd7b9": {
   "page": "instructions/index.html",
@@ -7708,6 +7918,11 @@
   "page": "instructions/index.html",
   "en": "Injuries, check-ins and the 🩹 lines in the log",
   "zh": "伤病、自评记录和日志中的 🩹 行"
+ },
+ "15acc5e935": {
+  "page": "instructions/index.html",
+  "en": "Lab → Menstrual cycle, view only (off by default)",
+  "zh": "Lab → Menstrual cycle，仅查看（默认关闭）"
  },
  "0a7f16a7b0": {
   "page": "instructions/index.html",
