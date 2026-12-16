@@ -4854,10 +4854,10 @@
   "en": "Structural assessment",
   "zh": "结构评估"
  },
- "1933ab63e2": {
+ "6b5b1b389f": {
   "page": "instructions/index.html",
-  "en": "Five short tests with the phone that look for <strong>left / right differences</strong> in your posture, control and mobility: a tilted pelvis, a knee that caves in when you squat on one leg, a stiff ankle, a short hip flexor or limited hip rotation on one side. It is a screen, <strong>not a diagnosis</strong>: anything it calls \"suspected\" is something to check with a physiotherapist. The limits are starting values. It is still in testing.",
-  "zh": "用手机做的五项简短测试，寻找你在姿势、控制和活动度上的<strong>左右差异</strong>：骨盆倾斜、单腿深蹲时膝盖内扣、踝关节僵硬、一侧髋屈肌偏短或髋旋转受限。它是一种筛查，<strong>不是诊断</strong>：凡被标为“疑似”的，都应找物理治疗师检查。这些限值是初始值。该功能仍在测试中。"
+  "en": "Six short tests with the phone that look for <strong>left / right differences</strong> in your posture, control and mobility: a tilted pelvis, a knee that caves in when you squat on one leg, a stiff ankle, a short hip flexor, limited hip rotation or a weak hip extension on one side. It is a screen, <strong>not a diagnosis</strong>: anything it calls \"suspected\" is something to check with a physiotherapist. The limits are starting values. It is still in testing.",
+  "zh": "用手机做的六项简短测试，寻找你在姿势、控制和活动度上的<strong>左右差异</strong>：骨盆倾斜、单腿深蹲时膝盖内扣、踝关节僵硬、一侧髋屈肌偏短、髋旋转受限或髋伸展无力。它是一种筛查，<strong>不是诊断</strong>：凡被标为“疑似”的，都应找物理治疗师检查。这些限值是初始值。该功能仍在测试中。"
  },
  "ed8828eb5a": {
   "page": "instructions/index.html",
@@ -4944,20 +4944,35 @@
   "en": "Hip internal rotation (shin angle from vertical), left and right.",
   "zh": "髋内旋（小腿与竖直方向的夹角），左右两侧。"
  },
+ "e62a9f9de4": {
+  "page": "instructions/index.html",
+  "en": "<strong>6. Prone active hip extension</strong> (motion sensor)",
+  "zh": "<strong>6. 俯卧主动髋伸展</strong>（运动传感器）"
+ },
+ "610afc0af8": {
+  "page": "instructions/index.html",
+  "en": "Lying on your front, the phone's long edge along the back of the thigh. Lie still until the long beep (that is the zero), then lift the straight leg, hips on the floor, and hold it up for 5 s. Helper or strap.",
+  "zh": "俯卧，手机的长边贴着大腿后侧。在长音响起前保持静止（这就是零点），然后伸直腿抬起，髋部贴地，保持 5 秒。需要他人协助或绑带。"
+ },
+ "c0a8d3555d": {
+  "page": "instructions/index.html",
+  "en": "Active hip extension: how far the thigh rises from lying flat (the highest second of the 5 s), left and right. It tests the back chain (glutes and hamstrings).",
+  "zh": "主动髋伸展：大腿从平躺位置抬起的高度（5 秒内最高的一秒），左右两侧。它测试的是后侧链（臀肌和腘绳肌）。"
+ },
  "cc7e7e29a3": {
   "page": "instructions/index.html",
   "en": "<strong>The camera tests</strong> run a pose model in the phone's browser (about 25 MB the first time). Only 8 joint positions are kept per frame (shoulders, hips, knees, ankles), <strong>never a picture</strong>. Choose <strong>Facing only</strong> or <strong>Back only</strong> if you can't turn around.",
   "zh": "<strong>摄像头测试</strong>在手机浏览器中运行一个姿态模型（首次约 25 MB）。每帧只保留 8 个关节位置（肩、髋、膝、踝），<strong>从不保存图像</strong>。如果你无法转身，选择 <strong>Facing only</strong> 或 <strong>Back only</strong>。"
  },
- "020a61cad3": {
+ "5f46d7c08c": {
   "page": "instructions/index.html",
-  "en": "<strong>The sensor tests</strong>: at the start, hold the phone upright, top up, for 1 s. Then for each test the order is left, right, left, right, with 10, 20 or 30 s to place the phone (<strong>Time to place the phone</strong>). Three short beeps, a long beep, then hold still: the first 2 s within 1° is your angle (two beeps, and the voice says it). A side is the mean of its two readings. If the two readings of a side are further apart than the test's left − right limit, that side is <strong>not repeatable</strong>, and no conclusion is drawn from it.",
-  "zh": "<strong>传感器测试</strong>：开始时，将手机竖直、顶部朝上握住 1 秒。之后每项测试的顺序是左、右、左、右，每次有 10、20 或 30 秒放置手机（<strong>Time to place the phone</strong>）。三声短音、一声长音，然后保持不动：最先在 1° 以内保持 2 秒的角度就是你的读数（响两声，语音会读出）。每侧取其两次读数的平均值。如果一侧的两次读数相差超过该测试的左 − 右限值，该侧即为<strong>不可重复</strong>，不会据此得出结论。"
+  "en": "<strong>The sensor tests</strong>: at the start, hold the phone upright, top up, for 1 s. Then for each test the order is left, right, left, right, with 10, 20 or 30 s to place the phone (<strong>Time to place the phone</strong>). Three short beeps, a long beep, then hold still: the first 2 s within 1° is your angle (two beeps, and the voice says it). For the hip extension, the angle is the highest second of the 5 s you hold the leg up, measured from where the thigh lay before the long beep; under 3° counts as not lifted. A side is the mean of its two readings. If the two readings of a side are further apart than the test's left − right limit, that side is <strong>not repeatable</strong>, and no conclusion is drawn from it.",
+  "zh": "<strong>传感器测试</strong>：开始时，将手机竖直、顶部朝上握住 1 秒。之后每项测试的顺序是左、右、左、右，每次有 10、20 或 30 秒放置手机（<strong>Time to place the phone</strong>）。三声短音、一声长音，然后保持不动：最先在 1° 以内保持 2 秒的角度就是你的读数（响两声，语音会读出）。髋伸展测试的角度是你抬腿保持的 5 秒内最高的一秒，从长音前大腿躺着的位置算起；低于 3° 视为没有抬起。每侧取其两次读数的平均值。如果一侧的两次读数相差超过该测试的左 − 右限值，该侧即为<strong>不可重复</strong>，不会据此得出结论。"
  },
- "c169dd129f": {
+ "62e161bad3": {
   "page": "instructions/index.html",
-  "en": "Each test ends with <strong>Use these results</strong> (they go into <strong>My measurements</strong> for 12 hours) and <strong>Download the recording</strong>. You don't have to do all five; the reading names the tests not done.",
-  "zh": "每项测试结束时有 <strong>Use these results</strong>（结果进入 <strong>My measurements</strong>，保留 12 小时）和 <strong>Download the recording</strong>。不必五项全做；解读中会列出未做的测试。"
+  "en": "Each test ends with <strong>Use these results</strong> (they go into <strong>My measurements</strong> for 12 hours) and <strong>Download the recording</strong>. You don't have to do all six; the reading names the tests not done.",
+  "zh": "每项测试结束时有 <strong>Use these results</strong>（结果进入 <strong>My measurements</strong>，保留 12 小时）和 <strong>Download the recording</strong>。不必六项全做；解读中会列出未做的测试。"
  },
  "4e73497b65": {
   "page": "instructions/index.html",
@@ -4979,25 +4994,30 @@
   "en": "<strong>Suspected neuromuscular control deficit</strong>: standing and ranges are even, but the single-leg squat shows pelvic drop or knee valgus.",
   "zh": "<strong>疑似神经肌肉控制缺陷</strong>：站立和活动度均衡，但单腿深蹲显示骨盆下沉或膝外翻。"
  },
+ "63058685e5": {
+  "page": "instructions/index.html",
+  "en": "<strong>Hip extension</strong>, read on its own from test 6 (an active test, so it never decides the readings above): with the Thomas test above its limit, <strong>Suspected hip extension held back at the front of the hip</strong>; with the Thomas test within limits, <strong>Suspected back-chain weakness or control deficit</strong>; without a Thomas test, <strong>Low or uneven active hip extension</strong>.",
+  "zh": "<strong>髋伸展</strong>，单独根据测试 6 解读（这是主动测试，所以从不决定上面的解读）：Thomas 测试超出限值时，为<strong>疑似髋伸展受髋前侧限制</strong>；Thomas 测试在限值内时，为<strong>疑似后侧链无力或控制缺陷</strong>；没有做 Thomas 测试时，为<strong>主动髋伸展偏低或两侧不均</strong>。"
+ },
  "22903d24e7": {
   "page": "instructions/index.html",
   "en": "<strong>Mobility restriction without pelvic tilt</strong>, <strong>Findings without a clear pattern</strong>, <strong>Balanced</strong>, or <strong>Not enough data</strong>.",
   "zh": "<strong>无骨盆倾斜的活动度受限</strong>、<strong>无明确模式的发现</strong>、<strong>均衡</strong>，或<strong>数据不足</strong>。"
  },
- "31cdaefedf": {
+ "cbac838777": {
   "page": "instructions/index.html",
-  "en": "Starting limits: pelvis tilt 1.5°, shoulder tilt 2°, leg length 2 % left vs right, pelvic drop 4°, knee valgus 10° (or 5° between sides), ankle 2.5° between sides and at least 35°, Thomas above 0° (or 3° between sides), hip rotation 5° between sides and at least 30°. A tilt within the spread of its own captures is only borderline.",
-  "zh": "初始限值：骨盆倾斜 1.5°，肩部倾斜 2°，腿长左右相差 2 %，骨盆下沉 4°，膝外翻 10°（或两侧相差 5°），踝关节两侧相差 2.5° 且至少 35°，Thomas 高于 0°（或两侧相差 3°），髋旋转两侧相差 5° 且至少 30°。倾斜若在其自身几次采集的离散范围内，只算临界。"
+  "en": "Starting limits: pelvis tilt 1.5°, shoulder tilt 2°, leg length 2 % left vs right, pelvic drop 4°, knee valgus 10° (or 5° between sides), ankle 2.5° between sides and at least 35°, Thomas above 0° (or 3° between sides), hip rotation 5° between sides and at least 30°, hip extension 5° between sides and at least 10°. A tilt within the spread of its own captures is only borderline.",
+  "zh": "初始限值：骨盆倾斜 1.5°，肩部倾斜 2°，腿长左右相差 2 %，骨盆下沉 4°，膝外翻 10°（或两侧相差 5°），踝关节两侧相差 2.5° 且至少 35°，Thomas 高于 0°（或两侧相差 3°），髋旋转两侧相差 5° 且至少 30°，髋伸展两侧相差 5° 且至少 10°。倾斜若在其自身几次采集的离散范围内，只算临界。"
  },
  "033d046dc9": {
   "page": "instructions/index.html",
   "en": "The results screen shows the reading, a <strong>skeleton</strong> seen from the front (girdles tilted, each bone coloured by its status; <strong>True scale</strong> or <strong>2×</strong>; tap a joint or a bone for its numbers), <strong>Left vs right</strong> bars with the limit as a tick, a table and <strong>Download JSON / CSV</strong>.",
   "zh": "结果页面显示解读、一副从正面看的<strong>骨架</strong>（骨盆和肩带按倾斜角度旋转，每块骨头按其状态着色；<strong>True scale</strong> 或 <strong>2×</strong>；点按关节或骨头查看数值）、以刻度标出限值的 <strong>Left vs right</strong> 条形图、一张表格以及 <strong>Download JSON / CSV</strong>。"
  },
- "21b167f1aa": {
+ "580e226079": {
   "page": "instructions/index.html",
-  "en": "<strong>Save it.</strong> Under the reading, <strong>Save the structural assessment in my log</strong> puts it on a card as one DATA entry, e.g. \"Structural assessment: Suspected functional / adaptive asymmetry · 3 above their limit · pelvis 2.6° right higher · all 5 tests\". Open the chip for a line per measurement.",
-  "zh": "<strong>保存。</strong>在解读下方，<strong>Save the structural assessment in my log</strong> 会把它作为一条 DATA 记录放到卡片上，例如“Structural assessment: Suspected functional / adaptive asymmetry · 3 above their limit · pelvis 2.6° right higher · all 5 tests”。打开该标签可看到每项测量一行。"
+  "en": "<strong>Save it.</strong> Under the reading, <strong>Save the structural assessment in my log</strong> puts it on a card as one DATA entry, e.g. \"Structural assessment: Suspected functional / adaptive asymmetry · 3 above their limit · pelvis 2.6° right higher · all 6 tests\". Open the chip for a line per measurement.",
+  "zh": "<strong>保存。</strong>在解读下方，<strong>Save the structural assessment in my log</strong> 会把它作为一条 DATA 记录放到卡片上，例如“Structural assessment: Suspected functional / adaptive asymmetry · 3 above their limit · pelvis 2.6° right higher · all 6 tests”。打开该标签可看到每项测量一行。"
  },
  "cd104c16b4": {
   "page": "instructions/index.html",
