@@ -284,10 +284,10 @@
   "en": "<strong>Wearables</strong> activities, sleep, night HR / HRV, .fit files",
   "zh": "<strong>可穿戴设备</strong>活动、睡眠、夜间心率 / HRV、.fit 文件"
  },
- "fb5d458679": {
+ "838e152aea": {
   "page": "index.html",
-  "en": "<strong>Measuring devices</strong> weight and fat %",
-  "zh": "<strong>测量设备</strong>体重和体脂率"
+  "en": "<strong>Measuring devices</strong> weight and fat %, EEG (Muse, BrainBit), ventilation (Tymewear, VO2 Master), SpO2, core temperature",
+  "zh": "<strong>测量设备</strong>体重和体脂率、EEG（Muse、BrainBit）、通气（Tymewear、VO2 Master）、SpO2、核心体温"
  },
  "c17cfb395b": {
   "page": "index.html",
