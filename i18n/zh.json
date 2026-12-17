@@ -284,10 +284,10 @@
   "en": "<strong>Wearables</strong> activities, sleep, night HR / HRV, .fit files",
   "zh": "<strong>可穿戴设备</strong>活动、睡眠、夜间心率 / HRV、.fit 文件"
  },
- "838e152aea": {
+ "1ab78707af": {
   "page": "index.html",
-  "en": "<strong>Measuring devices</strong> weight and fat %, EEG (Muse, BrainBit), ventilation (Tymewear, VO2 Master), SpO2, core temperature",
-  "zh": "<strong>测量设备</strong>体重和体脂率、EEG（Muse、BrainBit）、通气（Tymewear、VO2 Master）、SpO2、核心体温"
+  "en": "<strong>Measuring devices</strong> weight, fat % and body composition, blood pressure, SpO2, body and core temperature, EEG (Muse, BrainBit), ventilation (Tymewear, VO2 Master)",
+  "zh": "<strong>测量设备</strong>体重、体脂率和身体成分、血压、SpO2、体温和核心体温、EEG（Muse、BrainBit）、通气（Tymewear、VO2 Master）"
  },
  "c17cfb395b": {
   "page": "index.html",
@@ -6094,10 +6094,10 @@
   "en": "Sleep",
   "zh": "睡眠"
  },
- "f4cc2ea361": {
+ "550f0b1a5f": {
   "page": "instructions/index.html",
-  "en": "Fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best); <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value; sick; injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>night temperature</strong> (°C, in Data); <strong>Period</strong>, <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), <strong>Ovulation test (LH)</strong> and <strong>Cycle symptoms</strong>, shown when <strong>sex</strong> in My profile is set to Female",
-  "zh": "入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会跨午夜填入睡眠时长（你仍可自己输入睡眠时长）；精力、肌肉新鲜度和动力（1–5，1 = 最差，5 = 最好）；<strong>压力</strong>（1–5，1 = 无压力，5 = 压力很大 — 唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence：旧卡片保留并显示其 Confidence 值；生病；伤病（每个未愈伤病的打卡：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>夜间体温</strong>（°C，在 Data 中）；<strong>Period</strong>、<strong>Period pain</strong>（0 None · 1 Mild · 2 Moderate · 3 Severe）、<strong>Ovulation test (LH)</strong> 和 <strong>Cycle symptoms</strong>，在 My profile 中<strong>性别</strong>设为女性时显示"
+  "en": "Fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best); <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value; sick; injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>night temperature</strong> (°C, in Data); <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> and <strong>visceral fat</strong> (in Data, filled by a Withings body-composition scale, shown only when there is a value); <strong>Period</strong>, <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), <strong>Ovulation test (LH)</strong> and <strong>Cycle symptoms</strong>, shown when <strong>sex</strong> in My profile is set to Female",
+  "zh": "入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会跨午夜填入睡眠时长（你仍可自己输入睡眠时长）；精力、肌肉新鲜度和动力（1–5，1 = 最差，5 = 最好）；<strong>压力</strong>（1–5，1 = 无压力，5 = 压力很大 — 唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence：旧卡片保留并显示其 Confidence 值；生病；伤病（每个未愈伤病的打卡：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>夜间体温</strong>（°C，在 Data 中）；<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>和<strong>内脏脂肪</strong>（在 Data 中，由 Withings 身体成分秤填写，只在有数值时显示）；<strong>Period</strong>、<strong>Period pain</strong>（0 None · 1 Mild · 2 Moderate · 3 Severe）、<strong>Ovulation test (LH)</strong> 和 <strong>Cycle symptoms</strong>，在 My profile 中<strong>性别</strong>设为女性时显示"
  },
  "b52b9952a1": {
   "page": "instructions/index.html",
@@ -6459,10 +6459,10 @@
   "en": "Open the card and tap <strong>+ DATA</strong> at the bottom of it. Or, from anywhere in the Log, tap the round <strong>+</strong> and choose <strong>DATA</strong>: it opens the DATA sheet on a new Training card at the current time (or on the one you started this way earlier today), so you can log during a session before the activity exists.",
   "zh": "打开卡片，点底部的 <strong>+ DATA</strong>。或者在日志的任何地方点圆形的 <strong>+</strong>，选择 <strong>DATA</strong>：它会在当前时间的一张新训练卡片上（或今天早些时候用这种方式创建的卡片上）打开 DATA 面板，让你在活动文件还不存在时就能在训练中记录。"
  },
- "8b3f20320b": {
+ "30e973f4ae": {
   "page": "instructions/index.html",
-  "en": "Pick the type: <strong>Lactate, Weight, SpO2, Glucose, Ketones, RPE, Core temperature</strong> or <strong>Custom</strong> (your own label, for example time in a transition, pH, intake of substrate…). The unit fills in (e.g. mmol/L for lactate); change it if needed.",
-  "zh": "选择类型：<strong>Lactate、Weight、SpO2、Glucose、Ketones、RPE、Core temperature</strong> 或 <strong>Custom</strong>（你自己的标签，例如换项时间、pH、底物摄入……）。单位会自动填写（例如乳酸为 mmol/L）；需要时可以修改。"
+  "en": "Pick the type: <strong>Lactate, Weight, SpO2, Glucose, Ketones, RPE, Core temperature, pH, Osmolality</strong>, <strong>Blood pressure</strong> (systolic, diastolic and optional pulse, and where it was taken: left / right, arm / leg), <strong>Body temperature</strong> (where: forehead, oral, ear, armpit, skin) or <strong>Custom</strong> (your own label, for example time in a transition, intake of substrate…). The unit fills in (e.g. mmol/L for lactate); change it if needed.",
+  "zh": "选择类型：<strong>Lactate、Weight、SpO2、Glucose、Ketones、RPE、Core temperature、pH、Osmolality</strong>、<strong>Blood pressure</strong>（收缩压、舒张压和可选的脉搏，以及测量部位：左 / 右、手臂 / 腿）、<strong>Body temperature</strong>（部位：额头、口腔、耳朵、腋下、皮肤）或 <strong>Custom</strong>（你自己的标签，例如换项时间、底物摄入……）。单位会自动填写（例如乳酸为 mmol/L）；需要时可以修改。"
  },
  "334143911e": {
   "page": "instructions/index.html",
@@ -7854,10 +7854,10 @@
   "en": "Withings",
   "zh": "Withings"
  },
- "69c0b81540": {
+ "be80d2b1a2": {
   "page": "instructions/index.html",
-  "en": "Weight",
-  "zh": "体重"
+  "en": "Weight and fat %; body composition (muscle mass, body water, bone mass, visceral fat); blood pressure (with pulse); SpO2; body and skin temperature",
+  "zh": "体重和体脂率；身体成分（肌肉量、身体水分、骨量、内脏脂肪）；血压（含脉搏）；SpO2；体温和皮肤温度"
  },
  "c2b13d6e4e": {
   "page": "instructions/index.html",
@@ -7873,6 +7873,11 @@
   "page": "instructions/index.html",
   "en": "<strong>Morning weigh-in on the Sleep card.</strong> Your first Withings weigh-in of the day before 10:00 goes into that day's COROS Sleep card (weight and fat %) instead of a separate card. If the scale syncs before the watch, the weigh-in starts the Sleep card and the COROS night fills in the rest, so you get one Sleep card, not two. Only empty fields are filled: a value you typed is kept. A Sleep card you made yourself is not used. Later weigh-ins of the day stay Other cards.",
   "zh": "<strong>晨间称重记入睡眠卡片。</strong>你当天 10:00 之前的第一次 Withings 称重会记入当天的 COROS 睡眠卡片（体重和体脂 %），而不是单独一张卡片。如果体重秤比手表先同步，称重会先创建睡眠卡片，COROS 的夜间数据再补齐其余部分，因此你只会得到一张睡眠卡片，而不是两张。只填写空字段：你输入的数值会保留。你自己创建的睡眠卡片不会被使用。当天之后的称重仍为 Other 卡片。"
+ },
+ "83a53d652d": {
+  "page": "instructions/index.html",
+  "en": "<strong>More than weight from Withings.</strong> A body-composition scale also sends <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> (kg) and the <strong>visceral fat</strong> index. They go on the weigh-in's card, in the Data section after fat % (\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"), and only show on a card that has them. <strong>Blood pressure</strong> (with pulse), <strong>SpO2</strong> and <strong>body or skin temperature</strong> from Withings devices come in as DATA entries at the moment they were taken: on the Training card whose session holds them (± 30 min), else on the day's Sleep card, else on a <strong>Withings readings</strong> card of that day. Each reading is written once, so an entry you change or delete is not written again. A Withings link made before 17 Dec 2026 still brings only weight and fat %: tick <strong>Bring them in too</strong> under Withings in Account → Connections to agree to the other kinds; the last 30 days are then brought in.",
+  "zh": "<strong>Withings 不只是体重。</strong>身体成分秤还会发送<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>（kg）和<strong>内脏脂肪</strong>指数。它们记入称重的那张卡片，在 Data 部分体脂率之后（\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"），只在有数值的卡片上显示。Withings 设备测得的<strong>血压</strong>（含脉搏）、<strong>SpO2</strong> 和<strong>体温或皮肤温度</strong>以 DATA 条目的形式导入，时间为测量时刻：记入时段包含它（± 30 分钟）的 Training 卡片，否则记入当天的 Sleep 卡片，否则记入当天的 <strong>Withings readings</strong> 卡片。每个读数只写入一次，因此你修改或删除的条目不会再被写入。2026 年 12 月 17 日之前建立的 Withings 连接仍只导入体重和体脂率：在 Account → Connections 的 Withings 下勾选 <strong>Bring them in too</strong>，同意导入其他数据；随后会导入最近 30 天的数据。"
  },
  "5b884d3db5": {
   "page": "instructions/index.html",
@@ -8124,10 +8129,10 @@
   "en": "<strong>2. Training log via API / MCP</strong>",
   "zh": "<strong>2. 通过 API / MCP 进入训练日志</strong>"
  },
- "3e9374d4e7": {
+ "c35d7fb4a4": {
   "page": "instructions/index.html",
-  "en": "Activities, sleep (times, duration), night HR and HRV, .fit files; weight and fat %",
-  "zh": "活动、睡眠（时间、时长）、夜间心率和 HRV、.fit 文件；体重和体脂 %"
+  "en": "Activities, sleep (times, duration), night HR and HRV, .fit files; weight, fat % and body composition, blood pressure, SpO2, temperature",
+  "zh": "活动、睡眠（时间、时长）、夜间心率和 HRV、.fit 文件；体重、体脂率和身体成分、血压、SpO2、体温"
  },
  "382a1dd02a": {
   "page": "instructions/index.html",
@@ -8169,10 +8174,10 @@
   "en": "<strong>5. Added by hand (+ DATA and cards)</strong>",
   "zh": "<strong>5. 手动添加（+ DATA 和卡片）</strong>"
  },
- "bfe830cffa": {
+ "9cf614e6d8": {
   "page": "instructions/index.html",
-  "en": "DATA: lactate, weight, SpO2, glucose, ketones, RPE, core temperature, carbs intake (+ product, water), GI symptom, supplement / medication, custom; cards: sleep, energy, freshness, stress, HRV, food, water, urine and poop, injuries, sickness, period; voice; food photo; blood report; gear; goals; close calls",
-  "zh": "DATA：乳酸、体重、SpO2、血糖、酮体、RPE、核心体温、碳水摄入（+ 产品、水）、胃肠症状、补剂 / 药物、自定义；卡片：睡眠、精力、恢复程度、压力、HRV、饮食、饮水、尿液和大便、伤病、生病、经期；语音；食物照片；血液检测报告；装备；目标；险情"
+  "en": "DATA: lactate, weight, SpO2, glucose, ketones, RPE, core temperature, pH, osmolality, blood pressure, body temperature, carbs intake (+ product, water), GI symptom, supplement / medication, custom; cards: sleep, energy, freshness, stress, HRV, food, water, urine and poop, injuries, sickness, period; voice; food photo; blood report; gear; goals; close calls",
+  "zh": "DATA：乳酸、体重、SpO2、血糖、酮体、RPE、核心体温、pH、渗透压、血压、体温、碳水摄入（+ 产品、水）、胃肠症状、补剂 / 药物、自定义；卡片：睡眠、精力、恢复程度、压力、HRV、饮食、饮水、尿液和大便、伤病、生病、经期；语音；食物照片；血液检测报告；装备；目标；险情"
  },
  "7b85b14385": {
   "page": "instructions/index.html",
