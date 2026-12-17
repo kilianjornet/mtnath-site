@@ -1954,10 +1954,10 @@
   "en": "Nutrition diary on computer and phone: my targets; a week of days with eaten against target kcal, protein g and g/kg, fibre and water, two days marked calories and protein low in red; carbohydrate and fibre per day with sugars, starch, glucose, fructose and soluble, insoluble and fermentable fibre; on the phone, protein through the day as dots per meal, minerals and the plants eaten that week",
   "zh": "电脑和手机上的营养日记：我的目标；一周每天的摄入与目标千卡、蛋白质 g 与 g/kg、纤维和饮水，其中两天以红色标出热量和蛋白质偏低；每天的碳水化合物与纤维，包括糖、淀粉、葡萄糖、果糖以及可溶、不可溶和可发酵纤维；手机上以每餐圆点显示全天蛋白质分布、矿物质以及当周吃过的植物"
  },
- "c4b2d52a18": {
+ "e7bfcd528d": {
   "page": "instructions/index.html",
-  "en": "Energy tank card in Lab → Nutrition: liver and muscle glycogen now, the kcal balance over 24 hours, 3 days and 7 days, a chart of liver grams and muscle percent over a week with sessions and carbs eaten along the bottom and the plan dashed after now, and a table of sessions with the level at the start and end",
-  "zh": "Lab → Nutrition 中的能量储备卡片：当前的肝脏和肌肉糖原、24 小时、3 天和 7 天的千卡平衡、一周内肝脏克数和肌肉百分比的图表（底部为训练课和摄入的碳水，此刻之后的计划为虚线），以及每次训练开始和结束时水平的表格"
+  "en": "Glycogen deposits card in Lab → Nutrition: liver and muscle glycogen now, the kcal balance over 24 hours, 3 days and 7 days, a chart of liver grams and muscle percent over a week with sessions and carbs eaten along the bottom and the plan dashed after now, and a table of sessions with the level at the start and end",
+  "zh": "Lab → Nutrition 中的 Glycogen deposits 卡片：当前的肝糖原和肌糖原，24 小时、3 天和 7 天的千卡平衡，一周内肝脏克数和肌肉百分比的图表（底部为训练课和摄入的碳水，此刻之后的计划为虚线），以及每次训练开始和结束时水平的表格"
  },
  "02fdd2bbe2": {
   "page": "instructions/index.html",
@@ -1989,10 +1989,10 @@
   "en": "Training log, week view on computer and phone: each day with its Sleep, Training and Food cards; Training cards with a sport-coloured header, focus chips and a session profile coloured by intensity; the week column with day bars by sport, key sessions and the intensity bar",
   "zh": "电脑和手机上的 Training log 周视图：每天的 Sleep、Training 和 Food 卡片；Training 卡片带有运动颜色的标题栏、训练重点标签和按强度着色的训练剖面图；周栏显示按运动分色的每日柱状图、关键训练课和强度条"
  },
- "fe4c95f70e": {
+ "d6b6fe5e93": {
   "page": "instructions/index.html",
-  "en": "Training log week view on computer and phone with the energy tank: each Training card has a fuel chip with liver glycogen at its start and end, green when it ends full or ok and red when it ends empty, and each day has a thin band of the liver through the day; on the phone, Sunday's fasted long run goes from 80 g to 0 g and the day's band turns red",
-  "zh": "电脑和手机上带能量储备的训练日志周视图：每张 Training 卡片上有一个燃料标签，显示开始和结束时的肝糖原，结束时充足或正常为绿色、耗尽为红色；每天顶部有一条细带显示全天的肝糖原；手机上周日空腹长跑从 80 g 降到 0 g，当天的细带变红"
+  "en": "Training log week view on computer and phone with a thin band at the top of each day showing liver glycogen through the day, green when full, amber when low and red when empty; on the phone, Sunday's band turns red during the fasted long run",
+  "zh": "电脑和手机上的训练日志周视图，每天顶部有一条细带显示全天的肝糖原，充足为绿色，偏低为琥珀色，耗尽为红色；手机上，周日空腹长跑期间这一天的细带变红"
  },
  "33079bc62d": {
   "page": "instructions/index.html",
@@ -4449,10 +4449,10 @@
   "en": "<strong>Days</strong>: eaten against the target kcal, protein in g and g/kg, fibre, water and the number of cards. Tap a day to see its meals and open their cards. Body weight for g/kg is the day's weight, else the last one logged before, else My profile's. A <strong>7-day balance</strong> column shows food − BMR − training over the 7 days to that day.",
   "zh": "<strong>Days</strong>：摄入与目标千卡对比、蛋白质 g 和 g/kg、纤维、饮水和卡片数。点一天可查看当天的各餐并打开对应卡片。g/kg 所用体重为当天体重，否则为此前最后一次记录的体重，否则为 My profile 中的体重。<strong>7-day balance</strong> 一列显示截至当天 7 天内的饮食 − BMR − 训练。"
  },
- "21cc6a97e2": {
+ "d7a9f4db8a": {
   "page": "instructions/index.html",
-  "en": "<strong>Energy tank</strong>: your liver and muscle glycogen over time (see <a href=\"#energy-tank\">Energy tank</a> below).",
-  "zh": "<strong>Energy tank</strong>：你的肝脏和肌肉糖原随时间的变化（见下文 <a href=\"#energy-tank\">能量储备</a>）。"
+  "en": "<strong>Glycogen deposits</strong>: your liver and muscle glycogen over time (see <a href=\"#energy-tank\">Glycogen deposits</a> below).",
+  "zh": "<strong>Glycogen deposits</strong>：你的肝糖原和肌糖原随时间的变化（见下文 <a href=\"#energy-tank\">糖原储备</a>）。"
  },
  "a630af8e54": {
   "page": "instructions/index.html",
@@ -4509,15 +4509,15 @@
   "en": "Your coach sees the diary with Training shared, view only (ferritin and vitamin D only when Blood tests are shared too). Claude can read it.",
   "zh": "共享 Training 时，你的教练可以查看日记（仅查看；铁蛋白和维生素 D 仅在同时共享 Blood tests 时可见）。Claude 可以读取。"
  },
- "1bfa19e388": {
+ "b3956b5cf7": {
   "page": "instructions/index.html",
-  "en": "Energy tank (liver and muscle glycogen)",
-  "zh": "能量储备（肝脏和肌肉糖原）"
+  "en": "Glycogen deposits (liver and muscle)",
+  "zh": "糖原储备（肝脏和肌肉）"
  },
- "fd84b8d78f": {
+ "4d757de9e1": {
   "page": "instructions/index.html",
-  "en": "The energy tank follows the glycogen in your <strong>liver</strong> and <strong>muscles</strong> hour by hour, worked out from your log: the carbs you eat fill it, training and rest empty it. It is an estimate, not a measurement, and it needs <strong>Full</strong> mode (Account → Fields to fill in).",
-  "zh": "能量储备根据你的日志逐小时跟踪<strong>肝脏</strong>和<strong>肌肉</strong>中的糖原：吃下的碳水会补充它，训练和休息会消耗它。这是估算，不是测量，需要 <strong>Full</strong> 模式（Account → Fields to fill in）。"
+  "en": "The app follows the glycogen in your <strong>liver</strong> and <strong>muscles</strong> hour by hour, worked out from your log: the carbs you eat fill it, training and rest empty it. It is an estimate, not a measurement, and it needs <strong>Full</strong> mode (Account → Fields to fill in).",
+  "zh": "应用根据你的日志逐小时跟踪<strong>肝脏</strong>和<strong>肌肉</strong>中的糖原：吃下的碳水会补充它，训练和休息会消耗它。这是估算，不是测量，需要 <strong>Full</strong> 模式（Account → Fields to fill in）。"
  },
  "59b721932e": {
   "page": "instructions/index.html",
@@ -4559,35 +4559,35 @@
   "en": "<strong>Where you see it.</strong>",
   "zh": "<strong>在哪里查看。</strong>"
  },
- "a8a0dab34a": {
+ "b32e6bbace": {
   "page": "instructions/index.html",
-  "en": "<strong>Lab → Nutrition → Energy tank</strong>: the tank now and your kcal balance over 24 h, 3 days and 7 days (food − BMR − training); a chart of liver (g) and muscle (% of full) with the low and empty bands, gaps hatched, sessions and carbs along the bottom (tap a moment to read it); and each session with its level at the start and end, key sessions (Race, Long, Threshold, VO2max, Tempo, Lac, RS) that started low first. When the period ends today it goes on through tomorrow with your plan, dashed after now.",
-  "zh": "<strong>Lab → Nutrition → Energy tank</strong>：当前的储备，以及 24 小时、3 天和 7 天的千卡平衡（饮食 − BMR − 训练）；肝脏（g）和肌肉（满储备的 %）的图表，带偏低和耗尽区带，间隔以斜线标出，底部为训练课和碳水（点某一时刻可读取数值）；以及每次训练开始和结束时的水平，开始时偏低的关键训练（Race、Long、Threshold、VO2max、Tempo、Lac、RS）排在最前。当时段结束于今天时，会按你的计划延续到明天，此刻之后为虚线。"
+  "en": "<strong>Lab → Nutrition → Glycogen deposits</strong>: the stores now and your kcal balance over 24 h, 3 days and 7 days (food − BMR − training); a chart of liver (g) and muscle (% of full) with the low and empty bands, gaps hatched, sessions and carbs along the bottom (tap a moment to read it); and each session with its level at the start and end, key sessions (Race, Long, Threshold, VO2max, Tempo, Lac, RS) that started low first. When the period ends today it goes on through tomorrow with your plan, dashed after now.",
+  "zh": "<strong>Lab → Nutrition → Glycogen deposits</strong>：当前的储备，以及 24 小时、3 天和 7 天的千卡平衡（饮食 − BMR − 训练）；肝脏（g）和肌肉（满储备的 %）的图表，带偏低和耗尽区带，间隔以斜线标出，底部为训练课和碳水（点某一时刻可读取数值）；以及每次训练开始和结束时的水平，开始时偏低的关键训练（Race、Long、Threshold、VO2max、Tempo、Lac、RS）排在最前。当时段结束于今天时，会按你的计划延续到明天，此刻之后为虚线。"
  },
- "1570dacecc": {
+ "f04a7f517a": {
   "page": "instructions/index.html",
-  "en": "<strong>Training → Log and Plan</strong>, Week view: a <strong>⛽ chip</strong> on each Training card, logged or planned, with the liver at its start → end (\"⛽ 85 → 30 g\"), coloured by the level at the end (dashed for a planned session; hover or hold for muscle %, CHO burned and eaten, and the last 24 h kcal). A thin <strong>band</strong> at the top of each day shows the liver through the day (green full → amber low → red empty, striped after now); tap it to open the day's chart. After today the band shows only on days with something planned.",
-  "zh": "<strong>Training → Log 和 Plan</strong>，周视图：每张 Training 卡片（已记录或计划中）上有一个 <strong>⛽ 标签</strong>，显示开始 → 结束时的肝糖原（\"⛽ 85 → 30 g\"），按结束时的水平着色（计划中的训练为虚线；悬停或长按可看肌肉 %、消耗和摄入的 CHO 以及最近 24 小时的千卡）。每天顶部的一条细<strong>带</strong>显示全天的肝糖原（绿色充足 → 琥珀色偏低 → 红色耗尽，此刻之后为条纹）；点它可打开当天的图表。今天之后，只有有计划内容的日子才显示这条带。"
+  "en": "<strong>Training → Log and Plan</strong>, Week view: a thin <strong>band</strong> at the top of each day shows the liver through the day (green full → amber low → red empty, striped after now); tap it to open the day's chart. After today the band shows only on days with something planned. The cards carry no tank figures: each session's start and end level is in the Glycogen deposits card.",
+  "zh": "<strong>Training → Log 和 Plan</strong>，周视图：每天顶部的一条细<strong>带</strong>显示全天的肝糖原（绿色充足 → 琥珀色偏低 → 红色耗尽，此刻之后为条纹）；点它可打开当天的图表。今天之后，只有有计划内容的日子才显示这条带。卡片上不显示储备数值：每次训练开始和结束时的水平在 Glycogen deposits 卡片中。"
  },
  "2ce9a36fdd": {
   "page": "instructions/index.html",
   "en": "<strong>Weekly summary</strong>: a <strong>Low-tank sessions</strong> row (Rows → Body &amp; food) counts the logged sessions that started low (amber) or empty (red) each week, and the line under the chart names them.",
   "zh": "<strong>每周汇总</strong>：<strong>Low-tank sessions</strong> 行（Rows → Body &amp; food）统计每周开始时偏低（琥珀色）或耗尽（红色）的已记录训练，图表下方的文字会列出它们。"
  },
- "5cd85aec34": {
+ "2428eaf846": {
   "page": "instructions/index.html",
-  "en": "The Energy tank card: a week of liver (solid) and muscle (dashed), the plan after now, and each session from its start to its end level.",
-  "zh": "能量储备卡片：一周的肝脏（实线）和肌肉（虚线）、此刻之后的计划，以及每次训练从开始到结束的水平。"
+  "en": "The Glycogen deposits card: a week of liver (solid) and muscle (dashed), the plan after now, and each session from its start to its end level.",
+  "zh": "Glycogen deposits 卡片：一周的肝糖原（实线）和肌糖原（虚线），此刻之后的计划，以及每次训练从开始到结束的水平。"
  },
  "17a7a133d5": {
   "page": "instructions/index.html",
   "en": "<strong>Planning with it.</strong> Planned Food items have <strong>Carbs (g)</strong>, and planned food and training items that are still ahead (no result yet) count in the tank. In the plan editor, a line under the fields says how a session would start and end (\"Starts with liver ≈ 45 g · muscle 70 % → ends ≈ 10 g · muscle 40 % (empty)\"), or what a planned meal does to your next session (\"Next session (Tue 09:00 Long run): liver 45 → 70 g at its start with this meal\"). It is worked out again as you change the fields, so you can try a bigger breakfast or a shorter session before you save.",
   "zh": "<strong>用它来做计划。</strong>计划中的 Food 项有 <strong>Carbs (g)</strong>，尚未到来（还没有结果）的计划饮食和训练项会计入储备。在计划编辑器中，字段下方的一行会说明一次训练开始和结束时的状态（\"Starts with liver ≈ 45 g · muscle 70 % → ends ≈ 10 g · muscle 40 % (empty)\"），或一餐计划对下一次训练的影响（\"Next session (Tue 09:00 Long run): liver 45 → 70 g at its start with this meal\"）。修改字段时会重新计算，因此你可以在保存前试试更丰盛的早餐或更短的训练。"
  },
- "0b936df5c5": {
+ "e88a4fe3e5": {
   "page": "instructions/index.html",
-  "en": "Your coach sees the chips, bands, editor line, summary row and the Nutrition card with Training shared. Claude can read the tank too: per day the lowest liver, each session's start and end, and the rolling balances, and for planned sessions their expected tank.",
-  "zh": "共享 Training 时，你的教练可以看到标签、细带、编辑器中的那一行、汇总行和 Nutrition 卡片。Claude 也可以读取储备：每天的最低肝糖原、每次训练的开始和结束，以及滚动平衡，计划中的训练则给出预计的储备。"
+  "en": "Your coach sees the bands, editor line, summary row and the Nutrition card with Training shared. Claude can read the tank too: per day the lowest liver, each session's start and end, and the rolling balances, and for planned sessions their expected tank.",
+  "zh": "共享 Training 时，你的教练可以看到细带、编辑器中的那一行、汇总行和 Nutrition 卡片。Claude 也可以读取储备：每天的最低肝糖原、每次训练的开始和结束，以及滚动平衡，计划中的训练则给出预计的储备。"
  },
  "e2d1461d52": {
   "page": "instructions/index.html",
@@ -5829,15 +5829,15 @@
   "en": "Change your zones in My profile and every card is coloured again.",
   "zh": "在 My profile 中修改区间后，所有卡片都会重新着色。"
  },
- "180ae659d2": {
+ "e2a0347ee2": {
   "page": "instructions/index.html",
-  "en": "<strong>⛽ Energy tank.</strong> In Full mode, the Week view also shows a ⛽ chip on each Training card (liver glycogen at its start → end) and a thin band at the top of each day with the liver through the day; tap the band for the day's chart. See <a href=\"#energy-tank\">Energy tank</a>.",
-  "zh": "<strong>⛽ 能量储备。</strong>在 Full 模式下，周视图还会在每张 Training 卡片上显示 ⛽ 标签（开始 → 结束时的肝糖原），并在每天顶部显示一条全天肝糖原的细带；点细带可查看当天的图表。见 <a href=\"#energy-tank\">能量储备</a>。"
+  "en": "<strong>Glycogen band.</strong> In Full mode, the Week view also shows a thin band at the top of each day with the liver glycogen through the day; tap it for the day's chart. See <a href=\"#energy-tank\">Glycogen deposits</a>.",
+  "zh": "<strong>糖原细带。</strong>在 Full 模式下，周视图还会在每天顶部显示一条细带，表示全天的肝糖原；点它可看当天的图表。见 <a href=\"#energy-tank\">糖原储备</a>。"
  },
- "c551f9e945": {
+ "4e1ef578f3": {
   "page": "instructions/index.html",
-  "en": "The ⛽ chip on each Training card and the tank band at the top of each day. Sunday's long run started without breakfast: the liver went from 80 g to empty.",
-  "zh": "每张 Training 卡片上的 ⛽ 标签和每天顶部的储备细带。周日的长跑没吃早餐就开始了：肝糖原从 80 g 降到耗尽。"
+  "en": "The glycogen band at the top of each day. Sunday's long run started without breakfast: the band turns red as the liver empties.",
+  "zh": "每天顶部的糖原细带。周日的长跑没吃早餐就开始：随着肝糖原耗尽，细带变红。"
  },
  "447283a41f": {
   "page": "instructions/index.html",
@@ -7424,10 +7424,10 @@
   "en": "<strong>Week</strong> or <strong>Month</strong>, with <strong>‹ Today ›</strong>.",
   "zh": "<strong>Week</strong> 或 <strong>Month</strong>，配合 <strong>‹ Today ›</strong>。"
  },
- "0949bbdcc2": {
+ "2e861aeaf0": {
   "page": "instructions/index.html",
-  "en": "Each day shows its planned sessions (start time, name). In week view, a day also shows what was logged (✓ Logged with time, km and kcal), and in Full mode the ⛽ chip of each training and the day's tank band (see <a href=\"#energy-tank\">Energy tank</a>).",
-  "zh": "每天显示计划的训练课（开始时间、名称）。在周视图中，每天还会显示已记录的内容（✓ Logged，带时间、公里数和千卡），在 Full 模式下还有每次训练的 ⛽ 标签和当天的储备细带（见 <a href=\"#energy-tank\">能量储备</a>）。"
+  "en": "Each day shows its planned sessions (start time, name). In week view, a day also shows what was logged (✓ Logged with time, km and kcal), and in Full mode the day's glycogen band (see <a href=\"#energy-tank\">Glycogen deposits</a>).",
+  "zh": "每天显示计划的训练课（开始时间、名称）。在周视图中，每天还会显示已记录的内容（✓ Logged，带时间、公里数和千卡），在 Full 模式下还有当天的糖原细带（见 <a href=\"#energy-tank\">糖原储备</a>）。"
  },
  "61e3935db4": {
   "page": "instructions/index.html",
