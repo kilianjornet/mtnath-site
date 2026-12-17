@@ -6564,6 +6564,11 @@
   "en": "<strong>How it works.</strong> Your phone turns speech into text (Apple's recogniser on iPhone, Google's on Android), in English and your device's language. If speech recognition isn't available or the microphone is refused, a text box opens instead: type, or use the keyboard's 🎤 to dictate. The app then reads the text itself. Only when part of it isn't understood, you are online and you use <strong>Full</strong> mode (Account → Fields to fill in), is the text (never the audio) sent to Claude to read. In Simple the app's own reader is the only one, and anything it can't read is shown as not understood; neither the audio nor the text is stored. Voice works on your own log, for today.",
   "zh": "<strong>工作原理。</strong>你的手机把语音转换成文字（iPhone 上用 Apple 的识别器，Android 上用 Google 的），支持英语和你设备的语言。如果语音识别不可用或麦克风权限被拒绝，会改为打开一个文本框：直接输入，或用键盘上的 🎤 听写。然后应用自己解读文字。只有当部分内容无法理解、你处于联网状态并且使用 <strong>Full</strong> 模式（Account → Fields to fill in）时，才会把文字（绝不是音频）发送给 Claude 解读。在 Simple 模式下只使用应用自己的解读，无法解读的内容会显示为未理解；音频和文字都不会被保存。语音功能只适用于你自己的日志，且只针对今天。"
  },
+ "0352824ea1": {
+  "page": "instructions/index.html",
+  "en": "<strong>Voice pins from a COROS watch.</strong> During an activity, drop a voice pin on the watch and say the value, the same way: \"lactate two point five\", \"intake gel thirty grams\", \"nausea 2\". When the activity syncs (see <a href=\"#connections-account-connections\">Connections</a>, Training on), each pin becomes a DATA entry on the activity's card, at the moment you dropped it (\"… ten minutes ago\" moves it back), with the note <em>COROS pin: \"…\"</em>. They are read by the app's own reader, never by Claude. COROS may write out what you said a while after the activity, so the app keeps asking for up to 6 hours after it ends. Each pin is written once: an entry you change or delete is not brought back. A pin the app can't read goes into the card's notes (\"COROS voice pins: 17:52 \"…\"\"), when the notes are empty.",
+  "zh": "<strong>COROS 手表的语音标记（voice pins）。</strong>活动中在手表上打一个语音标记，用同样的方式说出数值：“lactate two point five”、“intake gel thirty grams”、“nausea 2”。活动同步后（见<a href=\"#connections-account-connections\">连接</a>，需开启 Training），每个标记都会成为该活动卡片上的一条 DATA 记录，时间为你打标记的那一刻（“… ten minutes ago” 会把时间往前移），并带有备注 <em>COROS pin: \"…\"</em>。它们由应用自己的读取器读取，从不交给 Claude。COROS 可能在活动结束一段时间后才转写出你说的话，所以应用会在活动结束后最多 6 小时内持续询问。每个标记只写入一次：你修改或删除的记录不会再被写回。应用读不懂的标记会写入卡片的备注（“COROS voice pins: 17:52 \"…\"”），仅当备注为空时。"
+ },
  "edf2199c91": {
   "page": "instructions/index.html",
   "en": "Time in zones",
@@ -7834,10 +7839,10 @@
   "en": "COROS (official COROS MCP)",
   "zh": "COROS（官方 COROS MCP）"
  },
- "749fa912ed": {
+ "4526509c60": {
   "page": "instructions/index.html",
-  "en": "Activities (start time, sport, duration, distance, elevation gain) and daily health (sleep time, resting HR, nightly HRV)",
-  "zh": "活动（开始时间、运动项目、时长、距离、累计爬升）和每日健康数据（睡眠时间、静息心率、夜间 HRV）"
+  "en": "Activities (start time, sport, duration, distance, elevation gain; voice pins as DATA, see <a href=\"#voice-notes\">Adding DATA by voice</a>) and daily health (sleep time, resting HR, nightly HRV)",
+  "zh": "活动（开始时间、运动、时长、距离、爬升；语音标记作为 DATA，见<a href=\"#voice-notes\">用语音添加 DATA</a>）和每日健康数据（睡眠时间、静息心率、夜间 HRV）"
  },
  "ec665f092a": {
   "page": "instructions/index.html",
