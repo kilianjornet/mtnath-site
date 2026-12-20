@@ -2004,6 +2004,11 @@
   "en": "Month view of November 2026 on computer and phone: every day with its Sleep, Training and Food cards, Training cards with a header bar in the sport's colour and focus dots, and the week column with day bars by sport, Run km and m+, key-session chips, the intensity bar and the energy count for each week; on the phone, coloured bars per card with focus dots and emojis",
   "zh": "电脑和手机上 2026 年 11 月的月视图：每天的 Sleep、Training 和 Food 卡片，Training 卡片带有运动颜色的标题栏和训练重点圆点，每周周栏中有按运动划分的每日柱、Run 公里数和爬升米数、关键训练标签、强度条以及能量统计；手机上每张卡片是一条彩色横条，带训练重点圆点和表情符号"
  },
+ "e248f3b3d7": {
+  "page": "instructions/index.html",
+  "en": "Day view of Monday 14 December on a computer and a phone: the header with the Build period week 3 of 6, the next races and this week's goals; Morning with the sleep stages bar and tiles for heart, sleep, body and how I feel, each with an arrow against the 5 days before; the weather every 2 hours with a warning for the planned hill repeats; and the day's plan and log by time, with the planned snack and session dashed",
+  "zh": "12 月 14 日星期一在电脑和手机上的 Day 视图：顶部显示 Build 阶段第 3 周（共 6 周）、接下来的比赛和本周目标；早晨部分有睡眠阶段条，以及心脏、睡眠、身体和自我感受的小卡片，每个都带与前 5 天对比的箭头；每 2 小时的天气，并对计划中的坡道重复训练给出警告；以及按时间排列的当天计划和日志，计划中的加餐和训练以虚线显示"
+ },
  "d72cfe3a68": {
   "page": "instructions/index.html",
   "en": "Search the log on computer and phone: text box, Type, Sport and Focus chips with Race and PB selected, and the list of 40 cards",
@@ -5689,10 +5694,10 @@
   "en": "Views",
   "zh": "视图"
  },
- "efeed63a50": {
+ "2f127a86ea": {
   "page": "instructions/index.html",
-  "en": "<strong>Week / Month</strong> with <strong>‹ Today ›</strong> to move in time.",
-  "zh": "<strong>Week / Month</strong>（周 / 月），用 <strong>‹ Today ›</strong> 前后切换时间。"
+  "en": "<strong>Day / Week / Month</strong> with <strong>‹ Today ›</strong> to move in time. <strong>Day</strong> is your whole day on one page (see <a href=\"#day-view\">Day view</a> below). On a phone the buttons show only icons.",
+  "zh": "<strong>Day / Week / Month</strong>，用 <strong>‹ Today ›</strong> 前后切换时间。<strong>Day</strong> 把你一整天放在一页上（见下文 <a href=\"#day-view\">Day 视图</a>）。在手机上这些按钮只显示图标。"
  },
  "48e29cad05": {
   "page": "instructions/index.html",
@@ -6108,6 +6113,66 @@
   "page": "instructions/index.html",
   "en": "November 2026 in the month view. On the computer, each card keeps its time, terrain and first line, with the week column on the right. On the phone, each card is a bar in its colour, with focus dots and ⛰️ Project, ⚡ PB, ⚠️ CloseCall and 🏁 Race emojis.",
   "zh": "月视图中的 2026 年 11 月。电脑上每张卡片保留时间、地形和第一行描述，右侧是周栏。手机上每张卡片是一条彩色横条，带训练重点圆点以及 ⛰️ Project、⚡ PB、⚠️ CloseCall 和 🏁 Race 表情符号。"
+ },
+ "bd13f0aa83": {
+  "page": "instructions/index.html",
+  "en": "Day view (Today)",
+  "zh": "Day 视图（Today）"
+ },
+ "73b18f268c": {
+  "page": "instructions/index.html",
+  "en": "<strong>Day</strong> shows one day on one page: how you slept, what is planned and done, the weather, your food, your body and what is still to log. Open it with <strong>Day</strong> beside Week and Month (<strong>‹ ›</strong> moves one day), or tap a day's number in the Week view. On a phone the Log opens on today's Day view until you choose another period. To open the app on it, choose <strong>Training · Today</strong> in Account → <strong>Open the app on</strong>. It works the same in the Plan.",
+  "zh": "<strong>Day</strong> 把一天放在一页上：你睡得怎样、计划和已完成的内容、天气、饮食、身体状况以及还待记录的内容。在 Week 和 Month 旁点 <strong>Day</strong> 打开（<strong>‹ ›</strong> 每次移动一天），或在 Week 视图中点某天的日期数字。在手机上，日志默认打开今天的 Day 视图，直到你选择其他时段。要让应用打开时就显示它，在 Account → <strong>Open the app on</strong> 中选择 <strong>Training · Today</strong>。在 Plan 中用法相同。"
+ },
+ "cf9df299f9": {
+  "page": "instructions/index.html",
+  "en": "<strong>Header</strong>: the season's period and its week (\"week 3 of 6\"), your next three races or goals with how many days and weeks are left, and this week's season goals against what you have logged so far.",
+  "zh": "<strong>顶部</strong>：赛季的阶段及其第几周（\"week 3 of 6\"）、接下来的三场比赛或目标及剩余的天数和周数，以及本周的赛季目标与目前已记录内容的对比。"
+ },
+ "d1b82139ca": {
+  "page": "instructions/index.html",
+  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
+  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
+ },
+ "67a5a29b66": {
+  "page": "instructions/index.html",
+  "en": "<strong>Weather</strong> (today and the next 15 days): where you are when the app may already use your location, else where your last activity was. A row every 2 hours from 06 to 22, sunrise and sunset, and a line per planned session over its hours with warnings: heat (WBGT 22 or more), cold (feels like −5 °C or less), gusts of 50 km/h or more, storm, snow, rain of 2 mm or more.",
+  "zh": "<strong>天气</strong>（今天及之后 15 天）：应用已获准使用你的位置时为你所在的地方，否则为你上一次活动的地点。06 到 22 点每 2 小时一行，日出和日落，以及每个计划训练在其时段内的一行，附带警告：炎热（WBGT 22 或以上）、寒冷（体感 −5 °C 或以下）、阵风 50 km/h 或以上、雷暴、降雪、降雨 2 mm 或以上。"
+ },
+ "04bc095f1d": {
+  "page": "instructions/index.html",
+  "en": "<strong>Plan and log</strong>, by time: what you logged, and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather).",
+  "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容，以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。"
+ },
+ "85334b47a6": {
+  "page": "instructions/index.html",
+  "en": "<strong>Fuel</strong>: the day's food against your energy (BMR + the day's training, else what is planned) and your Nutrition targets: protein g/kg, fibre, carbs, fat and water, and the glycogen chart of the day with \"Now: liver ≈ …\". In Simple mode, only the kcal eaten.",
+  "zh": "<strong>补能</strong>：当天的饮食与你的能量需求（BMR + 当天训练，否则为计划内容）和 Nutrition 目标的对比：蛋白质 g/kg、纤维、碳水、脂肪和水，以及当天的糖原图表和 \"Now: liver ≈ …\"。Simple 模式下只显示摄入的千卡。"
+ },
+ "7f2684c980": {
+  "page": "instructions/index.html",
+  "en": "<strong>Body</strong>: your open injuries with their check-in right there, your supplements (taken, daily, usual) with <strong>Took it</strong> and <strong>Repeat yesterday's</strong>, and for women the cycle day and phase.",
+  "zh": "<strong>身体</strong>：未愈的伤病，可直接在此打卡；你的补剂（已服用、每日、常用），带 <strong>Took it</strong> 和 <strong>Repeat yesterday's</strong>；女性还会显示周期的第几天和所处阶段。"
+ },
+ "431b8dc8fb": {
+  "page": "instructions/index.html",
+  "en": "<strong>Load</strong> (Full mode): each system's last 7 days against the 4 weeks before, with its arrow, as in Team → Now; it links to Summary → Load.",
+  "zh": "<strong>负荷</strong>（Full 模式）：每个系统最近 7 天与之前 4 周的对比，带箭头，与 Team → Now 相同；链接到 Summary → Load。"
+ },
+ "26192662d3": {
+  "page": "instructions/index.html",
+  "en": "<strong>Still to log</strong> (today and yesterday): sleep scores, weight, food after 14:00, injury check-ins, planned sessions past their time without an answer, usual supplements. Tap one to log it where it belongs.",
+  "zh": "<strong>还待记录</strong>（今天和昨天）：睡眠评分、体重、14:00 之后的饮食、伤病打卡、已过时间但未回答的计划训练、常用补剂。点其中一项即可在对应的地方记录。"
+ },
+ "804faeb93e": {
+  "page": "instructions/index.html",
+  "en": "Your coach can open the Day view on the coach link too, view only, without Still to log, Took it or + Add; injuries, supplements and the cycle show only when you share them.",
+  "zh": "你的教练也可以通过教练链接打开 Day 视图，只能查看，没有 Still to log、Took it 或 + Add；伤病、补剂和周期只在你共享时显示。"
+ },
+ "afcff1e422": {
+  "page": "instructions/index.html",
+  "en": "The Day view. Left, on a computer: the header, Morning, Weather and the day's plan and log. Right, on a phone: the header and Morning.",
+  "zh": "Day 视图。左侧为电脑：顶部、早晨、天气以及当天的计划和日志。右侧为手机：顶部和早晨。"
  },
  "a3b2737ace": {
   "page": "instructions/index.html",
@@ -7624,10 +7689,10 @@
   "en": "Calendar view",
   "zh": "日历视图"
  },
- "326c3b56b9": {
+ "7b6cbdf852": {
   "page": "instructions/index.html",
-  "en": "<strong>Week</strong> or <strong>Month</strong>, with <strong>‹ Today ›</strong>.",
-  "zh": "<strong>Week</strong> 或 <strong>Month</strong>，配合 <strong>‹ Today ›</strong>。"
+  "en": "<strong>Day</strong>, <strong>Week</strong> or <strong>Month</strong>, with <strong>‹ Today ›</strong> (Day: see <a href=\"#day-view\">Day view</a>).",
+  "zh": "<strong>Day</strong>、<strong>Week</strong> 或 <strong>Month</strong>，用 <strong>‹ Today ›</strong> 切换（Day：见 <a href=\"#day-view\">Day 视图</a>）。"
  },
  "2e861aeaf0": {
   "page": "instructions/index.html",
@@ -8004,10 +8069,10 @@
   "en": "Your email and role are shown at the top. Type your <strong>Name</strong> and tap <strong>Save name</strong>.",
   "zh": "顶部显示你的邮箱和角色。输入你的 <strong>Name</strong>，点 <strong>Save name</strong>。"
  },
- "10079a3bfd": {
+ "58f06a4365": {
   "page": "instructions/index.html",
-  "en": "<strong>My tools</strong>: tick the tools you want in the menu (Races, Routes, Tests, Training, and Team for coaches, which is off by default; keep at least one), choose <strong>Open the app on</strong>, and tap <strong>Save my tools</strong>. If the start tool is turned off, the app opens on the first tool shown.",
-  "zh": "<strong>My tools</strong>：勾选你想在菜单中显示的工具（Races、Routes、Tests、Training，以及面向教练、默认关闭的 Team；至少保留一个），选择 <strong>Open the app on</strong>，然后点 <strong>Save my tools</strong>。如果启动工具被关闭，应用会打开显示的第一个工具。"
+  "en": "<strong>My tools</strong>: tick the tools you want in the menu (Races, Routes, Tests, Training, and Team for coaches, which is off by default; keep at least one), choose <strong>Open the app on</strong> (a tool, or <strong>Training · Today</strong> for today's Day view), and tap <strong>Save my tools</strong>. If the start tool is turned off, the app opens on the first tool shown.",
+  "zh": "<strong>My tools</strong>：勾选你想在菜单中显示的工具（Races、Routes、Tests、Training，以及面向教练、默认关闭的 Team；至少保留一个），选择 <strong>Open the app on</strong>（某个工具，或 <strong>Training · Today</strong> 打开今天的 Day 视图），然后点 <strong>Save my tools</strong>。如果启动工具被关闭，应用会打开显示的第一个工具。"
  },
  "89cf97c3b7": {
   "page": "instructions/index.html",
