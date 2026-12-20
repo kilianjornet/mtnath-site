@@ -2004,6 +2004,11 @@
   "en": "Month view of November 2026 on computer and phone: every day with its Sleep, Training and Food cards, Training cards with a header bar in the sport's colour and focus dots, and the week column with day bars by sport, Run km and m+, key-session chips, the intensity bar and the energy count for each week; on the phone, coloured bars per card with focus dots and emojis",
   "zh": "电脑和手机上 2026 年 11 月的月视图：每天的 Sleep、Training 和 Food 卡片，Training 卡片带有运动颜色的标题栏和训练重点圆点，每周周栏中有按运动划分的每日柱、Run 公里数和爬升米数、关键训练标签、强度条以及能量统计；手机上每张卡片是一条彩色横条，带训练重点圆点和表情符号"
  },
+ "e248f3b3d7": {
+  "page": "instructions/index.html",
+  "en": "Day view of Monday 14 December on a computer and a phone: the header with the Build period week 3 of 6, the next races and this week's goals; Morning with the sleep stages bar and tiles for heart, sleep, body and how I feel, each with an arrow against the 5 days before; the weather every 2 hours with a warning for the planned hill repeats; and the day's plan and log by time, with the planned snack and session dashed",
+  "zh": "12 月 14 日星期一在电脑和手机上的 Day 视图：顶部显示 Build 阶段第 3 周（共 6 周）、接下来的比赛和本周目标；早晨部分有睡眠阶段条，以及心脏、睡眠、身体和自我感受的小卡片，每个都带与前 5 天对比的箭头；每 2 小时的天气，并对计划中的坡道重复训练给出警告；以及按时间排列的当天计划和日志，计划中的加餐和训练以虚线显示"
+ },
  "d72cfe3a68": {
   "page": "instructions/index.html",
   "en": "Search the log on computer and phone: text box, Type, Sport and Focus chips with Race and PB selected, and the list of 40 cards",
@@ -6163,6 +6168,11 @@
   "page": "instructions/index.html",
   "en": "Your coach can open the Day view on the coach link too, view only, without Still to log, Took it or + Add; injuries, supplements and the cycle show only when you share them.",
   "zh": "你的教练也可以通过教练链接打开 Day 视图，只能查看，没有 Still to log、Took it 或 + Add；伤病、补剂和周期只在你共享时显示。"
+ },
+ "afcff1e422": {
+  "page": "instructions/index.html",
+  "en": "The Day view. Left, on a computer: the header, Morning, Weather and the day's plan and log. Right, on a phone: the header and Morning.",
+  "zh": "Day 视图。左侧为电脑：顶部、早晨、天气以及当天的计划和日志。右侧为手机：顶部和早晨。"
  },
  "a3b2737ace": {
   "page": "instructions/index.html",
