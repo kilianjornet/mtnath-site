@@ -2489,6 +2489,16 @@
   "en": "In a race, the <strong>⋯</strong> menu has <strong>Export to PDF</strong>, <strong>Export to CSV</strong>, <strong>Export GPX for watch (track + intakes)</strong> (see <a href=\"#export-gpx-for-watch\">below</a>), <strong>Create share link</strong> (a read-only view for a coach, no login needed) and <strong>Delete race</strong>.",
   "zh": "在比赛中，<strong>⋯</strong> 菜单里有 <strong>Export to PDF</strong>、<strong>Export to CSV</strong>、<strong>Export GPX for watch (track + intakes)</strong>（见<a href=\"#export-gpx-for-watch\">下文</a>）、<strong>Create share link</strong>（供教练查看的只读视图，无需登录）和 <strong>Delete race</strong>。"
  },
+ "6ed0a8b524": {
+  "page": "instructions/index.html",
+  "en": "<strong>Draft</strong> (a tick in the <strong>⋯</strong> menu, saved at once): for a race you are only thinking about. It stays in My races with a <strong>Draft</strong> badge and opens like any race, but it is left out of the Training calendar, the season and the week column, Team, reminders, the calendar address (.ics) and the races Claude counts as upcoming. Your coach still sees it in the race list. Untick it when you decide to run the race.",
+  "zh": "<strong>Draft</strong>（<strong>⋯</strong> 菜单中的一个勾选项，立即保存）：用于你还只是在考虑的比赛。它仍在 My races 中，带 <strong>Draft</strong> 标记，打开方式与其他比赛相同，但不会出现在 Training 日历、赛季和周栏、Team、提醒、日历地址（.ics）以及 Claude 视为即将到来的比赛中。你的教练仍能在比赛列表中看到它。决定参赛时取消勾选即可。"
+ },
+ "91f299acc0": {
+  "page": "instructions/index.html",
+  "en": "<strong>Duplicate to another date…</strong> (in the <strong>⋯</strong> menu): makes a new race with the whole plan as it is on screen (route, aid stations, fuelling, terrain, gear, physiology…) on the date you choose, by default a year later. The year in its name moves too (\"Zegama 2026\" becomes \"Zegama 2027\"). Tick <strong>Save the copy as a draft</strong> to keep it out of the calendar for now. The share link, the race as run (Post-race) and the suggestions already applied to your season are not copied. The new race opens on step 1.",
+  "zh": "<strong>Duplicate to another date…</strong>（在 <strong>⋯</strong> 菜单中）：在你选择的日期（默认一年后）新建一场比赛，带上屏幕上的完整计划（路线、补给站、补能、地形、装备、生理数据……）。名称中的年份也会随之变化（\"Zegama 2026\" 变为 \"Zegama 2027\"）。勾选 <strong>Save the copy as a draft</strong> 可暂时不让它出现在日历中。分享链接、实际比赛（Post-race）以及已应用到赛季的建议不会被复制。新比赛会在第 1 步打开。"
+ },
  "3a87bcabe0": {
   "page": "instructions/index.html",
   "en": "The 11 steps",
@@ -8274,10 +8284,10 @@
   "en": "Claude connector: analyse your data with Claude",
   "zh": "Claude 连接器：用 Claude 分析你的数据"
  },
- "431b8c61d1": {
+ "4fc7d806e8": {
   "page": "instructions/index.html",
-  "en": "Add MTNATH to your own Claude (claude.ai, the desktop app or the phone app) and ask questions across all your tools in plain words, e.g. \"Am I on track for my next race?\", \"How did my time in Z2 change since my last lab test?\", \"Is my fuelling plan right for the climbs?\". Claude reads your data and explains it; the numbers (zones, GAP, gut load, summaries) come from the app's own calculations. Claude only reads: it cannot change or delete anything. It runs on your own Claude account.",
-  "zh": "把 MTNATH 添加到你自己的 Claude（claude.ai、桌面应用或手机应用），就可以用日常语言针对你所有工具中的数据提问，例如“我的下一场比赛准备得怎么样？”、“自上次实验室测试以来，我在 Z2 的时间有什么变化？”、“我的补能计划适合这些爬坡吗？”。Claude 读取你的数据并加以解释；数值（区间、GAP、肠道负荷、汇总）来自应用自己的计算。Claude 只能读取：它不能更改或删除任何内容。它在你自己的 Claude 账户上运行。"
+  "en": "Add MTNATH to your own Claude (claude.ai, the desktop app or the phone app) and ask questions across all your tools in plain words, e.g. \"Am I on track for my next race?\", \"How did my time in Z2 change since my last lab test?\", \"Is my fuelling plan right for the climbs?\". Claude reads your data and explains it; the numbers (zones, GAP, gut load, summaries) come from the app's own calculations. By default Claude only reads: it cannot change or delete anything. You can let it write your training plan (see below). It runs on your own Claude account.",
+  "zh": "把 MTNATH 添加到你自己的 Claude（claude.ai、桌面应用或手机应用），就可以用日常语言针对你所有工具中的数据提问，例如“我的下一场比赛准备得怎么样？”、“自上次实验室测试以来，我在 Z2 的时间有什么变化？”、“我的补能计划适合这些爬坡吗？”。Claude 读取你的数据并加以解释；数值（区间、GAP、肠道负荷、汇总）来自应用自己的计算。默认情况下 Claude 只能读取：它不能更改或删除任何内容。你可以允许它修改你的训练计划（见下文）。它在你自己的 Claude 账户上运行。"
  },
  "3688beba7e": {
   "page": "instructions/index.html",
@@ -8348,6 +8358,31 @@
   "page": "instructions/index.html",
   "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries, gym sets and the neuromuscular profile, the menstrual cycle, the nutrition diary and the energy tank",
   "zh": "日志、每周汇总、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病、力量训练组和神经肌肉档案、月经周期、营养日记和能量储备"
+ },
+ "6ca3078444": {
+  "page": "instructions/index.html",
+  "en": "<strong>Let Claude change your training plan (optional).</strong> In <strong>Account → Claude connector</strong>, under <strong>What Claude can do</strong>, choose <strong>Read only</strong> (the default) or <strong>Read and change my training plan</strong>, and tap <strong>Save</strong>. With the second, and Training turned on, you can ask Claude things like \"Plan my next two weeks around Saturday's race\" or \"Move Thursday's intervals to Friday\". Claude can then:",
+  "zh": "<strong>让 Claude 修改你的训练计划（可选）。</strong>在 <strong>Account → Claude connector</strong> 的 <strong>What Claude can do</strong> 下，选择 <strong>Read only</strong>（默认）或 <strong>Read and change my training plan</strong>，然后点 <strong>Save</strong>。选择后者并开启 Training 后，你可以向 Claude 提出诸如“围绕周六的比赛安排我接下来两周的计划”或“把周四的间歇移到周五”的请求。Claude 可以："
+ },
+ "67deedd499": {
+  "page": "instructions/index.html",
+  "en": "<strong>add</strong> training, food and other cards to your plan, from today up to 400 days ahead;",
+  "zh": "向你的计划<strong>添加</strong>训练、饮食和其他卡片，从今天起最多 400 天之后；"
+ },
+ "4c5a382352": {
+  "page": "instructions/index.html",
+  "en": "<strong>change</strong> or <strong>delete</strong> cards of your plan;",
+  "zh": "<strong>修改</strong>或<strong>删除</strong>计划中的卡片；"
+ },
+ "d64a648d58": {
+  "page": "instructions/index.html",
+  "en": "<strong>add sessions</strong> to your Library.",
+  "zh": "向你的 Library <strong>添加训练课</strong>。"
+ },
+ "ab03ccfa92": {
+  "page": "instructions/index.html",
+  "en": "It never touches your goals, season, log, races or tests. A card you already answered (Done, Partially, Skipped) or on a day that is over is never changed or deleted. Every card Claude adds says <strong>added by Claude</strong> in the Week view and in the Library; a Library session you drag onto a day becomes yours. Switching back to Read only applies at once. <strong>Remove what Claude added</strong>, on the same page, tells you what will go, asks, then deletes the cards Claude added from today on that you have not answered, and the Library sessions it added; answered cards and past days stay.",
+  "zh": "它从不改动你的目标、赛季、日志、比赛或测试。你已经回答过（Done、Partially、Skipped）的卡片，或已经过去的日期上的卡片，永远不会被修改或删除。Claude 添加的每张卡片在 Week 视图和 Library 中都会显示 <strong>added by Claude</strong>；你拖到某一天的 Library 训练课就成为你自己的。切换回 Read only 会立即生效。同一页面上的 <strong>Remove what Claude added</strong> 会告诉你将删除哪些内容，询问确认后，删除从今天起 Claude 添加且你尚未回答的卡片，以及它添加的 Library 训练课；已回答的卡片和过去的日期会保留。"
  },
  "59c98afde9": {
   "page": "instructions/index.html",
