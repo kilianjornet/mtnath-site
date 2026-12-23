@@ -4634,15 +4634,15 @@
   "en": "Lab → <strong>Nutrition</strong> is a nutrition diary built from your Food cards, the food on your Training cards, what you take during sessions and your supplements. It needs <strong>Account → Fields to fill in = Full</strong>: in Full, <strong>Estimate with Claude</strong> also gives the detailed nutrients below (see <a href=\"#estimating-food-with-claude-text-or-photo\">Estimating food with Claude</a>). Choose 7, 28 or 90 days and move with ‹ ›.",
   "zh": "Lab → <strong>Nutrition</strong> 是一本营养日记，由你的 Food 卡片、Training 卡片上的饮食、训练中的摄入以及补剂构成。它需要 <strong>Account → Fields to fill in = Full</strong>：在 Full 模式下，<strong>Estimate with Claude</strong> 还会给出下面的详细营养素（见 <a href=\"#estimating-food-with-claude-text-or-photo\">用 Claude 估算饮食</a>）。可选择 7、28 或 90 天，并用 ‹ › 切换。"
  },
- "527d1aa543": {
+ "48911ec64e": {
   "page": "instructions/index.html",
-  "en": "<strong>My targets</strong>: calories as a range around BMR (My profile) + the day's training kcal; protein in g/kg (min – max); fibre in g/day (min – max); different vegetables a week (minimum). A value is marked only when it is outside a target you typed. Nothing is judged against general thresholds.",
-  "zh": "<strong>My targets</strong>：热量为 BMR（My profile）+ 当天训练千卡附近的一个范围；蛋白质 g/kg（最小 – 最大）；纤维 g/天（最小 – 最大）；每周不同蔬菜的种数（最少）。只有当某个数值超出你输入的目标时才会被标出。不会依据通用阈值做任何判断。"
+  "en": "<strong>My targets</strong>: calories as a range around BMR (My profile) + the day's training kcal; protein in g/kg (min – max); fibre in g/day (min – max); fat, with <strong>Fat target in</strong> <strong>Grams per day</strong> (min – max g) or <strong>% fat / carbs</strong> (fat's share of the calories from fat + carbs, min – max %; the rest is carbs); different vegetables a week (minimum). A value is marked only when it is outside a target you typed. Nothing is judged against general thresholds.",
+  "zh": "<strong>My targets</strong>：热量为 BMR（My profile）+ 当天训练千卡附近的一个范围；蛋白质 g/kg（最小 – 最大）；纤维 g/天（最小 – 最大）；脂肪，<strong>Fat target in</strong> 可选 <strong>Grams per day</strong>（最小 – 最大 g）或 <strong>% fat / carbs</strong>（脂肪在脂肪 + 碳水热量中所占的比例，最小 – 最大 %；其余为碳水）；每周不同蔬菜的种数（最少）。只有当某个数值超出你输入的目标时才会被标出。不会依据通用阈值做任何判断。"
  },
- "38317f1bfa": {
+ "62c20fb9af": {
   "page": "instructions/index.html",
-  "en": "<strong>Days</strong>: eaten against the target kcal, protein in g and g/kg, fibre, water and the number of cards. Tap a day to see its meals and open their cards. Body weight for g/kg is the day's weight, else the last one logged before, else My profile's. A <strong>7-day balance</strong> column shows food − BMR − training over the 7 days to that day.",
-  "zh": "<strong>Days</strong>：摄入与目标千卡对比、蛋白质 g 和 g/kg、纤维、饮水和卡片数。点一天可查看当天的各餐并打开对应卡片。g/kg 所用体重为当天体重，否则为此前最后一次记录的体重，否则为 My profile 中的体重。<strong>7-day balance</strong> 一列显示截至当天 7 天内的饮食 − BMR − 训练。"
+  "en": "<strong>Days</strong>: eaten against the target kcal, protein in g and g/kg, fibre, fat in g and %, water and the number of cards. Tap a day to see its meals and open their cards. Body weight for g/kg is the day's weight, else the last one logged before, else My profile's. A <strong>7-day balance</strong> column shows food − BMR − training over the 7 days to that day.",
+  "zh": "<strong>Days</strong>：摄入与目标千卡对比、蛋白质 g 和 g/kg、纤维、脂肪 g 和 %、饮水和卡片数。点一天可查看当天的各餐并打开对应卡片。g/kg 所用体重为当天体重，否则为此前最后一次记录的体重，否则为 My profile 中的体重。<strong>7-day balance</strong> 一列显示截至当天 7 天内的饮食 − BMR − 训练。"
  },
  "d7a9f4db8a": {
   "page": "instructions/index.html",
@@ -6139,20 +6139,20 @@
   "en": "<strong>Header</strong>: the season's period and its week (\"week 3 of 6\"), your next three races or goals with how many days and weeks are left, and this week's season goals against what you have logged so far.",
   "zh": "<strong>顶部</strong>：赛季的阶段及其第几周（\"week 3 of 6\"）、接下来的三场比赛或目标及剩余的天数和周数，以及本周的赛季目标与目前已记录内容的对比。"
  },
- "d1b82139ca": {
+ "2aa999f03d": {
   "page": "instructions/index.html",
-  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
-  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
+  "en": "<strong>Morning</strong>: the day's Sleep card, with any sickness noted on top (\"🤒 Cold\"). When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
+  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片，顶部显示记录的病情（\"🤒 Cold\"）。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
  },
  "67a5a29b66": {
   "page": "instructions/index.html",
   "en": "<strong>Weather</strong> (today and the next 15 days): where you are when the app may already use your location, else where your last activity was. A row every 2 hours from 06 to 22, sunrise and sunset, and a line per planned session over its hours with warnings: heat (WBGT 22 or more), cold (feels like −5 °C or less), gusts of 50 km/h or more, storm, snow, rain of 2 mm or more.",
   "zh": "<strong>天气</strong>（今天及之后 15 天）：应用已获准使用你的位置时为你所在的地方，否则为你上一次活动的地点。06 到 22 点每 2 小时一行，日出和日落，以及每个计划训练在其时段内的一行，附带警告：炎热（WBGT 22 或以上）、寒冷（体感 −5 °C 或以下）、阵风 50 km/h 或以上、雷暴、降雪、降雨 2 mm 或以上。"
  },
- "04bc095f1d": {
+ "faea56e853": {
   "page": "instructions/index.html",
-  "en": "<strong>Plan and log</strong>, by time: what you logged, and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather).",
-  "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容，以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。"
+  "en": "<strong>Plan and log</strong>, by time: what you logged (the Sleep card is not listed again, it is in Morning), and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather). Once a planned session has a result, or its day is over, it leaves the list, as in the Week view: the card you logged for it gets a band on its left instead, <strong>green</strong> for Done and <strong>orange</strong> for Partially, so you see at a glance which logged sessions were the planned ones.",
+  "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容（Sleep 卡片不再重复列出，它在早晨部分），以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。计划的训练一旦有了结果，或当天已经过去，就会从列表中消失，与 Week 视图相同：你为它记录的卡片左侧会出现一条色带，<strong>绿色</strong>表示 Done，<strong>橙色</strong>表示 Partially，让你一眼看出哪些已记录的训练是计划内的。"
  },
  "85334b47a6": {
   "page": "instructions/index.html",
@@ -7789,10 +7789,10 @@
   "en": "<strong>Days that have passed.</strong> After 23:59, any planned card of that day still without an answer shows as Skipped (red). This is not saved: if you log yesterday's session today, the question still comes up, and your answer replaces the automatic Skipped. Planned cards from earlier weeks that were never answered also show red.",
   "zh": "<strong>已经过去的日子。</strong>23:59 之后，当天仍未回答的计划卡片会显示为 Skipped（红色）。这不会被保存：如果你今天记录昨天的训练，仍会出现这个问题，你的回答会替换自动的 Skipped。更早几周中从未回答的计划卡片也会显示为红色。"
  },
- "78e7c87985": {
+ "d57fec3af9": {
   "page": "instructions/index.html",
-  "en": "<strong>Change or undo it from the plan.</strong> Open the planned card in PLAN to see its result (an automatic one reads \"Skipped: the day has passed without an answer\") and change it to Done, Partially or Skipped at any time.",
-  "zh": "<strong>在计划中修改或撤销。</strong>在 PLAN 中打开计划卡片可查看其结果（自动判定的结果显示为 “Skipped: the day has passed without an answer”），并可随时改为 Done、Partially 或 Skipped。"
+  "en": "<strong>Change or undo it from the plan.</strong> Open the planned card in PLAN to see its result (an automatic one reads \"Skipped: the day has passed without an answer\") and change it to Done, Partially or Skipped at any time. <strong>Done</strong> and <strong>Partially</strong> need the card you logged: choose one of that day's cards (those of the same kind first; Sleep cards are not offered), or tap <strong>+ New card with the planned values</strong>. That saves your changes to the planned card and opens a new LOG card filled in from the plan; the result is set, linked to that card, when you save it. Close it without saving and no result is set. <strong>Skipped</strong> needs no card. A result saved earlier without a card stays until you change it. Your coach chooses among the day's logged cards only; if there are none that day, no card is needed.",
+  "zh": "<strong>在计划中修改或撤销。</strong>在 PLAN 中打开计划卡片可查看其结果（自动判定的结果显示为 “Skipped: the day has passed without an answer”），并可随时改为 Done、Partially 或 Skipped。<strong>Done</strong> 和 <strong>Partially</strong> 需要关联你记录的卡片：从当天的卡片中选择一张（同类卡片排在前面；不提供 Sleep 卡片），或点 <strong>+ New card with the planned values</strong>。这会保存你对计划卡片的修改，并打开一张按计划预先填好的新 LOG 卡片；保存该卡片时，结果会与它关联并生效。不保存就关闭，则不设置结果。<strong>Skipped</strong> 不需要卡片。之前未关联卡片而保存的结果会保留，直到你修改它。你的教练只能从当天已记录的卡片中选择；如果当天没有卡片，则不需要关联卡片。"
  },
  "22f65710ae": {
   "page": "instructions/index.html",
@@ -8359,10 +8359,10 @@
   "en": "Log, weekly summary, plan, season, activities, performance curve, sleep, HRV and weight, supplements &amp; medication, injuries, gym sets and the neuromuscular profile, the menstrual cycle, the nutrition diary and the energy tank",
   "zh": "日志、每周汇总、计划、赛季、活动、表现曲线、睡眠、HRV 和体重、补剂与药物、伤病、力量训练组和神经肌肉档案、月经周期、营养日记和能量储备"
  },
- "6ca3078444": {
+ "21cdccd3ea": {
   "page": "instructions/index.html",
-  "en": "<strong>Let Claude change your training plan (optional).</strong> In <strong>Account → Claude connector</strong>, under <strong>What Claude can do</strong>, choose <strong>Read only</strong> (the default) or <strong>Read and change my training plan</strong>, and tap <strong>Save</strong>. With the second, and Training turned on, you can ask Claude things like \"Plan my next two weeks around Saturday's race\" or \"Move Thursday's intervals to Friday\". Claude can then:",
-  "zh": "<strong>让 Claude 修改你的训练计划（可选）。</strong>在 <strong>Account → Claude connector</strong> 的 <strong>What Claude can do</strong> 下，选择 <strong>Read only</strong>（默认）或 <strong>Read and change my training plan</strong>，然后点 <strong>Save</strong>。选择后者并开启 Training 后，你可以向 Claude 提出诸如“围绕周六的比赛安排我接下来两周的计划”或“把周四的间歇移到周五”的请求。Claude 可以："
+  "en": "<strong>Let Claude change your training plan (optional).</strong> In <strong>Account → Claude connector</strong>, under <strong>What Claude can do</strong>, choose <strong>Read only</strong> (the default) or <strong>Read and change my training plan</strong>, and tap <strong>Save</strong>. With the second, and Training turned on, you can ask Claude things like \"Plan my next two weeks around Saturday's race\", \"Move Thursday's intervals to Friday\" or \"Add a 4-week build period from Monday with 14 h a week\". Claude can then:",
+  "zh": "<strong>让 Claude 修改你的训练计划（可选）。</strong>在 <strong>Account → Claude connector</strong> 的 <strong>What Claude can do</strong> 下，选择 <strong>Read only</strong>（默认）或 <strong>Read and change my training plan</strong>，然后点 <strong>Save</strong>。选择后者并开启 Training 后，你可以向 Claude 提出诸如“围绕周六的比赛安排我接下来两周的计划”、“把周四的间歇移到周五”或“从周一开始加一个 4 周的强化阶段，每周 14 小时”的请求。Claude 可以："
  },
  "67deedd499": {
   "page": "instructions/index.html",
@@ -8374,15 +8374,20 @@
   "en": "<strong>change</strong> or <strong>delete</strong> cards of your plan;",
   "zh": "<strong>修改</strong>或<strong>删除</strong>计划中的卡片；"
  },
- "d64a648d58": {
+ "70c7570718": {
   "page": "instructions/index.html",
-  "en": "<strong>add sessions</strong> to your Library.",
-  "zh": "向你的 Library <strong>添加训练课</strong>。"
+  "en": "<strong>add sessions</strong> to your Library;",
+  "zh": "向你的 Library <strong>添加训练课</strong>；"
  },
- "ab03ccfa92": {
+ "ee500e43b8": {
   "page": "instructions/index.html",
-  "en": "It never touches your goals, season, log, races or tests. A card you already answered (Done, Partially, Skipped) or on a day that is over is never changed or deleted. Every card Claude adds says <strong>added by Claude</strong> in the Week view and in the Library; a Library session you drag onto a day becomes yours. Switching back to Read only applies at once. <strong>Remove what Claude added</strong>, on the same page, tells you what will go, asks, then deletes the cards Claude added from today on that you have not answered, and the Library sessions it added; answered cards and past days stay.",
-  "zh": "它从不改动你的目标、赛季、日志、比赛或测试。你已经回答过（Done、Partially、Skipped）的卡片，或已经过去的日期上的卡片，永远不会被修改或删除。Claude 添加的每张卡片在 Week 视图和 Library 中都会显示 <strong>added by Claude</strong>；你拖到某一天的 Library 训练课就成为你自己的。切换回 Read only 会立即生效。同一页面上的 <strong>Remove what Claude added</strong> 会告诉你将删除哪些内容，询问确认后，删除从今天起 Claude 添加且你尚未回答的卡片，以及它添加的 Library 训练课；已回答的卡片和过去的日期会保留。"
+  "en": "set your <strong>season</strong>: add, change or delete its <strong>periods</strong>, and set the <strong>weekly goals</strong> (hours, km, heat, O2 and NM sessions) of one week or a run of weeks, from this week on. A period that has already begun keeps its start and is never deleted; past weeks are never changed. If you change the season yourself while Claude is working on it, your change wins and Claude has to read it again.",
+  "zh": "设置你的<strong>赛季</strong>：添加、修改或删除其<strong>阶段</strong>，并设置某一周或连续多周的<strong>每周目标</strong>（小时、公里、热适应、O2 和 NM 训练次数），从本周起生效。已经开始的阶段保留其开始日期且不会被删除；过去的周永远不会被修改。如果 Claude 修改期间你自己也改了赛季，以你的修改为准，Claude 需要重新读取。"
+ },
+ "2760131c29": {
+  "page": "instructions/index.html",
+  "en": "It never touches your goals (Lab → Goals), races (the season's or the race planner's), the season's own rows, the log or tests. A card you already answered (Done, Partially, Skipped) or on a day that is over is never changed or deleted. Every card Claude adds says <strong>added by Claude</strong> in the Week view and in the Library; a Library session you drag onto a day becomes yours. Switching back to Read only applies at once. <strong>Remove what Claude added</strong>, on the same page, tells you what will go, asks, then deletes the cards Claude added from today on that you have not answered, and the Library sessions it added; answered cards and past days stay. Changes Claude made to the season are not marked and are not undone by this button: change them in Plan → Season.",
+  "zh": "它从不改动你的目标（Lab → Goals）、比赛（赛季中的或比赛规划器中的）、赛季的自定义行、日志或测试。你已经回答过（Done、Partially、Skipped）的卡片，或已经过去的日期上的卡片，永远不会被修改或删除。Claude 添加的每张卡片在 Week 视图和 Library 中都会显示 <strong>added by Claude</strong>；你拖到某一天的 Library 训练课就成为你自己的。切换回 Read only 会立即生效。同一页面上的 <strong>Remove what Claude added</strong> 会告诉你将删除哪些内容，询问确认后，删除从今天起 Claude 添加且你尚未回答的卡片，以及它添加的 Library 训练课；已回答的卡片和过去的日期会保留。Claude 对赛季所做的修改没有标记，也不会被这个按钮撤销：请在 Plan → Season 中修改。"
  },
  "59c98afde9": {
   "page": "instructions/index.html",
