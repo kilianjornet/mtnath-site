@@ -6139,20 +6139,20 @@
   "en": "<strong>Header</strong>: the season's period and its week (\"week 3 of 6\"), your next three races or goals with how many days and weeks are left, and this week's season goals against what you have logged so far.",
   "zh": "<strong>顶部</strong>：赛季的阶段及其第几周（\"week 3 of 6\"）、接下来的三场比赛或目标及剩余的天数和周数，以及本周的赛季目标与目前已记录内容的对比。"
  },
- "d1b82139ca": {
+ "2aa999f03d": {
   "page": "instructions/index.html",
-  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
-  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
+  "en": "<strong>Morning</strong>: the day's Sleep card, with any sickness noted on top (\"🤒 Cold\"). When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
+  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片，顶部显示记录的病情（\"🤒 Cold\"）。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
  },
  "67a5a29b66": {
   "page": "instructions/index.html",
   "en": "<strong>Weather</strong> (today and the next 15 days): where you are when the app may already use your location, else where your last activity was. A row every 2 hours from 06 to 22, sunrise and sunset, and a line per planned session over its hours with warnings: heat (WBGT 22 or more), cold (feels like −5 °C or less), gusts of 50 km/h or more, storm, snow, rain of 2 mm or more.",
   "zh": "<strong>天气</strong>（今天及之后 15 天）：应用已获准使用你的位置时为你所在的地方，否则为你上一次活动的地点。06 到 22 点每 2 小时一行，日出和日落，以及每个计划训练在其时段内的一行，附带警告：炎热（WBGT 22 或以上）、寒冷（体感 −5 °C 或以下）、阵风 50 km/h 或以上、雷暴、降雪、降雨 2 mm 或以上。"
  },
- "04bc095f1d": {
+ "faea56e853": {
   "page": "instructions/index.html",
-  "en": "<strong>Plan and log</strong>, by time: what you logged, and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather).",
-  "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容，以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。"
+  "en": "<strong>Plan and log</strong>, by time: what you logged (the Sleep card is not listed again, it is in Morning), and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather). Once a planned session has a result, or its day is over, it leaves the list, as in the Week view: the card you logged for it gets a band on its left instead, <strong>green</strong> for Done and <strong>orange</strong> for Partially, so you see at a glance which logged sessions were the planned ones.",
+  "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容（Sleep 卡片不再重复列出，它在早晨部分），以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。计划的训练一旦有了结果，或当天已经过去，就会从列表中消失，与 Week 视图相同：你为它记录的卡片左侧会出现一条色带，<strong>绿色</strong>表示 Done，<strong>橙色</strong>表示 Partially，让你一眼看出哪些已记录的训练是计划内的。"
  },
  "85334b47a6": {
   "page": "instructions/index.html",
@@ -7789,10 +7789,10 @@
   "en": "<strong>Days that have passed.</strong> After 23:59, any planned card of that day still without an answer shows as Skipped (red). This is not saved: if you log yesterday's session today, the question still comes up, and your answer replaces the automatic Skipped. Planned cards from earlier weeks that were never answered also show red.",
   "zh": "<strong>已经过去的日子。</strong>23:59 之后，当天仍未回答的计划卡片会显示为 Skipped（红色）。这不会被保存：如果你今天记录昨天的训练，仍会出现这个问题，你的回答会替换自动的 Skipped。更早几周中从未回答的计划卡片也会显示为红色。"
  },
- "78e7c87985": {
+ "d57fec3af9": {
   "page": "instructions/index.html",
-  "en": "<strong>Change or undo it from the plan.</strong> Open the planned card in PLAN to see its result (an automatic one reads \"Skipped: the day has passed without an answer\") and change it to Done, Partially or Skipped at any time.",
-  "zh": "<strong>在计划中修改或撤销。</strong>在 PLAN 中打开计划卡片可查看其结果（自动判定的结果显示为 “Skipped: the day has passed without an answer”），并可随时改为 Done、Partially 或 Skipped。"
+  "en": "<strong>Change or undo it from the plan.</strong> Open the planned card in PLAN to see its result (an automatic one reads \"Skipped: the day has passed without an answer\") and change it to Done, Partially or Skipped at any time. <strong>Done</strong> and <strong>Partially</strong> need the card you logged: choose one of that day's cards (those of the same kind first; Sleep cards are not offered), or tap <strong>+ New card with the planned values</strong>. That saves your changes to the planned card and opens a new LOG card filled in from the plan; the result is set, linked to that card, when you save it. Close it without saving and no result is set. <strong>Skipped</strong> needs no card. A result saved earlier without a card stays until you change it. Your coach chooses among the day's logged cards only; if there are none that day, no card is needed.",
+  "zh": "<strong>在计划中修改或撤销。</strong>在 PLAN 中打开计划卡片可查看其结果（自动判定的结果显示为 “Skipped: the day has passed without an answer”），并可随时改为 Done、Partially 或 Skipped。<strong>Done</strong> 和 <strong>Partially</strong> 需要关联你记录的卡片：从当天的卡片中选择一张（同类卡片排在前面；不提供 Sleep 卡片），或点 <strong>+ New card with the planned values</strong>。这会保存你对计划卡片的修改，并打开一张按计划预先填好的新 LOG 卡片；保存该卡片时，结果会与它关联并生效。不保存就关闭，则不设置结果。<strong>Skipped</strong> 不需要卡片。之前未关联卡片而保存的结果会保留，直到你修改它。你的教练只能从当天已记录的卡片中选择；如果当天没有卡片，则不需要关联卡片。"
  },
  "22f65710ae": {
   "page": "instructions/index.html",
