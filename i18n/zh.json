@@ -5544,6 +5544,61 @@
   "en": "On <strong>Save</strong>, they are stored as DATA points of the new Training card. The card and the Visualizer then show them like any other DATA entry (see \"Adding DATA points\" in section 7), including lactate on the heart-rate graph. Saving again doesn't duplicate them.",
   "zh": "点 <strong>Save</strong> 后，它们会作为新训练卡片的 DATA 点保存。之后卡片和可视化工具会像显示其他 DATA 记录一样显示它们（见第 7 节“添加 DATA 点”），包括心率图上的乳酸。再次保存不会产生重复。"
  },
+ "4f76b55a01": {
+  "page": "instructions/index.html",
+  "en": "Insiders hub: record outdoors over 4G",
+  "zh": "Insiders hub：通过 4G 在户外记录"
+ },
+ "db0f0c8353": {
+  "page": "instructions/index.html",
+  "en": "The <strong>Insiders Wearable Data Hub</strong> is a small device with GPS and motion sensors that records outdoors and sends the data over 4G, so you do not need to carry a phone or keep a page open. If you have one, an admin first links it to your account (Admin → <strong>Insiders hubs</strong>). Until then, the Recorder works only with Bluetooth, as above.",
+  "zh": "<strong>Insiders Wearable Data Hub</strong> 是一个带 GPS 和运动传感器的小设备，在户外记录并通过 4G 发送数据，所以你不必带手机，也不必让页面一直开着。如果你有一个，需要先由管理员把它关联到你的账户（Admin → <strong>Insiders hubs</strong>）。在此之前，Recorder 只能像上文那样使用蓝牙。"
+ },
+ "6148183c2b": {
+  "page": "instructions/index.html",
+  "en": "In <strong>Lab → Record Activity</strong>, choose <strong>Insiders hub</strong> at the top (instead of <strong>Bluetooth (this device)</strong>). The app remembers your choice on the device.",
+  "zh": "在 <strong>Lab → Record Activity</strong> 中，在顶部选择 <strong>Insiders hub</strong>（而不是 <strong>Bluetooth (this device)</strong>）。应用会在本设备上记住你的选择。"
+ },
+ "03962cdc69": {
+  "page": "instructions/index.html",
+  "en": "Check the hub's <strong>Battery</strong>, <strong>4G signal</strong>, <strong>GPS</strong> and <strong>Last data</strong>, then type a <strong>Title</strong>, pick the <strong>Sport</strong> (Run, Hike, Ski touring, Bike, Other) and, if you started moving before tapping, <strong>Include the last minutes</strong> (up to 30).",
+  "zh": "查看设备的 <strong>Battery</strong>、<strong>4G signal</strong>、<strong>GPS</strong> 和 <strong>Last data</strong>，然后输入 <strong>Title</strong>，选择 <strong>Sport</strong>（Run、Hike、Ski touring、Bike、Other），如果点之前就已经开始运动，可设置 <strong>Include the last minutes</strong>（最多 30 分钟）。"
+ },
+ "a972f2569f": {
+  "page": "instructions/index.html",
+  "en": "Tap <strong>Start</strong>. The session lives on the server: you can close the page or the phone, and follow it from any of your screens. <strong>Open the live session</strong> shows the big values, the map and a graph per signal, updated every few seconds. The pill says <strong>Live</strong>, or <strong>Waiting for 4G since …</strong> when the hub is out of coverage. It keeps recording without 4G and sends the missing part when it reconnects.",
+  "zh": "点 <strong>Start</strong>。会话保存在服务器上：你可以关闭页面或手机，并在你的任何屏幕上跟踪它。<strong>Open the live session</strong> 显示大字数值、地图和每个信号的图表，每隔几秒更新一次。状态标签显示 <strong>Live</strong>，设备不在覆盖范围内时显示 <strong>Waiting for 4G since …</strong>。没有 4G 时它会继续记录，重新连接后补发缺失的部分。"
+ },
+ "a0df23dd31": {
+  "page": "instructions/index.html",
+  "en": "Tap <strong>Stop</strong> to finish. If you forget, the session stops by itself after 20 minutes standing still, or after 24 hours.",
+  "zh": "点 <strong>Stop</strong> 结束。如果忘了，会话在静止 20 分钟后或 24 小时后会自动停止。"
+ },
+ "409c352c2a": {
+  "page": "instructions/index.html",
+  "en": "<strong>Saving</strong>: the app fetches every point from Insiders, cleans the GPS (bad fixes and jumps are left out) and builds the activity as a .fit file. It appears in the Visualizer (<strong>Open in Visualizer</strong>) with a Training card in the Log, like any recording.",
+  "zh": "<strong>保存</strong>：应用从 Insiders 获取每一个点，清理 GPS（剔除坏的定位和跳点），并把活动生成为 .fit 文件。它会出现在 Visualizer 中（<strong>Open in Visualizer</strong>），并在 Log 中生成一张 Training 卡片，与其他记录相同。"
+ },
+ "8be18843ec": {
+  "page": "instructions/index.html",
+  "en": "Data that arrives late (after a stretch without 4G) is fetched again 15 minutes, 2 hours and 24 hours after the end, and the activity is rebuilt if anything changed. <strong>Re-sync now</strong> does it at once.",
+  "zh": "迟到的数据（没有 4G 的一段时间之后）会在结束后 15 分钟、2 小时和 24 小时再次获取，如有变化，活动会重新生成。<strong>Re-sync now</strong> 立即执行。"
+ },
+ "94949f5d8a": {
+  "page": "instructions/index.html",
+  "en": "<strong>Share live</strong>: <strong>Create a share link</strong> lets anyone follow this session without logging in: family, a crew, your coach. They do not see your other sessions or your hub. <strong>Stop sharing</strong> ends it.",
+  "zh": "<strong>Share live</strong>：<strong>Create a share link</strong> 让任何人无需登录即可跟踪此会话：家人、后勤团队或你的教练。他们看不到你的其他会话或你的设备。<strong>Stop sharing</strong> 结束分享。"
+ },
+ "a76c9f4151": {
+  "page": "instructions/index.html",
+  "en": "If the altitudes or speeds look off by a factor of 1000, the page says <strong>Units look wrong</strong> and offers to re-run in metres or millimetres.",
+  "zh": "如果海拔或速度看起来差了 1000 倍，页面会显示 <strong>Units look wrong</strong>，并提供以米或毫米重新计算。"
+ },
+ "0cbf451edc": {
+  "page": "instructions/index.html",
+  "en": "Admins only link hubs to members; they never see your sessions.",
+  "zh": "管理员只负责把设备关联到成员；他们永远看不到你的会话。"
+ },
  "8dae879c47": {
   "page": "instructions/index.html",
   "en": "6. Compare — activities on top of each other",
