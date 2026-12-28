@@ -5774,10 +5774,10 @@
   "en": "<strong>Planned sessions</strong> — under today's and tomorrow's cards, the sessions planned for those two days that have no result yet appear after a <strong>PLANNED</strong> line: dashed border in the kind's colour, see-through fill, italic, so they never look like something you logged. Once you answer Done / Partially / Skipped, or the day is over, they disappear from the Log. They follow the filter (Training shows planned training, Food planned food…). Tap one to open it in the plan editor. Your coach sees them too.",
   "zh": "<strong>计划的训练课</strong>——在今天和明天的卡片下方，这两天中尚无结果的计划训练课会显示在 <strong>PLANNED</strong> 一行之后：边框为该类型颜色的虚线、半透明填充、斜体，因此绝不会被误认为是你已记录的内容。一旦你回答 Done / Partially / Skipped，或当天结束，它们就会从日志中消失。它们遵循筛选条件（Training 显示计划的训练，Food 显示计划的饮食……）。点其中一项可在计划编辑器中打开。你的教练也能看到。"
  },
- "5ccbb9d60c": {
+ "d7fa5b6128": {
   "page": "instructions/index.html",
-  "en": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — weekly charts over 8, 12, 26 or 52 weeks: training time by sport (run, bike, gym, hike, ski, climb, others) with running distance, elevation and average weight, plus rows for period days (when sex is Female; the weeks with period days are shaded, hover for the highest pain), injury, sick days, altitude and heat days, sleep, energy, freshness, feeling, motivation, stress, resting HR and HRV. Above the chart, choose the view: <strong>Sports</strong> (time by sport), <strong>Intensity</strong> (time in Z1–Z5), <strong>Load</strong>, <strong>Response</strong> (both below, \"Load and Response\") <strong>Tests</strong> (the phone tests, see \"Phone tests\") or <strong>Readiness</strong>: stacked bars, each a share of its best (Energy, Freshness and Feeling out of 5; sleep and HRV against the best week shown; resting HR against the lowest), so a taller bar is a fresher week, plus two lines on a 1–5 scale: Motivation, and Stress / mental fatigue (higher = more stressed). <strong>Rows</strong> (above the chart) shows or hides the rows under it, in groups (Days, Period &amp; focus, Zones, Loads, Readiness, Heart, Body &amp; food): tick a group or open it with ▸ to tick single rows; <strong>Show all</strong> brings them back. The choice is kept on the device.</span>",
-  "zh": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — 8、12、26 或 52 周的每周图表：按运动划分的训练时间（跑步、骑行、健身房、徒步、滑雪、攀岩、其他），以及跑步距离、爬升和平均体重，另有以下各行：经期天数（性别为女性时；有经期的周加阴影，悬停可看最高疼痛）、伤病、生病天数、海拔和高温天数、睡眠、精力、肌肉新鲜度、感受、动力、压力、静息心率和 HRV。在图表上方选择视图：<strong>Sports</strong>（按运动的时间）、<strong>Intensity</strong>（Z1–Z5 时间）、<strong>Load</strong>、<strong>Response</strong>（两者见下文\"Load and Response\"）、<strong>Tests</strong>（手机测试，见\"Phone tests\"）或 <strong>Readiness</strong>：堆叠柱，每项为其最佳值的比例（Energy、Freshness 和 Feeling 满分 5；睡眠和 HRV 与所示最佳周相比；静息心率与最低值相比），柱越高表示那一周越新鲜，另有两条 1–5 分的线：Motivation，以及 Stress / mental fatigue（越高 = 压力越大）。<strong>Rows</strong>（图表上方）按组显示或隐藏图表下方的各行（Days、Period &amp; focus、Zones、Loads、Readiness、Heart、Body &amp; food）：勾选一个组，或用 ▸ 展开后勾选单行；<strong>Show all</strong> 恢复全部。该选择保存在设备上。</span>"
+  "en": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — weekly charts over 8, 12, 26 or 52 weeks: training time by sport (run, bike, gym, hike, ski, climb, others) with running distance, elevation and average weight, plus rows for period days (when sex is Female; the weeks with period days are shaded, hover for the highest pain), injury, sick days, altitude and heat days, <strong>Travelling</strong> and <strong>Away</strong> (days per week, with a line giving the total over the weeks shown), sleep, energy, freshness, feeling, motivation, stress, resting HR and HRV. Above the chart, choose the view: <strong>Sports</strong> (time by sport), <strong>Intensity</strong> (time in Z1–Z5), <strong>Load</strong>, <strong>Response</strong> (both below, \"Load and Response\") <strong>Tests</strong> (the phone tests, see \"Phone tests\") or <strong>Readiness</strong>: stacked bars, each a share of its best (Energy, Freshness and Feeling out of 5; sleep and HRV against the best week shown; resting HR against the lowest), so a taller bar is a fresher week, plus two lines on a 1–5 scale: Motivation, and Stress / mental fatigue (higher = more stressed). <strong>Rows</strong> (above the chart) shows or hides the rows under it, in groups (Days, Period &amp; focus, Zones, Loads, Readiness, Heart, Body &amp; food): tick a group or open it with ▸ to tick single rows; <strong>Show all</strong> brings them back. The choice is kept on the device.</span>",
+  "zh": "<span style=\"white-space:pre-wrap\"><strong>Summary</strong> — 8、12、26 或 52 周的每周图表：按运动划分的训练时间（跑步、骑行、健身房、徒步、滑雪、攀岩、其他），以及跑步距离、爬升和平均体重，另有以下各行：经期天数（性别为女性时；有经期的周加阴影，悬停可看最高疼痛）、伤病、生病天数、海拔和高温天数、<strong>Travelling</strong> 和 <strong>Away</strong>（每周天数，另有一行给出所示各周的总数）、睡眠、精力、肌肉新鲜度、感受、动力、压力、静息心率和 HRV。在图表上方选择视图：<strong>Sports</strong>（按运动的时间）、<strong>Intensity</strong>（Z1–Z5 时间）、<strong>Load</strong>、<strong>Response</strong>（两者见下文\"Load and Response\"）、<strong>Tests</strong>（手机测试，见\"Phone tests\"）或 <strong>Readiness</strong>：堆叠柱，每项为其最佳值的比例（Energy、Freshness 和 Feeling 满分 5；睡眠和 HRV 与所示最佳周相比；静息心率与最低值相比），柱越高表示那一周越新鲜，另有两条 1–5 分的线：Motivation，以及 Stress / mental fatigue（越高 = 压力越大）。<strong>Rows</strong>（图表上方）按组显示或隐藏图表下方的各行（Days、Period &amp; focus、Zones、Loads、Readiness、Heart、Body &amp; food）：勾选一个组，或用 ▸ 展开后勾选单行；<strong>Show all</strong> 恢复全部。该选择保存在设备上。</span>"
  },
  "e117dd8092": {
   "page": "instructions/index.html",
@@ -6189,15 +6189,30 @@
   "en": "<strong>Day</strong> shows one day on one page: how you slept, what is planned and done, the weather, your food, your body and what is still to log. Open it with <strong>Day</strong> beside Week and Month (<strong>‹ ›</strong> moves one day), or tap a day's number in the Week view. On a phone the Log opens on today's Day view until you choose another period. To open the app on it, choose <strong>Training · Today</strong> in Account → <strong>Open the app on</strong>. It works the same in the Plan.",
   "zh": "<strong>Day</strong> 把一天放在一页上：你睡得怎样、计划和已完成的内容、天气、饮食、身体状况以及还待记录的内容。在 Week 和 Month 旁点 <strong>Day</strong> 打开（<strong>‹ ›</strong> 每次移动一天），或在 Week 视图中点某天的日期数字。在手机上，日志默认打开今天的 Day 视图，直到你选择其他时段。要让应用打开时就显示它，在 Account → <strong>Open the app on</strong> 中选择 <strong>Training · Today</strong>。在 Plan 中用法相同。"
  },
- "cf9df299f9": {
+ "4e75abe6ca": {
   "page": "instructions/index.html",
-  "en": "<strong>Header</strong>: the season's period and its week (\"week 3 of 6\"), your next three races or goals with how many days and weeks are left, and this week's season goals against what you have logged so far.",
-  "zh": "<strong>顶部</strong>：赛季的阶段及其第几周（\"week 3 of 6\"）、接下来的三场比赛或目标及剩余的天数和周数，以及本周的赛季目标与目前已记录内容的对比。"
+  "en": "<strong>Four buttons on top</strong> say what kind of day it is: <strong>Travelling</strong> (car and plane), <strong>Away</strong> from home (globe), <strong>Sick</strong> and <strong>Injury</strong>. <strong>Travelling</strong> and <strong>Away</strong> turn on with a tap (the button is filled in) and off with another. They are saved on a card of the day: the one that already has it, else the day's Sleep card, else a small Other card holding only these (it is not listed in the day, and goes when you turn everything off).",
+  "zh": "<strong>顶部的四个按钮</strong>说明这是怎样的一天：<strong>Travelling</strong>（汽车和飞机）、<strong>Away</strong>（不在家，地球图标）、<strong>Sick</strong> 和 <strong>Injury</strong>。<strong>Travelling</strong> 和 <strong>Away</strong> 点一下即打开（按钮变为填充），再点一下关闭。它们保存在当天的一张卡片上：已经有该项的卡片，否则为当天的 Sleep 卡片，否则为一张只包含这些内容的小 Other 卡片（它不会在当天列出，全部关闭后即删除）。"
  },
- "2aa999f03d": {
+ "7d8ce86849": {
   "page": "instructions/index.html",
-  "en": "<strong>Morning</strong>: the day's Sleep card, with any sickness noted on top (\"🤒 Cold\"). When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness. No Sleep card yet: <strong>Log your sleep</strong>.",
-  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片，顶部显示记录的病情（\"🤒 Cold\"）。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
+  "en": "<strong>Sick</strong> opens a small menu: pick your symptoms from the list (Cold, Sore throat, Fever, Headache, Fatigue, Nausea…; tap one to take it off) and the <strong>effect on training</strong>: <strong>As planned</strong> (green), <strong>Reduced</strong> (orange) or <strong>Stopped</strong> (red). <strong>Not sick</strong> clears it.",
+  "zh": "<strong>Sick</strong> 打开一个小菜单：从列表中选择症状（Cold、Sore throat、Fever、Headache、Fatigue、Nausea…；再点一下可去掉），以及<strong>对训练的影响</strong>：<strong>As planned</strong>（绿色）、<strong>Reduced</strong>（橙色）或 <strong>Stopped</strong>（红色）。<strong>Not sick</strong> 清除它。"
+ },
+ "28042c7c61": {
+  "page": "instructions/index.html",
+  "en": "<strong>Injury</strong> opens the day's injuries: a check-in for each open one, or + New injury. Its effect uses the same colours (As planned green, Adjusted orange, Stopped red).",
+  "zh": "<strong>Injury</strong> 打开当天的伤病：为每个未愈的伤病打卡，或 + New injury。其影响使用相同的颜色（As planned 绿色、Adjusted 橙色、Stopped 红色）。"
+ },
+ "0fdfd3b0c2": {
+  "page": "instructions/index.html",
+  "en": "The day after (today and yesterday only), the app asks: <strong>Still sick?</strong> (Yes = the same symptoms), <strong>Still away?</strong> and <strong>Still injured?</strong> for each open injury (Yes = a check-in, <strong>No, resolved</strong> = resolved the day before).",
+  "zh": "第二天（仅限今天和昨天），应用会问：<strong>Still sick?</strong>（Yes = 相同的症状）、<strong>Still away?</strong>，以及对每个未愈伤病问 <strong>Still injured?</strong>（Yes = 一次打卡，<strong>No, resolved</strong> = 前一天已痊愈）。"
+ },
+ "82dd1ec15f": {
+  "page": "instructions/index.html",
+  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness, and the green <strong>Open the Sleep card</strong> button opens it. No Sleep card yet: <strong>Log your sleep</strong>.",
+  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态，绿色的 <strong>Open the Sleep card</strong> 按钮可打开该卡片。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
  },
  "67a5a29b66": {
   "page": "instructions/index.html",
@@ -6209,15 +6224,15 @@
   "en": "<strong>Plan and log</strong>, by time: what you logged (the Sleep card is not listed again, it is in Morning), and the sessions still to do (dashed, with their zone's heart rate and kcal/h, the glycogen at their start and end, and the weather). Once a planned session has a result, or its day is over, it leaves the list, as in the Week view: the card you logged for it gets a band on its left instead, <strong>green</strong> for Done and <strong>orange</strong> for Partially, so you see at a glance which logged sessions were the planned ones.",
   "zh": "<strong>计划和日志</strong>，按时间排列：你已记录的内容（Sleep 卡片不再重复列出，它在早晨部分），以及还待完成的训练（虚线显示，附带其区间的心率和 kcal/h、开始和结束时的糖原以及天气）。计划的训练一旦有了结果，或当天已经过去，就会从列表中消失，与 Week 视图相同：你为它记录的卡片左侧会出现一条色带，<strong>绿色</strong>表示 Done，<strong>橙色</strong>表示 Partially，让你一眼看出哪些已记录的训练是计划内的。"
  },
- "85334b47a6": {
+ "37a9dbc51b": {
   "page": "instructions/index.html",
-  "en": "<strong>Fuel</strong>: the day's food against your energy (BMR + the day's training, else what is planned) and your Nutrition targets: protein g/kg, fibre, carbs, fat and water, and the glycogen chart of the day with \"Now: liver ≈ …\". In Simple mode, only the kcal eaten.",
-  "zh": "<strong>补能</strong>：当天的饮食与你的能量需求（BMR + 当天训练，否则为计划内容）和 Nutrition 目标的对比：蛋白质 g/kg、纤维、碳水、脂肪和水，以及当天的糖原图表和 \"Now: liver ≈ …\"。Simple 模式下只显示摄入的千卡。"
+  "en": "<strong>Nutrition</strong>: the day's food against your energy (BMR + the day's training, else what is planned) and your Nutrition targets: protein g/kg, fibre, carbs, fat and water, and the glycogen chart of the day with \"Now: liver ≈ …\". In Simple mode, only the kcal eaten.",
+  "zh": "<strong>Nutrition</strong>：当天的饮食与你的能量需求（BMR + 当天训练，否则为计划内容）和 Nutrition 目标的对比：蛋白质 g/kg、纤维、碳水、脂肪和水，以及当天的糖原图表和 \"Now: liver ≈ …\"。Simple 模式下只显示摄入的千卡。"
  },
- "7f2684c980": {
+ "ca50427f94": {
   "page": "instructions/index.html",
-  "en": "<strong>Body</strong>: your open injuries with their check-in right there, your supplements (taken, daily, usual) with <strong>Took it</strong> and <strong>Repeat yesterday's</strong>, and for women the cycle day and phase.",
-  "zh": "<strong>身体</strong>：未愈的伤病，可直接在此打卡；你的补剂（已服用、每日、常用），带 <strong>Took it</strong> 和 <strong>Repeat yesterday's</strong>；女性还会显示周期的第几天和所处阶段。"
+  "en": "<strong>Supplements and medication</strong>: taken, daily and usual, with <strong>Took it</strong> and <strong>↻ Repeat yesterday's</strong>; for women also the cycle day and phase.",
+  "zh": "<strong>Supplements and medication</strong>：已服用、每日和常用的补剂与药物，带 <strong>Took it</strong> 和 <strong>↻ Repeat yesterday's</strong>；女性还会显示周期的第几天和所处阶段。"
  },
  "431b8dc8fb": {
   "page": "instructions/index.html",
@@ -6229,10 +6244,20 @@
   "en": "<strong>Still to log</strong> (today and yesterday): sleep scores, weight, food after 14:00, injury check-ins, planned sessions past their time without an answer, usual supplements. Tap one to log it where it belongs.",
   "zh": "<strong>还待记录</strong>（今天和昨天）：睡眠评分、体重、14:00 之后的饮食、伤病打卡、已过时间但未回答的计划训练、常用补剂。点其中一项即可在对应的地方记录。"
  },
- "804faeb93e": {
+ "92b9c1319b": {
   "page": "instructions/index.html",
-  "en": "Your coach can open the Day view on the coach link too, view only, without Still to log, Took it or + Add; injuries, supplements and the cycle show only when you share them.",
-  "zh": "你的教练也可以通过教练链接打开 Day 视图，只能查看，没有 Still to log、Took it 或 + Add；伤病、补剂和周期只在你共享时显示。"
+  "en": "<strong>Races and week</strong>: the season's period and its week (\"week 3 of 6\"), your next three races or goals with how many days and weeks are left, and this week's season goals against what you have logged so far.",
+  "zh": "<strong>Races and week</strong>：赛季的阶段及其第几周（\"week 3 of 6\"）、接下来的三场比赛或目标及剩余的天数和周数，以及本周的赛季目标与目前已记录内容的对比。"
+ },
+ "bb11864a75": {
+  "page": "instructions/index.html",
+  "en": "<strong>Sickness</strong> and <strong>Injuries</strong>, at the bottom and only on a day where you logged them: the symptoms and effect (change them there), and each injury's check-in with a link to All injuries.",
+  "zh": "<strong>Sickness</strong> 和 <strong>Injuries</strong>，位于底部，只在你记录了它们的日子显示：症状和影响（可在此修改），以及每个伤病的打卡和 All injuries 链接。"
+ },
+ "191104dbf2": {
+  "page": "instructions/index.html",
+  "en": "Your coach can open the Day view on the coach link too, view only (only the buttons that are on), without Still to log, Took it or + Add; injuries, supplements and the cycle show only when you share them.",
+  "zh": "你的教练也可以通过教练链接打开 Day 视图，只能查看（只显示已打开的按钮），没有 Still to log、Took it 或 + Add；伤病、补剂和周期只在你共享时显示。"
  },
  "afcff1e422": {
   "page": "instructions/index.html",
@@ -6364,10 +6389,10 @@
   "en": "<strong>Merged with what is already there.</strong> If an activity already covers that time (e.g. COROS synced it, or the Recorder saved it), the new files are added to it instead of creating a second one. If every file is already in it, the result is \"already imported\".",
   "zh": "<strong>与已有内容合并。</strong>如果已有活动覆盖了这段时间（例如 COROS 已同步，或记录器已保存），新文件会加入其中，而不是再创建一个。如果所有文件都已在其中，结果为 “already imported”。"
  },
- "2c3be1b3e4": {
+ "4dbb69069a": {
   "page": "instructions/index.html",
-  "en": "<strong>Matched to a card.</strong> If the activity has no Training card yet, the app looks for one you wrote yourself within a day of it that has no file yet. A card matches when its time window overlaps the activity or starts within 15 minutes of it. The card's window is its start and end, or its start + the time you entered, or 30 min after its last DATA point, or 12 hours if nothing else is known.",
-  "zh": "<strong>与卡片匹配。</strong>如果活动还没有训练卡片，应用会查找你自己在其前后一天内写的、还没有文件的卡片。当卡片的时间窗口与活动重叠，或在活动开始前后 15 分钟内开始时，即视为匹配。卡片的时间窗口为其开始和结束时间，或开始时间 + 你输入的时长，或其最后一个 DATA 点之后 30 分钟，如果没有其他信息则为 12 小时。"
+  "en": "<strong>Matched to a card.</strong> If the activity has no Training card yet, the app looks for one you wrote yourself within a day of it that has no file yet. A card matches when its time window overlaps the activity or starts within 15 minutes of it, and it is not of a clearly different sport (a bike ride never goes on a Run or Gym card; a card without a sport, Others, or Mountain on either side still matches). The card's window is its start and end, or its start + the time you entered, or 30 min after its last DATA point, or 12 hours if nothing else is known.",
+  "zh": "<strong>与卡片匹配。</strong>如果活动还没有训练卡片，应用会查找你自己在其前后一天内写的、还没有文件的卡片。当卡片的时间窗口与活动重叠，或在活动开始前后 15 分钟内开始，且运动项目没有明显不同时，即视为匹配（骑行永远不会归到 Run 或 Gym 卡片上；没有运动项目的卡片、Others，或任一方为 Mountain 时仍可匹配）。卡片的时间窗口为其开始和结束时间，或开始时间 + 你输入的时长，或其最后一个 DATA 点之后 30 分钟，如果没有其他信息则为 12 小时。"
  },
  "7d6a6af991": {
   "page": "instructions/index.html",
@@ -6424,10 +6449,10 @@
   "en": "Sleep",
   "zh": "睡眠"
  },
- "974401618f": {
+ "52f1b9a32f": {
   "page": "instructions/index.html",
-  "en": "Fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best); <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value; sick; injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>night temperature</strong> (°C, in Data); <strong>deep, light, REM and awake</strong> time, <strong>breathing rate</strong> and <strong>watch stress</strong> (0–100, the watch's, not your 1–5 stress), filled by COROS and shown only when there is a value; <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> and <strong>visceral fat</strong> (in Data, filled by a Withings body-composition scale, shown only when there is a value); <strong>Period</strong>, <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), <strong>Ovulation test (LH)</strong> and <strong>Cycle symptoms</strong>, shown when <strong>sex</strong> in My profile is set to Female",
-  "zh": "入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会跨午夜填入睡眠时长（你仍可自己输入睡眠时长）；精力、肌肉新鲜度和动力（1–5，1 = 最差，5 = 最好）；<strong>压力</strong>（1–5，1 = 无压力，5 = 压力很大 — 唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence：旧卡片保留并显示其 Confidence 值；生病；伤病（每个未愈伤病的打卡：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>夜间体温</strong>（°C，在 Data 中）；<strong>深睡、浅睡、REM 和清醒</strong>时间、<strong>呼吸频率</strong>和<strong>手表压力</strong>（0–100，来自手表，不是你自己的 1–5 压力评分），由 COROS 填写，只在有数值时显示；<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>和<strong>内脏脂肪</strong>（在 Data 中，由 Withings 身体成分秤填写，只在有数值时显示）；<strong>Period</strong>、<strong>Period pain</strong>（0 None · 1 Mild · 2 Moderate · 3 Severe）、<strong>Ovulation test (LH)</strong> 和 <strong>Cycle symptoms</strong>，在 My profile 中<strong>性别</strong>设为女性时显示"
+  "en": "First energy, muscle freshness and motivation (1–5, 1 = worst, 5 = best) and <strong>stress</strong> (1–5, 1 = no stress, 5 = very stressed — the one scale where higher is worse). Stress replaced Confidence on 27 Nov 2026: older cards keep and show their Confidence value. Then fell asleep and woke up (HH:MM; typing 2330 gives 23:30), which fill the sleep time across midnight (you can still type the sleep time yourself); sick, with its <strong>effect on training</strong> (As planned / Reduced / Stopped); <strong>travelling</strong> and <strong>away from home</strong> (set by the Day view's buttons, shown when on); data; environment, with an <strong>All day</strong> box for time at altitude (24:00: living or sleeping high, or a whole day in a hypoxic tent); poop &amp; pee; then injuries (a check-in for each open injury: pain 0–10, As planned / Adjusted / Stopped, treatment, or + New injury); <strong>night temperature</strong> (°C, in Data); <strong>deep, light, REM and awake</strong> time, <strong>breathing rate</strong> and <strong>watch stress</strong> (0–100, the watch's, not your 1–5 stress), filled by COROS and shown only when there is a value; <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> and <strong>visceral fat</strong> (in Data, filled by a Withings body-composition scale, shown only when there is a value); <strong>Period</strong>, <strong>Period pain</strong> (0 None · 1 Mild · 2 Moderate · 3 Severe), <strong>Ovulation test (LH)</strong> and <strong>Cycle symptoms</strong>, shown when <strong>sex</strong> in My profile is set to Female",
+  "zh": "首先是精力、肌肉新鲜度和动力（1–5，1 = 最差，5 = 最好）以及<strong>压力</strong>（1–5，1 = 无压力，5 = 压力很大 — 唯一一个越高越差的量表）。2026 年 11 月 27 日起压力取代了 Confidence：旧卡片保留并显示其 Confidence 值。然后是入睡和醒来时间（HH:MM；输入 2330 即为 23:30），会跨午夜填入睡眠时长（你仍可自己输入睡眠时长）；生病，及其<strong>对训练的影响</strong>（As planned / Reduced / Stopped）；<strong>旅行中</strong>和<strong>不在家</strong>（由 Day 视图的按钮设置，打开时显示）；数据；环境，在海拔停留时间处有 <strong>All day</strong> 勾选框（24:00：住在或睡在高海拔，或整天在低氧帐篷中）；大小便；然后是伤病（每个未愈伤病的打卡：疼痛 0–10、As planned / Adjusted / Stopped、治疗，或 + New injury）；<strong>夜间体温</strong>（°C，在 Data 中）；<strong>深睡、浅睡、REM 和清醒</strong>时间、<strong>呼吸频率</strong>和<strong>手表压力</strong>（0–100，来自手表，不是你自己的 1–5 压力评分），由 COROS 填写，只在有数值时显示；<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>和<strong>内脏脂肪</strong>（在 Data 中，由 Withings 身体成分秤填写，只在有数值时显示）；<strong>Period</strong>、<strong>Period pain</strong>（0 None · 1 Mild · 2 Moderate · 3 Severe）、<strong>Ovulation test (LH)</strong> 和 <strong>Cycle symptoms</strong>，在 My profile 中<strong>性别</strong>设为女性时显示"
  },
  "959f272843": {
   "page": "instructions/index.html",
@@ -6459,10 +6484,10 @@
   "en": "Also on every entry",
   "zh": "每条记录还包括"
  },
- "36112e3c84": {
+ "b01d24537d": {
   "page": "instructions/index.html",
-  "en": "Environment (altitude and time at altitude, temperature and time in heat); poop &amp; pee (Bristol stool chart, urine color); data (weight, fat %, HR, HRV, Lactate, sO2, RPE, Tº, supplement / medication, custom data, etc.); notes",
-  "zh": "环境（海拔及在该海拔的时间、温度及在高温中的时间）；大小便（布里斯托大便分类法、尿液颜色）；数据（体重、体脂 %、心率、HRV、乳酸、sO2、RPE、体温、补剂 / 药物、自定义数据等）；备注"
+  "en": "Environment (altitude and time at altitude, temperature and time in heat; on Training cards each time has an <strong>All session</strong> box that takes the session's duration, on Sleep cards time at altitude has <strong>All day</strong>; the altitude can be a simulated one, a hypoxic tent or room, and it counts in the O2 Load); poop &amp; pee (Bristol stool chart, urine color); data (weight, fat %, HR, HRV, Lactate, sO2, RPE, Tº, supplement / medication, custom data, etc.); notes",
+  "zh": "环境（海拔及在该海拔的时间、温度及在高温中的时间；在 Training 卡片上，每个时间都有一个 <strong>All session</strong> 勾选框，取训练的时长；在 Sleep 卡片上，海拔停留时间有 <strong>All day</strong>；海拔可以是模拟海拔、低氧帐篷或低氧房间，并计入 O2 Load）；大小便（布里斯托大便分类法、尿液颜色）；数据（体重、体脂 %、心率、HRV、乳酸、sO2、RPE、体温、补剂 / 药物、自定义数据等）；备注"
  },
  "aea1fb14b3": {
   "page": "instructions/index.html",
