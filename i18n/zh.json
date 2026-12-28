@@ -3939,10 +3939,10 @@
   "en": "Training context",
   "zh": "训练背景"
  },
- "94917d48f8": {
+ "c1cc3fdfd9": {
   "page": "instructions/index.html",
-  "en": "<strong>Training environments</strong>: where you train (terrain, altitude, climate, season, what you can reach from home). <strong>Tools for training</strong>: what you have access to (treadmill, gym, bike, sensors, altitude or heat set-ups…). <strong>Tools for recovery</strong>: what you use to recover (sauna, cold water, massage, compression, sleep aids…)",
-  "zh": "<strong>Training environments</strong>（训练环境）：你在哪里训练（地形、海拔、气候、季节、从家出发能到达的地方）。<strong>Tools for training</strong>（训练工具）：你能用到的设施（跑步机、健身房、自行车、传感器、高原或热适应设备……）。<strong>Tools for recovery</strong>（恢复工具）：你用来恢复的手段（桑拿、冷水、按摩、加压、助眠……）"
+  "en": "<strong>Training environments</strong>: where you train (terrain, altitude, climate, season, what you can reach from home). <strong>Tools for training</strong>: what you have access to (treadmill, gym, bike, sensors, altitude or heat set-ups…). <strong>Tools for recovery</strong>: what you use to recover (sauna, cold water, massage, compression, sleep aids…). <strong>Home altitude</strong> (a reference only, it never adds altitude to your log) and <strong>My training places</strong> (name + the altitude you sleep at; + Add a place), offered by the Day view's Away button",
+  "zh": "<strong>Training environments</strong>（训练环境）：你在哪里训练（地形、海拔、气候、季节、从家出发能到达的地方）。<strong>Tools for training</strong>（训练工具）：你能用到的设施（跑步机、健身房、自行车、传感器、高原或热适应设备……）。<strong>Tools for recovery</strong>（恢复工具）：你用来恢复的手段（桑拿、冷水、按摩、加压、助眠……）。<strong>Home altitude</strong>（家的海拔，仅作参考，绝不会给你的日志添加海拔）和 <strong>My training places</strong>（训练地点：名称 + 你睡觉处的海拔；+ Add a place），供 Day 视图的 Away 按钮选择"
  },
  "4758b6e897": {
   "page": "instructions/index.html",
@@ -6189,10 +6189,10 @@
   "en": "<strong>Day</strong> shows one day on one page: how you slept, what is planned and done, the weather, your food, your body and what is still to log. Open it with <strong>Day</strong> beside Week and Month (<strong>‹ ›</strong> moves one day), or tap a day's number in the Week view. On a phone the Log opens on today's Day view until you choose another period. To open the app on it, choose <strong>Training · Today</strong> in Account → <strong>Open the app on</strong>. It works the same in the Plan.",
   "zh": "<strong>Day</strong> 把一天放在一页上：你睡得怎样、计划和已完成的内容、天气、饮食、身体状况以及还待记录的内容。在 Week 和 Month 旁点 <strong>Day</strong> 打开（<strong>‹ ›</strong> 每次移动一天），或在 Week 视图中点某天的日期数字。在手机上，日志默认打开今天的 Day 视图，直到你选择其他时段。要让应用打开时就显示它，在 Account → <strong>Open the app on</strong> 中选择 <strong>Training · Today</strong>。在 Plan 中用法相同。"
  },
- "4e75abe6ca": {
+ "837dc1445b": {
   "page": "instructions/index.html",
-  "en": "<strong>Four buttons on top</strong> say what kind of day it is: <strong>Travelling</strong> (car and plane), <strong>Away</strong> from home (globe), <strong>Sick</strong> and <strong>Injury</strong>. <strong>Travelling</strong> and <strong>Away</strong> turn on with a tap (the button is filled in) and off with another. They are saved on a card of the day: the one that already has it, else the day's Sleep card, else a small Other card holding only these (it is not listed in the day, and goes when you turn everything off).",
-  "zh": "<strong>顶部的四个按钮</strong>说明这是怎样的一天：<strong>Travelling</strong>（汽车和飞机）、<strong>Away</strong>（不在家，地球图标）、<strong>Sick</strong> 和 <strong>Injury</strong>。<strong>Travelling</strong> 和 <strong>Away</strong> 点一下即打开（按钮变为填充），再点一下关闭。它们保存在当天的一张卡片上：已经有该项的卡片，否则为当天的 Sleep 卡片，否则为一张只包含这些内容的小 Other 卡片（它不会在当天列出，全部关闭后即删除）。"
+  "en": "<strong>Four buttons on top</strong> say what kind of day it is: <strong>Travelling</strong> (car and plane), <strong>Away</strong> from home (globe), <strong>Sick</strong> and <strong>Injury</strong>. <strong>Travelling</strong> turns on with a tap (the button is filled in) and off with another. <strong>Away</strong> opens a menu of <strong>My training places</strong> (set in My profile → Training context, each with the altitude you sleep at), <strong>Other place</strong> and <strong>Not away</strong>; a place from 1000 m adds its altitude, all day, to the day's Sleep card, so the O2 Load counts it. They are saved on a card of the day: the one that already has it, else the day's Sleep card, else a small Other card holding only these (it is not listed in the day, and goes when you turn everything off).",
+  "zh": "<strong>顶部的四个按钮</strong>说明这是怎样的一天：<strong>Travelling</strong>（汽车和飞机）、<strong>Away</strong>（不在家，地球图标）、<strong>Sick</strong> 和 <strong>Injury</strong>。<strong>Travelling</strong> 点一下即打开（按钮变为填充），再点一下关闭。<strong>Away</strong> 打开一个菜单，列出 <strong>My training places</strong>（在 My profile → Training context 中设置，每个都带你睡觉处的海拔）、<strong>Other place</strong> 和 <strong>Not away</strong>；海拔 1000 m 以上的地点会把其海拔全天加到当天的 Sleep 卡片上，因此计入 O2 Load。它们保存在当天的一张卡片上：已经有该项的卡片，否则为当天的 Sleep 卡片，否则为一张只包含这些内容的小 Other 卡片（它不会在当天列出，全部关闭后即删除）。"
  },
  "7d8ce86849": {
   "page": "instructions/index.html",
@@ -6204,15 +6204,15 @@
   "en": "<strong>Injury</strong> opens the day's injuries: a check-in for each open one, or + New injury. Its effect uses the same colours (As planned green, Adjusted orange, Stopped red).",
   "zh": "<strong>Injury</strong> 打开当天的伤病：为每个未愈的伤病打卡，或 + New injury。其影响使用相同的颜色（As planned 绿色、Adjusted 橙色、Stopped 红色）。"
  },
- "0fdfd3b0c2": {
+ "249add1865": {
   "page": "instructions/index.html",
-  "en": "The day after (today and yesterday only), the app asks: <strong>Still sick?</strong> (Yes = the same symptoms), <strong>Still away?</strong> and <strong>Still injured?</strong> for each open injury (Yes = a check-in, <strong>No, resolved</strong> = resolved the day before).",
-  "zh": "第二天（仅限今天和昨天），应用会问：<strong>Still sick?</strong>（Yes = 相同的症状）、<strong>Still away?</strong>，以及对每个未愈伤病问 <strong>Still injured?</strong>（Yes = 一次打卡，<strong>No, resolved</strong> = 前一天已痊愈）。"
+  "en": "The day after (today and yesterday only), the app asks: <strong>Still sick?</strong> (Yes = the same symptoms), <strong>Still away?</strong> (or \"Still in Font Romeu?\", which gives the new day the same place and altitude) and <strong>Still injured?</strong> for each open injury (Yes = a check-in, <strong>No, resolved</strong> = resolved the day before).",
+  "zh": "第二天（仅限今天和昨天），应用会问：<strong>Still sick?</strong>（Yes = 相同的症状）、<strong>Still away?</strong>（或 \"Still in Font Romeu?\"，新的一天沿用相同的地点和海拔），以及对每个未愈伤病问 <strong>Still injured?</strong>（Yes = 一次打卡，<strong>No, resolved</strong> = 前一天已痊愈）。"
  },
- "82dd1ec15f": {
+ "7a4192042f": {
   "page": "instructions/index.html",
-  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness, and the green <strong>Open the Sleep card</strong> button opens it. No Sleep card yet: <strong>Log your sleep</strong>.",
-  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态，绿色的 <strong>Open the Sleep card</strong> 按钮可打开该卡片。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。"
+  "en": "<strong>Morning</strong>: the day's Sleep card. When you fell asleep and woke up against your usual times, the sleep stages, and tiles for heart, sleep, body and how you feel. Each tile has an arrow against the mean of the <strong>5 days before</strong>: green when better, red when worse, = when about the same (it needs at least 3 values). Night and morning HR / HRV are kept apart. A line under the tiles sums up your readiness, and the green <strong>Open the Sleep card</strong> button opens it. No Sleep card yet: <strong>Log your sleep</strong>. <strong>Hypoxia</strong> (a tent or a room): type the altitude and the time (the night's sleep is offered) and Save; it goes in the Sleep card's environmental stimuli and replaces the place's altitude for that day. <strong>No hypoxia</strong> brings the place back.",
+  "zh": "<strong>早晨</strong>：当天的 Sleep 卡片。入睡和醒来时间与你平常时间的对比、睡眠阶段，以及心脏、睡眠、身体和自我感受的小卡片。每个小卡片都有一个箭头，与<strong>前 5 天</strong>的平均值比较：变好为绿色，变差为红色，基本相同为 =（至少需要 3 个数值）。夜间和晨间的 HR / HRV 分开显示。小卡片下方一行概括你的准备状态，绿色的 <strong>Open the Sleep card</strong> 按钮可打开该卡片。还没有 Sleep 卡片时：<strong>Log your sleep</strong>。<strong>Hypoxia</strong>（低氧帐篷或低氧房间）：输入海拔和时间（会提供当晚的睡眠时长），然后 Save；它记入 Sleep 卡片的环境刺激，并在当天取代所在地点的海拔。<strong>No hypoxia</strong> 恢复地点的海拔。"
  },
  "67a5a29b66": {
   "page": "instructions/index.html",
@@ -6313,6 +6313,26 @@
   "page": "instructions/index.html",
   "en": "Tap a dot, a track or a numbered dot to list its cards (date, time, sport · terrain, description, duration). Tap one to open the card; ↗ opens its Visualizer.",
   "zh": "点圆点、轨迹或带数字的圆点，即可列出其卡片（日期、时间、运动项目 · 地形、描述、时长）。点其中一张可打开卡片；↗ 打开其可视化工具。"
+ },
+ "ca1ff75c8b": {
+  "page": "instructions/index.html",
+  "en": "<strong>Heatmap.</strong> Above the map, switch <strong>Dots</strong> to <strong>Heatmap</strong> (your choice is remembered) to draw every track of the cards found at once, at every zoom, on a grey map: where you pass more often, the lines get stronger. Choose the colours:",
+  "zh": "<strong>热力图。</strong>在地图上方，把 <strong>Dots</strong> 切换为 <strong>Heatmap</strong>（你的选择会被记住），即可在灰色地图上、在任何缩放级别一次画出所找到卡片的全部轨迹：你经过越多的地方，线条越浓。选择颜色："
+ },
+ "7ea6aa92a5": {
+  "page": "instructions/index.html",
+  "en": "<strong>Heat</strong>: from orange (one pass, so a route you did only once is easy to see) to deep wine (25 passes or more). It is the first choice when your filters picked one sport, or none.",
+  "zh": "<strong>Heat</strong>：从橙色（经过一次，因此只走过一次的路线也很容易看到）到深酒红色（经过 25 次或更多）。当你的筛选只选了一项运动或没有选运动时，默认用它。"
+ },
+ "2573adcc20": {
+  "page": "instructions/index.html",
+  "en": "<strong>By sport</strong>: each place in the colour of the sport you did most there, darker with more passes. It is the first choice when you picked several sports.",
+  "zh": "<strong>By sport</strong>：每个地方用你在那里做得最多的运动的颜色，经过越多颜色越深。当你选了多项运动时，默认用它。"
+ },
+ "1febbf2487": {
+  "page": "instructions/index.html",
+  "en": "A key under the map explains the colours. The tracks load once for all the cards found (\"Loading the tracks: n / N…\"). Tap the map to zoom in; from close enough (zoom 14), a tap lists the cards whose track passes there.",
+  "zh": "地图下方的图例说明颜色。所有找到的卡片的轨迹只加载一次（\"Loading the tracks: n / N…\"）。点地图可放大；放大到足够近时（缩放级别 14），点一下会列出轨迹经过那里的卡片。"
  },
  "7a642afd79": {
   "page": "instructions/index.html",
@@ -6484,10 +6504,10 @@
   "en": "Also on every entry",
   "zh": "每条记录还包括"
  },
- "b01d24537d": {
+ "a20e127326": {
   "page": "instructions/index.html",
-  "en": "Environment (altitude and time at altitude, temperature and time in heat; on Training cards each time has an <strong>All session</strong> box that takes the session's duration, on Sleep cards time at altitude has <strong>All day</strong>; the altitude can be a simulated one, a hypoxic tent or room, and it counts in the O2 Load); poop &amp; pee (Bristol stool chart, urine color); data (weight, fat %, HR, HRV, Lactate, sO2, RPE, Tº, supplement / medication, custom data, etc.); notes",
-  "zh": "环境（海拔及在该海拔的时间、温度及在高温中的时间；在 Training 卡片上，每个时间都有一个 <strong>All session</strong> 勾选框，取训练的时长；在 Sleep 卡片上，海拔停留时间有 <strong>All day</strong>；海拔可以是模拟海拔、低氧帐篷或低氧房间，并计入 O2 Load）；大小便（布里斯托大便分类法、尿液颜色）；数据（体重、体脂 %、心率、HRV、乳酸、sO2、RPE、体温、补剂 / 药物、自定义数据等）；备注"
+  "en": "Environment (altitude and time at altitude, temperature and time in heat; on Training cards each time has an <strong>All session</strong> box that takes the session's duration, on Sleep cards time at altitude has <strong>All day</strong>; the altitude can be a simulated one, a hypoxic tent or room, and it counts in the O2 Load; a day with an All day card counts only the hours its other cards do not. An imported file spending 15 min or more above 1500 m fills a Training card's Altitude with its highest point, never the time at altitude (the O2 Load reads the file); typing a higher altitude with a time marks a session in hypoxia. For files imported from 28 Dec 2026, the weather at the end of the session fills an empty Tº and humidity, never the time in heat); poop &amp; pee (Bristol stool chart, urine color); data (weight, fat %, HR, HRV, Lactate, sO2, RPE, Tº, supplement / medication, custom data, etc.); notes",
+  "zh": "环境（海拔及在该海拔的时间、温度及在高温中的时间；在 Training 卡片上，每个时间都有一个 <strong>All session</strong> 勾选框，取训练的时长；在 Sleep 卡片上，海拔停留时间有 <strong>All day</strong>；海拔可以是模拟海拔、低氧帐篷或低氧房间，并计入 O2 Load；有 All day 卡片的日子只计其他卡片未计的小时。导入的文件若在 1500 m 以上停留 15 分钟或更久，会把 Training 卡片的 Altitude 填为其最高点，但绝不填海拔停留时间（O2 Load 读取文件本身）；输入更高的海拔并加上时间，即表示一次低氧训练。对于 2026 年 12 月 28 日起导入的文件，训练结束时的天气会填入空着的 Tº 和湿度，但绝不填高温时间）；大小便（布里斯托大便分类法、尿液颜色）；数据（体重、体脂 %、心率、HRV、乳酸、sO2、RPE、体温、补剂 / 药物、自定义数据等）；备注"
  },
  "aea1fb14b3": {
   "page": "instructions/index.html",
