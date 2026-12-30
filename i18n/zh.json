@@ -5849,10 +5849,10 @@
   "en": "On the white body, one <strong>chip per focus</strong> (for example <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#000;color:#fff;font-weight:600;font-size:.9em\">🏁 Race</span> <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#880D1E;color:#fff;font-weight:600;font-size:.9em\">VO2max</span>).",
   "zh": "白色卡片主体上，<strong>每个训练重点一个标签</strong>（例如 <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#000;color:#fff;font-weight:600;font-size:.9em\">🏁 Race</span> <span style=\"display:inline-block;padding:1px 8px;border-radius:999px;background:#880D1E;color:#fff;font-weight:600;font-size:.9em\">VO2max</span>）。"
  },
- "fbba4e0c29": {
+ "8bbb3aa76f": {
   "page": "instructions/index.html",
-  "en": "Duration · distance · elevation · feel, then the first line of the description.",
-  "zh": "时长 · 距离 · 爬升 · 感受，然后是描述的第一行。"
+  "en": "Duration · distance · elevation · feel, then the card's <strong>name</strong> (\"Sovika, VO2max\"; without a name, the first line of the description).",
+  "zh": "时长 · 距离 · 爬升 · 感受，然后是卡片的<strong>名称</strong>（\"Sovika, VO2max\"；没有名称时显示描述的第一行）。"
  },
  "5307bbf5d1": {
   "page": "instructions/index.html",
@@ -6199,10 +6199,10 @@
   "en": "Month view",
   "zh": "月视图"
  },
- "afb4ede6c2": {
+ "4aecec302f": {
   "page": "instructions/index.html",
-  "en": "Month view keeps each card to one line. On a computer, a Training card is its sport-coloured bar with the terrain, then a coloured <strong>dot per focus</strong> before the first line of the description. On a phone, a Training card is only the bar, with the focus emojis and up to two focus dots; tap a day to open its week. The session profile is shown only in the Week view. On a computer the week column is there too, with smaller day bars; on a phone the Month view has no week column.",
-  "zh": "月视图中每张卡片只占一行。在电脑上，Training 卡片是带地形名称的运动颜色横条，然后在描述第一行前每个训练重点显示一个彩色<strong>圆点</strong>。在手机上，Training 卡片只是一根横条，带训练重点的表情符号和最多两个重点圆点；点某一天可打开那一周。训练剖面图只在周视图中显示。电脑上月视图也有周栏，每日柱较小；手机上的月视图没有周栏。"
+  "en": "Month view keeps each card to one line. On a computer, a Training card is its sport-coloured bar with the terrain, then a coloured <strong>dot per focus</strong> before the card's name (else the first line of the description). On a phone, a Training card is only the bar, with the focus emojis and up to two focus dots; tap a day to open its week. The session profile is shown only in the Week view. On a computer the week column is there too, with smaller day bars; on a phone the Month view has no week column.",
+  "zh": "月视图中每张卡片只占一行。在电脑上，Training 卡片是带地形的运动颜色条，后面是每个训练重点一个彩色<strong>圆点</strong>，再是卡片名称（否则显示描述的第一行）。在手机上，Training 卡片只有颜色条，带训练重点表情符号和最多两个圆点；点某一天可打开该周。训练剖面只在周视图中显示。电脑上也有周栏，日条较小；手机的月视图没有周栏。"
  },
  "71929faf91": {
   "page": "instructions/index.html",
@@ -8088,6 +8088,71 @@
   "page": "instructions/index.html",
   "en": "A ride merged from the watch and two muscle-oxygen sensors; each graph shows current, average, max and min.",
   "zh": "由手表和两个肌氧传感器合并的一次骑行；每张图显示当前值、平均值、最大值和最小值。"
+ },
+ "d715b32076": {
+  "page": "instructions/index.html",
+  "en": "Session description",
+  "zh": "训练描述"
+ },
+ "58a12762fb": {
+  "page": "instructions/index.html",
+  "en": "Above Time in zones, the <strong>Session</strong> card sums up the whole activity in one line, for example \"20′ warm-up easy · 2 × 700 m uphill threshold · downhills easy\", \"10 × 3′ VO2max on the flat\" or \"50′ easy and tempo, flat\". It works for Run, Ski and Bike, from heart rate (else GAP or power) and your zones in My profile.",
+  "zh": "在 Time in zones 上方，<strong>Session</strong> 卡片用一行概括整个活动，例如 \"20′ warm-up easy · 2 × 700 m uphill threshold · downhills easy\"、\"10 × 3′ VO2max on the flat\" 或 \"50′ easy and tempo, flat\"。适用于 Run、Ski 和 Bike，依据心率（否则 GAP 或功率）以及 My profile 中的区间。"
+ },
+ "dcc8251e60": {
+  "page": "instructions/index.html",
+  "en": "It finds the <strong>climbs and descents</strong>, lifts (left out), clear <strong>repetitions</strong>, the warm-up and cool-down, and hard <strong>efforts inside flat parts</strong> (tempo from 10 min, threshold or VO2max from 3 min).",
+  "zh": "它会识别<strong>上坡和下坡</strong>、缆车（不计入）、明确的<strong>重复组</strong>、热身和放松，以及<strong>平路中的高强度段</strong>（tempo 至少 10 分钟，threshold 或 VO2max 至少 3 分钟）。"
+ },
+ "ab6dfd5331": {
+  "page": "instructions/index.html",
+  "en": "Each part gets an intensity: Z1–Z2 <strong>easy</strong>, Z3 <strong>tempo</strong>, Z4 <strong>threshold</strong>, Z5 <strong>VO2max</strong>. Similar climbs in a row are grouped (\"easy to tempo\", \"easy, last one tempo\").",
+  "zh": "每一段都有强度：Z1–Z2 <strong>easy</strong>、Z3 <strong>tempo</strong>、Z4 <strong>threshold</strong>、Z5 <strong>VO2max</strong>。连续相似的爬坡会合并（\"easy to tempo\"、\"easy, last one tempo\"）。"
+ },
+ "d9e6a3aaf1": {
+  "page": "instructions/index.html",
+  "en": "<strong>How it was read</strong> lists the parts with their start, time and intensity; tap one to zoom the graphs and map to it.",
+  "zh": "<strong>How it was read</strong> 列出各段的开始时间、时长和强度；点一段即可把图表和地图缩放到该段。"
+ },
+ "7423cda99b": {
+  "page": "instructions/index.html",
+  "en": "A long activity is first read from its preview, so the line can change a little once the full data has loaded.",
+  "zh": "长时间活动先从预览数据读取，完整数据加载后这一行可能略有变化。"
+ },
+ "ff42dad6d2": {
+  "page": "instructions/index.html",
+  "en": "<strong>Name and description of the card.</strong> A Training card made from an activity gets them by itself:",
+  "zh": "<strong>卡片的名称和描述。</strong>由活动生成的 Training 卡片会自动获得："
+ },
+ "ecb5f27fbe": {
+  "page": "instructions/index.html",
+  "en": "<strong>Name</strong> (the first field of the Training section): the place and the key work, \"Sovika, VO2max\". The place is a saved summit, else a segment, else a named peak near the highest point, else the area of the start. The key work is the hardest intensity done for a significant time, not the longest: VO2max from 5 min, Threshold from 8 min (both at least 5 % of the session), Tempo from 15 min and 15 %, else Endurance. So 10 × 400 m in a 2 h run is VO2max. Indoor sessions get the work alone; Gym is \"Gym\".",
+  "zh": "<strong>Name</strong>（Training 部分的第一个字段）：地点加主要训练内容，如 \"Sovika, VO2max\"。地点依次取已保存的山顶、路段、最高点附近有名字的山峰，否则取起点所在区域。主要训练内容是持续时间足够长的最高强度，而不是最长的那段：VO2max 至少 5 分钟，Threshold 至少 8 分钟（两者都至少占训练的 5 %），Tempo 至少 15 分钟且占 15 %，否则为 Endurance。所以 2 小时跑步中的 10 × 400 m 记为 VO2max。室内训练只写训练内容；Gym 记为 \"Gym\"。"
+ },
+ "d63d590a97": {
+  "page": "instructions/index.html",
+  "en": "<strong>Description</strong>: the Session line.",
+  "zh": "<strong>Description</strong>：即 Session 那一行。"
+ },
+ "2b9a66d780": {
+  "page": "instructions/index.html",
+  "en": "Both are yours to <strong>rewrite</strong>. Text you type is never changed, and once a card has a name the app no longer touches it, so a line you change or delete stays as you left it.",
+  "zh": "两者都可以由你<strong>改写</strong>。你输入的文字永远不会被更改；卡片一旦有了名称，应用就不再改动它，所以你修改或删除的内容会保持原样。"
+ },
+ "b2c4cf8826": {
+  "page": "instructions/index.html",
+  "en": "<strong>Rename</strong> the activity in the Visualizer or the card in the Log: the name is the same in both. Downloaded .fit and GPX files use the day and the name (\"20261225-kyrketaket-endurance.fit\").",
+  "zh": "在 Visualizer 中<strong>重命名</strong>活动，或在 Log 中重命名卡片：两处名称保持一致。下载的 .fit 和 GPX 文件使用日期加名称（\"20261225-kyrketaket-endurance.fit\"）。"
+ },
+ "0b1d0064f2": {
+  "page": "instructions/index.html",
+  "en": "Older activities are named in the background when you open the Log, newest first. Names the app wrote with the old rule (\"Sovika 4×70 m\") keep their place and lose the repetitions.",
+  "zh": "打开 Log 时，较早的活动会在后台按从新到旧的顺序命名。应用按旧规则写的名称（\"Sovika 4×70 m\"）保留地点，去掉重复组部分。"
+ },
+ "9397d23242": {
+  "page": "instructions/index.html",
+  "en": "<strong>Card</strong>, a button in the Visualizer's header under the messages, opens the activity's card in the Training log (on the coach link too, when Training is shared).",
+  "zh": "<strong>Card</strong> 是 Visualizer 标题栏中消息下方的按钮，可打开该活动在 Training 日志中的卡片（分享了 Training 时，教练链接上也有）。"
  },
  "2be44ed66d": {
   "page": "instructions/index.html",
