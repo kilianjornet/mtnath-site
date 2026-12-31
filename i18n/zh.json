@@ -3639,6 +3639,16 @@
   "en": "Starts again",
   "zh": "重新开始"
  },
+ "e15847e9d8": {
+  "page": "instructions/index.html",
+  "en": "⚠️ Risk check",
+  "zh": "⚠️ Risk check"
+ },
+ "48a2e39ab3": {
+  "page": "instructions/index.html",
+  "en": "At home, before start, on the mountain (see Risk check below)",
+  "zh": "在家、出发前、在山上（见下方“风险检查”）"
+ },
  "6733662c36": {
   "page": "instructions/index.html",
   "en": "<strong>Full screen (⛶)</strong> hides the app's menu bars, the panels and the profile: only the map and one row of buttons at the bottom of the screen stay (clear of the phone's camera): ✏️ / ✋, Follow trails / Straight line, ↶, ⋯, ◎, ⛶ and Layers. Tap ⛶ again (or Esc) to go back.",
@@ -3859,10 +3869,45 @@
   "en": "<strong>Marks</strong> — every mark along the route: 💧 Water · 🍌 Refuel/aid · 🏠 Shelter/hut · ⚠️ Danger · ❄️ Conditions · 📍 Info. Drag a mark to move it. A mark can hold <strong>photos</strong> (see below).",
   "zh": "<strong>Marks</strong> — 路线上的所有标记：💧 Water · 🍌 Refuel/aid · 🏠 Shelter/hut · ⚠️ Danger · ❄️ Conditions · 📍 Info。拖动标记即可移动。标记可以附带<strong>照片</strong>（见下文）。"
  },
- "5113e9989a": {
+ "d406edc073": {
   "page": "instructions/index.html",
-  "en": "<strong>Area</strong> — for the route's highest point: the avalanche bulletin (Varsom in Norway, EAWS links elsewhere), weather links (Yr, Windy, Meteoblue), conditions (regObs, xgeo snow maps, Skisporet, Camptocamp, Sentinel satellite, Strava heatmap) and a webcam map.",
-  "zh": "<strong>Area</strong>——针对路线的最高点：雪崩公告（挪威为 Varsom，其他地区为 EAWS 链接）、天气链接（Yr、Windy、Meteoblue）、路况（regObs、xgeo 积雪图、Skisporet、Camptocamp、Sentinel 卫星、Strava 热力图）和网络摄像头地图。"
+  "en": "<strong>Area</strong> — <strong>⚠️ Risk check</strong> on top (see below); then, for the route's highest point (or, with no route, where you are): the avalanche bulletin (Varsom in Norway, EAWS links elsewhere), weather links (Yr, Windy, Meteoblue), conditions (regObs, xgeo snow maps, Skisporet, Camptocamp, Sentinel satellite, Strava heatmap) and a webcam map.",
+  "zh": "<strong>Area</strong> — 顶部是 <strong>⚠️ Risk check</strong>（见下）；然后针对路线的最高点（没有路线时则针对你所在的位置）：雪崩公告（挪威为 Varsom，其他地区为 EAWS 链接）、天气链接（Yr、Windy、Meteoblue）、路况（regObs、xgeo 积雪地图、Skisporet、Camptocamp、Sentinel 卫星图、Strava 热力图）以及网络摄像头地图。"
+ },
+ "005990004e": {
+  "page": "instructions/index.html",
+  "en": "Risk check",
+  "zh": "风险检查"
+ },
+ "1708b31c06": {
+  "page": "instructions/index.html",
+  "en": "A checklist for the day of a mountain activity, in three steps: <strong>at home</strong>, <strong>before the start</strong> and <strong>on the mountain</strong>. Open it with <strong>⚠️ Risk check</strong> at the top of the <strong>Area</strong> panel, or from the map's <strong>⋯</strong> menu (in full screen too). It works with or without a route, with no signal, and on shared routes.",
+  "zh": "一份用于山地活动当天的检查清单，分三步：<strong>在家</strong>、<strong>出发前</strong>和<strong>在山上</strong>。可在 <strong>Area</strong> 面板顶部点 <strong>⚠️ Risk check</strong> 打开，或从地图的 <strong>⋯</strong> 菜单打开（全屏时也可以）。有无路线都能用，没有信号也能用，分享的路线上也能用。"
+ },
+ "5b666ceb7e": {
+  "page": "instructions/index.html",
+  "en": "<strong>1 At home</strong>: is the plan safe for the current conditions and the team? Seven checks: topos and grades, local info (guides, rescue teams, huts), team capacities, escape routes, objective hazards (avalanches, crevasses, cornices, rockfall, weather, fall zones, rock quality, altitude), emergency gear and communications (mobile coverage, otherwise satellite or radio). Links open the conditions in Area, the avalanche bulletin and the slope layer on the map.",
+  "zh": "<strong>1 At home</strong>（在家）：这个计划对当前条件和团队来说安全吗？七项检查：线路图与难度、当地信息（向导、救援队、山屋）、团队能力、撤退路线、客观危险（雪崩、冰裂缝、雪檐、落石、天气、坠落区、岩石质量、海拔）、应急装备以及通讯（手机信号，否则用卫星或无线电）。链接可打开 Area 中的路况、雪崩公告和地图上的坡度图层。"
+ },
+ "fa2849742b": {
+  "page": "instructions/index.html",
+  "en": "<strong>2 Before start</strong>: has something changed? Team mindset, gear, and local conditions different from expected. Everything that was not OK or not answered at home is asked again here.",
+  "zh": "<strong>2 Before start</strong>（出发前）：有什么变化吗？团队心态、装备，以及与预期不同的当地条件。在家时不 OK 或未回答的每一项都会在这里再问一次。"
+ },
+ "9dd0493526": {
+  "page": "instructions/index.html",
+  "en": "<strong>3 On the mountain</strong>: look again each time something changes: environment, pace and fatigue, gear lost or broken, difficulty. <strong>Check again</strong> starts a new round; the earlier ones stay listed with their time.",
+  "zh": "<strong>3 On the mountain</strong>（在山上）：每当情况变化时再看一遍：环境、配速与疲劳、装备丢失或损坏、难度。<strong>Check again</strong> 开始新的一轮；之前的各轮连同时间都保留在列表中。"
+ },
+ "a0379c4924": {
+  "page": "instructions/index.html",
+  "en": "Answer each point, then <strong>you decide the level</strong>: <strong>Green</strong> (low risk, clear margins), <strong>Orange</strong> (changed factors: adjust the plan, use an escape or take extra care) or <strong>Red</strong> (high risk: abort). The step shows what that level asks for, e.g. on the mountain Green = continue and keep the margins, Orange = adapt the tactics or use the escape route, Red = turn back immediately. The app never picks a level for you. It lists what is not OK or not answered, and a Green is taken back if an answer later turns bad.",
+  "zh": "回答每一项后，<strong>由你决定等级</strong>：<strong>Green</strong>（低风险，余量充足）、<strong>Orange</strong>（因素有变：调整计划、使用撤退路线或格外小心）或 <strong>Red</strong>（高风险：中止）。每一步会显示该等级要求做什么，例如在山上：Green = 继续并保持余量，Orange = 调整战术或使用撤退路线，Red = 立即折返。应用从不替你选择等级。它会列出不 OK 或未回答的项目，如果之后某个回答变差，已选的 Green 会被撤回。"
+ },
+ "7c599cd4ee": {
+  "page": "instructions/index.html",
+  "en": "The answers are kept <strong>on this phone only</strong>, one check per route. A check started without a saved route moves to the route when you save it. <strong>New check</strong> starts again and deletes the answers. Always keep safety margins and talk openly with the whole team.",
+  "zh": "回答<strong>只保存在这部手机上</strong>，每条路线一份检查。在没有保存的路线时开始的检查，会在你保存路线时归入该路线。<strong>New check</strong> 重新开始并删除之前的回答。请始终保留安全余量，并与整个团队坦诚沟通。"
  },
  "c20adc4bf5": {
   "page": "instructions/index.html",
