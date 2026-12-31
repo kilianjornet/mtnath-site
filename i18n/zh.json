@@ -3484,10 +3484,20 @@
   "en": "Map toolbar",
   "zh": "地图工具栏"
  },
+ "1d8402bb4d": {
+  "page": "instructions/index.html",
+  "en": "The buttons used most stay on the map; the others are in the <strong>⋯</strong> menu. Every button is the same size (easy to hit with a thumb). On a phone there are no + / − buttons: zoom with two fingers.",
+  "zh": "最常用的按钮留在地图上，其余的在 <strong>⋯</strong> 菜单中。所有按钮大小相同（用拇指也容易点中）。手机上没有 + / − 按钮：用两根手指缩放。"
+ },
  "794145f030": {
   "page": "instructions/index.html",
   "en": "Button",
   "zh": "按钮"
+ },
+ "0fe3baa3b6": {
+  "page": "instructions/index.html",
+  "en": "One button for <strong>Draw</strong> and <strong>Move</strong>. Routes opens on the hand: taps on the map draw nothing. The button shows the mode it switches to: ✏️ while you move the map, ✋ while you draw or mark",
+  "zh": "<strong>Draw</strong> 和 <strong>Move</strong> 共用一个按钮。Routes 打开时为手形模式：点地图不会画线。按钮显示的是将切换到的模式：移动地图时显示 ✏️，画线或加标记时显示 ✋"
  },
  "86f6a95c11": {
   "page": "instructions/index.html",
@@ -3499,80 +3509,35 @@
   "en": "Tap the map or the profile to drop a mark (water, refuel, shelter, danger…)",
   "zh": "点地图或剖面图放置一个标记（水源、补给、避难所、危险……）"
  },
- "0fe3baa3b6": {
+ "b9dc114803": {
   "page": "instructions/index.html",
-  "en": "One button for <strong>Draw</strong> and <strong>Move</strong>. Routes opens on the hand: taps on the map draw nothing. The button shows the mode it switches to: ✏️ while you move the map, ✋ while you draw or mark",
-  "zh": "<strong>Draw</strong> 和 <strong>Move</strong> 共用一个按钮。Routes 打开时为手形模式：点地图不会画线。按钮显示的是将切换到的模式：移动地图时显示 ✏️，画线或加标记时显示 ✋"
- },
- "dda1d8520a": {
-  "page": "instructions/index.html",
-  "en": "🥾 Follow trails",
-  "zh": "🥾 Follow trails"
+  "en": "🥾 Follow trails / 📏 Straight line",
+  "zh": "🥾 Follow trails / 📏 Straight line"
  },
  "95e28fe1cf": {
   "page": "instructions/index.html",
   "en": "Snap between points along paths, or straight lines point to point",
   "zh": "在点与点之间沿小路吸附，或点对点直线连接"
  },
- "9d0526d0d3": {
+ "f154529e7e": {
   "page": "instructions/index.html",
-  "en": "Routing menu",
-  "zh": "路线规划菜单"
+  "en": "Undo (Ctrl+Z on a computer)",
+  "zh": "撤销（电脑上为 Ctrl+Z）"
  },
- "29dd111f93": {
+ "3fe892b881": {
   "page": "instructions/index.html",
-  "en": "Mountain trails · Trails + tracks · Shortest path",
-  "zh": "Mountain trails · Trails + tracks · Shortest path"
- },
- "aa60645595": {
-  "page": "instructions/index.html",
-  "en": "Undo / redo (Ctrl+Z on a computer)",
-  "zh": "撤销 / 重做（电脑上按 Ctrl+Z）"
- },
- "c5dbffb3ee": {
-  "page": "instructions/index.html",
-  "en": "Reverse direction",
-  "zh": "反转方向"
- },
- "e2080e640c": {
-  "page": "instructions/index.html",
-  "en": "Out and back (adds the way back)",
-  "zh": "往返（加上返程）"
- },
- "abd5d661a2": {
-  "page": "instructions/index.html",
-  "en": "Close the loop",
-  "zh": "闭合成环线"
- },
- "3f4b6deedb": {
-  "page": "instructions/index.html",
-  "en": "Clear route and marks",
-  "zh": "清除路线和标记"
+  "en": "The menu of the other route actions (below)",
+  "zh": "其他路线操作的菜单（见下）"
  },
  "11da584f53": {
   "page": "instructions/index.html",
   "en": "Go to my location, Compass marks phone direction",
   "zh": "定位到我的位置，指南针标出手机朝向"
  },
- "8b13779232": {
+ "1d9eed2e3f": {
   "page": "instructions/index.html",
-  "en": "Zoom to the route",
-  "zh": "缩放到路线"
- },
- "ba1b7e9f69": {
-  "page": "instructions/index.html",
-  "en": "⦿ Edit points",
-  "zh": "⦿ Edit points"
- },
- "d8826484ee": {
-  "page": "instructions/index.html",
-  "en": "Show route points so you can drag or delete them",
-  "zh": "显示路线点，以便拖动或删除"
- },
- "04b4e47d6d": {
-  "page": "instructions/index.html",
-  "en": "Full screen (the ✏️ / ✋ button stays there too)",
-  "zh": "全屏（✏️ / ✋ 按钮在全屏中也保留）"
+  "en": "Full screen (see below)",
+  "zh": "全屏（见下）"
  },
  "f055f18aea": {
   "page": "instructions/index.html",
@@ -3583,6 +3548,101 @@
   "page": "instructions/index.html",
   "en": "Choose the base map and overlays (see Map layers below)",
   "zh": "选择底图和叠加图层（见下文“地图图层”）"
+ },
+ "1b31d6b83d": {
+  "page": "instructions/index.html",
+  "en": "In the <strong>⋯</strong> menu:",
+  "zh": "<strong>⋯</strong> 菜单中："
+ },
+ "ecdda59aea": {
+  "page": "instructions/index.html",
+  "en": "Item",
+  "zh": "项目"
+ },
+ "93c4383efe": {
+  "page": "instructions/index.html",
+  "en": "↷ Redo",
+  "zh": "↷ Redo"
+ },
+ "78f9b0d6d4": {
+  "page": "instructions/index.html",
+  "en": "Redo what was undone (Ctrl+Shift+Z); the menu stays open, so you can redo several steps",
+  "zh": "重做已撤销的操作（Ctrl+Shift+Z）；菜单保持打开，可以连续重做多步"
+ },
+ "d7fd5dd6e8": {
+  "page": "instructions/index.html",
+  "en": "Routing profile",
+  "zh": "路线规划方式（Routing profile）"
+ },
+ "7c91b4f9d5": {
+  "page": "instructions/index.html",
+  "en": "Mountain trails · Trails + tracks · Shortest path (only while following trails)",
+  "zh": "Mountain trails · Trails + tracks · Shortest path（仅在沿小路时）"
+ },
+ "011bd77d6e": {
+  "page": "instructions/index.html",
+  "en": "⤢ Zoom to the route",
+  "zh": "⤢ Zoom to the route"
+ },
+ "71bf4d3746": {
+  "page": "instructions/index.html",
+  "en": "Shows the whole route",
+  "zh": "显示整条路线"
+ },
+ "ba1b7e9f69": {
+  "page": "instructions/index.html",
+  "en": "⦿ Edit points",
+  "zh": "⦿ Edit points"
+ },
+ "004120c2fb": {
+  "page": "instructions/index.html",
+  "en": "Show route points so you can drag or delete them (Hide points to stop)",
+  "zh": "显示路线点，以便拖动或删除（点 Hide points 停止）"
+ },
+ "725fac8c1e": {
+  "page": "instructions/index.html",
+  "en": "⇄ Reverse direction",
+  "zh": "⇄ Reverse direction"
+ },
+ "a4ede231ea": {
+  "page": "instructions/index.html",
+  "en": "The route the other way",
+  "zh": "路线反向"
+ },
+ "45325174cc": {
+  "page": "instructions/index.html",
+  "en": "↩︎ Out &amp; back",
+  "zh": "↩︎ Out &amp; back"
+ },
+ "976355071a": {
+  "page": "instructions/index.html",
+  "en": "Adds the way back",
+  "zh": "加上返程"
+ },
+ "d6b58543be": {
+  "page": "instructions/index.html",
+  "en": "⟲ Close the loop",
+  "zh": "⟲ Close the loop"
+ },
+ "a2bcccd685": {
+  "page": "instructions/index.html",
+  "en": "Back to the start",
+  "zh": "回到起点"
+ },
+ "8f3c7483dd": {
+  "page": "instructions/index.html",
+  "en": "🗑 Clear route and marks",
+  "zh": "🗑 Clear route and marks"
+ },
+ "d5eb48deb5": {
+  "page": "instructions/index.html",
+  "en": "Starts again",
+  "zh": "重新开始"
+ },
+ "6733662c36": {
+  "page": "instructions/index.html",
+  "en": "<strong>Full screen (⛶)</strong> hides the app's menu bars, the panels and the profile: only the map and one row of buttons at the bottom of the screen stay (clear of the phone's camera): ✏️ / ✋, Follow trails / Straight line, ↶, ⋯, ◎, ⛶ and Layers. Tap ⛶ again (or Esc) to go back.",
+  "zh": "<strong>全屏（⛶）</strong>会隐藏应用的菜单栏、面板和剖面图：只留下地图和屏幕底部的一排按钮（避开手机摄像头）：✏️ / ✋、Follow trails / Straight line、↶、⋯、◎、⛶ 和 Layers。再点 ⛶（或按 Esc）返回。"
  },
  "ecb5c4434b": {
   "page": "instructions/index.html",
@@ -3754,25 +3814,25 @@
   "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot.",
   "zh": "<strong>在雪崩地形中规划。</strong>开启 <strong>Slope (avalanche classes)</strong>，查看路线在哪里穿越或经过 30° 及以上的坡面下方——这是大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小块的陡坡会被平滑掉：请用它来做规划，而不是在现场做雪崩决策。"
  },
- "6be0874b0f": {
+ "f718d02c76": {
   "page": "instructions/index.html",
-  "en": "Tap <strong>✏️</strong> to start drawing (Routes opens on the hand) and choose a routing mode (Mountain trails for footpaths).",
-  "zh": "点 <strong>✏️</strong> 开始画线（Routes 打开时为手形模式），并选择路线模式（步道选 Mountain trails）。"
+  "en": "Tap <strong>✏️</strong> to start drawing (Routes opens on the hand). The routing profile is in the <strong>⋯</strong> menu: Mountain trails for footpaths.",
+  "zh": "点 <strong>✏️</strong> 开始绘制（Routes 打开时处于手形模式）。路线规划方式在 <strong>⋯</strong> 菜单中：步道选 Mountain trails。"
  },
  "61bbfff320": {
   "page": "instructions/index.html",
   "en": "Tap the start, then each turning point; the line follows trails between taps.",
   "zh": "点起点，然后点每个转折点；两次点击之间的线路会沿步道走。"
  },
- "7ca569d679": {
+ "c2d9a8c9d3": {
   "page": "instructions/index.html",
-  "en": "Fix mistakes with undo, or <strong>Edit points</strong> to move or delete a point.",
-  "zh": "用撤销修正错误，或用 <strong>Edit points</strong> 移动或删除某个点。"
+  "en": "Fix mistakes with undo, or <strong>⋯ → Edit points</strong> to move or delete a point.",
+  "zh": "用撤销修正错误，或用 <strong>⋯ → Edit points</strong> 移动或删除某个点。"
  },
- "f79e5220cd": {
+ "864672d45b": {
   "page": "instructions/index.html",
-  "en": "Use <strong>Out and back</strong> or <strong>Close the loop</strong> to finish the shape. You can also drop a GPX file on the map instead of drawing.",
-  "zh": "用 <strong>Out and back</strong> 或 <strong>Close the loop</strong> 完成路线形状。你也可以直接把 GPX 文件拖到地图上，而不必绘制。"
+  "en": "Use <strong>⋯ → Out &amp; back</strong> or <strong>Close the loop</strong> to finish the shape. You can also drop a GPX file on the map instead of drawing.",
+  "zh": "用 <strong>⋯ → Out &amp; back</strong> 或 <strong>Close the loop</strong> 完成路线形状。也可以把 GPX 文件拖到地图上，代替绘制。"
  },
  "e4e8b05174": {
   "page": "instructions/index.html",
