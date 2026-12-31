@@ -3884,10 +3884,10 @@
   "en": "A checklist for the day of a mountain activity, in three steps: <strong>at home</strong>, <strong>before the start</strong> and <strong>on the mountain</strong>. Open it with <strong>⚠️ Risk check</strong> at the top of the <strong>Area</strong> panel, or from the map's <strong>⋯</strong> menu (in full screen too). It works with or without a route, with no signal, and on shared routes.",
   "zh": "一份用于山地活动当天的检查清单，分三步：<strong>在家</strong>、<strong>出发前</strong>和<strong>在山上</strong>。可在 <strong>Area</strong> 面板顶部点 <strong>⚠️ Risk check</strong> 打开，或从地图的 <strong>⋯</strong> 菜单打开（全屏时也可以）。有无路线都能用，没有信号也能用，分享的路线上也能用。"
  },
- "5b666ceb7e": {
+ "ce03c857f9": {
   "page": "instructions/index.html",
-  "en": "<strong>1 At home</strong>: is the plan safe for the current conditions and the team? Seven checks: topos and grades, local info (guides, rescue teams, huts), team capacities, escape routes, objective hazards (avalanches, crevasses, cornices, rockfall, weather, fall zones, rock quality, altitude), emergency gear and communications (mobile coverage, otherwise satellite or radio). Links open the conditions in Area, the avalanche bulletin and the slope layer on the map.",
-  "zh": "<strong>1 At home</strong>（在家）：这个计划对当前条件和团队来说安全吗？七项检查：线路图与难度、当地信息（向导、救援队、山屋）、团队能力、撤退路线、客观危险（雪崩、冰裂缝、雪檐、落石、天气、坠落区、岩石质量、海拔）、应急装备以及通讯（手机信号，否则用卫星或无线电）。链接可打开 Area 中的路况、雪崩公告和地图上的坡度图层。"
+  "en": "<strong>1 At home</strong>: is the plan safe for the current conditions and the team? Seven checks: topos and grades, local info (guides, rescue teams, huts), team capacities (<strong>Yes / Limit / No</strong>), escape routes, objective hazards (avalanches, crevasses, cornices, rockfall, weather, fall zones, rock quality, altitude; <strong>Low / Some / High</strong>), emergency gear and communications (mobile coverage, otherwise satellite or radio). Links open the conditions in Area, the avalanche bulletin and the slope layer on the map.",
+  "zh": "<strong>1 At home</strong>（在家）：这个计划对当前条件和团队来说安全吗？七项检查：线路图与难度、当地信息（向导、救援队、山屋）、团队能力（<strong>Yes / Limit / No</strong>）、撤退路线、客观危险（雪崩、冰裂缝、雪檐、落石、天气、坠落区、岩石质量、海拔；<strong>Low / Some / High</strong>）、应急装备以及通讯（手机信号，否则用卫星或无线电）。链接可打开 Area 中的路况、雪崩公告和地图上的坡度图层。"
  },
  "fa2849742b": {
   "page": "instructions/index.html",
@@ -3899,15 +3899,25 @@
   "en": "<strong>3 On the mountain</strong>: look again each time something changes: environment, pace and fatigue, gear lost or broken, difficulty. <strong>Check again</strong> starts a new round; the earlier ones stay listed with their time.",
   "zh": "<strong>3 On the mountain</strong>（在山上）：每当情况变化时再看一遍：环境、配速与疲劳、装备丢失或损坏、难度。<strong>Check again</strong> 开始新的一轮；之前的各轮连同时间都保留在列表中。"
  },
- "a0379c4924": {
+ "be1263011d": {
   "page": "instructions/index.html",
-  "en": "Answer each point, then <strong>you decide the level</strong>: <strong>Green</strong> (low risk, clear margins), <strong>Orange</strong> (changed factors: adjust the plan, use an escape or take extra care) or <strong>Red</strong> (high risk: abort). The step shows what that level asks for, e.g. on the mountain Green = continue and keep the margins, Orange = adapt the tactics or use the escape route, Red = turn back immediately. The app never picks a level for you. It lists what is not OK or not answered, and a Green is taken back if an answer later turns bad.",
-  "zh": "回答每一项后，<strong>由你决定等级</strong>：<strong>Green</strong>（低风险，余量充足）、<strong>Orange</strong>（因素有变：调整计划、使用撤退路线或格外小心）或 <strong>Red</strong>（高风险：中止）。每一步会显示该等级要求做什么，例如在山上：Green = 继续并保持余量，Orange = 调整战术或使用撤退路线，Red = 立即折返。应用从不替你选择等级。它会列出不 OK 或未回答的项目，如果之后某个回答变差，已选的 Green 会被撤回。"
+  "en": "Answer each point, then <strong>you decide the level</strong>: <strong>Green</strong> (low risk, clear margins), <strong>Orange</strong> (changed factors: adjust the plan, use an escape or take extra care) or <strong>Red</strong> (high risk: abort). The step shows what that level asks for, e.g. on the mountain Green = continue and keep the margins, Orange = adapt the tactics or use the escape route, Red = turn back immediately. The app never picks a level for you. It lists what is not OK or not answered (for team capacities and hazards, anything but Yes / Low counts as not OK, e.g. \"Team capacities (limit)\"), and a Green is taken back if an answer later turns bad.",
+  "zh": "回答每一项后，<strong>由你决定等级</strong>：<strong>Green</strong>（低风险，余量充足）、<strong>Orange</strong>（因素有变：调整计划、使用撤退路线或格外小心）或 <strong>Red</strong>（高风险：中止）。每一步会显示该等级要求做什么，例如在山上：Green = 继续并保持余量，Orange = 调整战术或使用撤退路线，Red = 立即折返。应用从不替你选择等级。它会列出不 OK 或未回答的项目（团队能力和客观危险中，除 Yes / Low 以外都算不 OK，例如“Team capacities (limit)”），如果之后某个回答变差，已选的 Green 会被撤回。"
  },
- "7c599cd4ee": {
+ "85a07450cd": {
   "page": "instructions/index.html",
-  "en": "The answers are kept <strong>on this phone only</strong>, one check per route. A check started without a saved route moves to the route when you save it. <strong>New check</strong> starts again and deletes the answers. Always keep safety margins and talk openly with the whole team.",
-  "zh": "回答<strong>只保存在这部手机上</strong>，每条路线一份检查。在没有保存的路线时开始的检查，会在你保存路线时归入该路线。<strong>New check</strong> 重新开始并删除之前的回答。请始终保留安全余量，并与整个团队坦诚沟通。"
+  "en": "The answers are kept on this phone, one check per route, and work with no signal. A check started without a saved route moves to the route when you save it.",
+  "zh": "回答保存在这部手机上，每条路线一份检查，没有信号也能用。在没有保存的路线时开始的检查，会在你保存路线时归入该路线。"
+ },
+ "950b3498b7": {
+  "page": "instructions/index.html",
+  "en": "<strong>Saved in your Lab</strong> (signed in): the first time you choose a level <strong>on the mountain</strong>, the check is saved in <strong>Lab → Risk and behavior analysis</strong>, with its route and day; every later answer or round updates it. With no signal it waits on the phone and is sent once there is signal again. The line at the foot of the check says where it stands: \"Saved in your Lab once you choose the level on the mountain\", \"It goes to your Lab when there is signal\" or \"✓ Saved in Lab → Risk and behavior analysis\". Signed out, it stays on the phone only.",
+  "zh": "<strong>保存到你的 Lab</strong>（已登录时）：当你第一次在<strong>山上</strong>选择等级时，检查会连同路线和日期保存到 <strong>Lab → Risk and behavior analysis</strong>；之后的每个回答或每一轮都会更新它。没有信号时它会留在手机上，等有信号时再发送。检查底部的一行会说明当前状态：“Saved in your Lab once you choose the level on the mountain”、“It goes to your Lab when there is signal”或“✓ Saved in Lab → Risk and behavior analysis”。未登录时只保存在手机上。"
+ },
+ "2386264b26": {
+  "page": "instructions/index.html",
+  "en": "When the last check on a route is from an earlier day, it says so (\"The last check here was on …\") and offers <strong>New check</strong> for the new activity. <strong>New check</strong> starts again and clears the answers on the phone (a check already saved stays in the Lab). Always keep safety margins and talk openly with the whole team.",
+  "zh": "如果一条路线上最近一次检查是之前某天做的，打开时会提示（“The last check here was on …”），并提供 <strong>New check</strong> 用于新的活动。<strong>New check</strong> 重新开始并清除手机上的回答（已保存的检查仍留在 Lab 中）。请始终保留安全余量，并与整个团队坦诚沟通。"
  },
  "c20adc4bf5": {
   "page": "instructions/index.html",
@@ -5008,6 +5018,11 @@
   "page": "instructions/index.html",
   "en": "The <strong>Close calls</strong> table lists them newest first, with ↗ to the linked training card. Give that session the <strong>CloseCall</strong> focus so it shows ⚠️ in the log (section 7).",
   "zh": "<strong>Close calls</strong> 表格按从新到旧列出，并有 ↗ 链接到关联的训练卡片。给那次训练设置 <strong>CloseCall</strong> 重点，它就会在日志中显示 ⚠️（第 7 节）。"
+ },
+ "92f23c4478": {
+  "page": "instructions/index.html",
+  "en": "Below, <strong>Risk checks</strong> lists the risk checks saved from Routes: the day, the route (↗ opens it), the level chosen at each step and what was not OK. Tap one to see every step and round on the mountain, or <strong>Delete</strong> it (the copy on the phone goes too). Risk checks are private: not on the coach link, in Share data or for Claude.",
+  "zh": "下方的 <strong>Risk checks</strong> 列出从 Routes 保存的风险检查：日期、路线（↗ 打开它）、每一步选择的等级以及不 OK 的项目。点一项可查看在山上的每一步和每一轮，或将其 <strong>Delete</strong>（手机上的副本也会删除）。风险检查是私密的：不会出现在教练链接、Share data 中，Claude 也读不到。"
  },
  "86a058d527": {
   "page": "instructions/index.html",
