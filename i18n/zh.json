@@ -3489,16 +3489,6 @@
   "en": "Button",
   "zh": "按钮"
  },
- "7a350bbe3e": {
-  "page": "instructions/index.html",
-  "en": "✏️ Draw",
-  "zh": "✏️ Draw"
- },
- "cde35d3dc1": {
-  "page": "instructions/index.html",
-  "en": "Tap the map to add route points",
-  "zh": "点地图添加路线点"
- },
  "86f6a95c11": {
   "page": "instructions/index.html",
   "en": "📍 Mark",
@@ -3509,10 +3499,10 @@
   "en": "Tap the map or the profile to drop a mark (water, refuel, shelter, danger…)",
   "zh": "点地图或剖面图放置一个标记（水源、补给、避难所、危险……）"
  },
- "0692a62090": {
+ "0fe3baa3b6": {
   "page": "instructions/index.html",
-  "en": "Move the map only (no drawing)",
-  "zh": "只移动地图（不绘制）"
+  "en": "One button for <strong>Draw</strong> and <strong>Move</strong>. Routes opens on the hand: taps on the map draw nothing. The button shows the mode it switches to: ✏️ while you move the map, ✋ while you draw or mark",
+  "zh": "<strong>Draw</strong> 和 <strong>Move</strong> 共用一个按钮。Routes 打开时为手形模式：点地图不会画线。按钮显示的是将切换到的模式：移动地图时显示 ✏️，画线或加标记时显示 ✋"
  },
  "dda1d8520a": {
   "page": "instructions/index.html",
@@ -3579,10 +3569,10 @@
   "en": "Show route points so you can drag or delete them",
   "zh": "显示路线点，以便拖动或删除"
  },
- "d15f886d60": {
+ "04b4e47d6d": {
   "page": "instructions/index.html",
-  "en": "Full screen",
-  "zh": "全屏"
+  "en": "Full screen (the ✏️ / ✋ button stays there too)",
+  "zh": "全屏（✏️ / ✋ 按钮在全屏中也保留）"
  },
  "f055f18aea": {
   "page": "instructions/index.html",
@@ -3764,10 +3754,10 @@
   "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot.",
   "zh": "<strong>在雪崩地形中规划。</strong>开启 <strong>Slope (avalanche classes)</strong>，查看路线在哪里穿越或经过 30° 及以上的坡面下方——这是大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小块的陡坡会被平滑掉：请用它来做规划，而不是在现场做雪崩决策。"
  },
- "d3abf0475d": {
+ "6be0874b0f": {
   "page": "instructions/index.html",
-  "en": "Choose <strong>Draw</strong> and a routing mode (Mountain trails for footpaths).",
-  "zh": "选择 <strong>Draw</strong> 和一种路线规划模式（步行小路选 Mountain trails）。"
+  "en": "Tap <strong>✏️</strong> to start drawing (Routes opens on the hand) and choose a routing mode (Mountain trails for footpaths).",
+  "zh": "点 <strong>✏️</strong> 开始画线（Routes 打开时为手形模式），并选择路线模式（步道选 Mountain trails）。"
  },
  "61bbfff320": {
   "page": "instructions/index.html",
@@ -3794,25 +3784,90 @@
   "en": "The side panel",
   "zh": "侧边面板"
  },
- "5e4b447baf": {
+ "54417eb8e6": {
   "page": "instructions/index.html",
-  "en": "<strong>Route</strong> — name, list, line colour; <strong>Save</strong>, <strong>New</strong>, <strong>Share</strong>, delete; <strong>My routes</strong> to reopen a saved route; <strong>Lists</strong> to group routes; <strong>Import GPX</strong> / <strong>Export GPX</strong>; <strong>Save map offline</strong> keeps the map around a saved route on this device for use without signal.",
-  "zh": "<strong>Route</strong>——名称、列表、线条颜色；<strong>Save</strong>、<strong>New</strong>、<strong>Share</strong>、删除；<strong>My routes</strong> 用于重新打开已保存的路线；<strong>Lists</strong> 用于给路线分组；<strong>Import GPX</strong> / <strong>Export GPX</strong>；<strong>Save map offline</strong> 会在本设备上保存已保存路线周围的地图，供无信号时使用。"
+  "en": "<strong>Route</strong> — name, list, line colour; <strong>Save</strong>, <strong>New</strong>, <strong>Share</strong>, delete; <strong>My routes</strong> to reopen a saved route; <strong>Lists</strong> to group routes; <strong>Import GPX</strong> / <strong>Export GPX</strong>; <strong>Save map offline</strong> keeps the map around a saved route on this device for use without signal (see below).",
+  "zh": "<strong>Route</strong> — 名称、列表、线条颜色；<strong>Save</strong>、<strong>New</strong>、<strong>Share</strong>、删除；<strong>My routes</strong> 重新打开已保存的路线；<strong>Lists</strong> 给路线分组；<strong>Import GPX</strong> / <strong>Export GPX</strong>；<strong>Save map offline</strong> 把已保存路线周围的地图存在本设备上，无信号时可用（见下文）。"
  },
  "f666d514a5": {
   "page": "instructions/index.html",
   "en": "<strong>Plan</strong> — pace by <strong>GAP pace</strong> (min/km on flat) or by <strong>Total time</strong>; start date and time; fatigue (% slower per 10 h); default stop at refuel marks; physiological data for calories. Shows total time, finish clock time, average pace, vertical speed on climbs, sunrise/sunset, the stretches in the dark and the forecast (when the start is within 16 days).",
   "zh": "<strong>Plan</strong>——按 <strong>GAP pace</strong>（平路 min/km）或按 <strong>Total time</strong> 设定配速；出发日期和时间；疲劳程度（每 10 小时慢多少 %）；在补给标记处的默认停留时间；用于计算热量的生理数据。显示总用时、到达终点的时刻、平均配速、上坡垂直速度、日出/日落、处于黑暗中的路段和天气预报（出发时间在 16 天以内时）。"
  },
- "6ca89ff350": {
+ "cd368abed3": {
   "page": "instructions/index.html",
-  "en": "<strong>Marks</strong> — every mark along the route: 💧 Water · 🍌 Refuel/aid · 🏠 Shelter/hut · ⚠️ Danger · ❄️ Conditions · 📍 Info. Drag a mark to move it.",
-  "zh": "<strong>Marks</strong>——沿路线的每个标记：💧 水源 · 🍌 补给/补给站 · 🏠 避难所/小屋 · ⚠️ 危险 · ❄️ 路况 · 📍 信息。拖动标记即可移动。"
+  "en": "<strong>Marks</strong> — every mark along the route: 💧 Water · 🍌 Refuel/aid · 🏠 Shelter/hut · ⚠️ Danger · ❄️ Conditions · 📍 Info. Drag a mark to move it. A mark can hold <strong>photos</strong> (see below).",
+  "zh": "<strong>Marks</strong> — 路线上的所有标记：💧 Water · 🍌 Refuel/aid · 🏠 Shelter/hut · ⚠️ Danger · ❄️ Conditions · 📍 Info。拖动标记即可移动。标记可以附带<strong>照片</strong>（见下文）。"
  },
  "5113e9989a": {
   "page": "instructions/index.html",
   "en": "<strong>Area</strong> — for the route's highest point: the avalanche bulletin (Varsom in Norway, EAWS links elsewhere), weather links (Yr, Windy, Meteoblue), conditions (regObs, xgeo snow maps, Skisporet, Camptocamp, Sentinel satellite, Strava heatmap) and a webcam map.",
   "zh": "<strong>Area</strong>——针对路线的最高点：雪崩公告（挪威为 Varsom，其他地区为 EAWS 链接）、天气链接（Yr、Windy、Meteoblue）、路况（regObs、xgeo 积雪图、Skisporet、Camptocamp、Sentinel 卫星、Strava 热力图）和网络摄像头地图。"
+ },
+ "c20adc4bf5": {
+  "page": "instructions/index.html",
+  "en": "Photos on marks (Full mode)",
+  "zh": "标记上的照片（Full 模式）"
+ },
+ "6869ee710f": {
+  "page": "instructions/index.html",
+  "en": "Give a mark the pictures you want with you on the route: a topo, the line of a climb, a key junction or feature.",
+  "zh": "为标记添加你在路线上想随身带着的图片：路线图（topo）、攀登路线、关键路口或地形特征。"
+ },
+ "fca5358748": {
+  "page": "instructions/index.html",
+  "en": "In the mark's form, tap <strong>+ Photo</strong> (camera, gallery or files). Up to <strong>6 photos</strong> a mark, each with a caption.",
+  "zh": "在标记的表单中点 <strong>+ Photo</strong>（相机、相册或文件）。每个标记最多 <strong>6 张照片</strong>，每张可加说明。"
+ },
+ "3702199f0a": {
+  "page": "instructions/index.html",
+  "en": "The photos upload when you tap the route's <strong>Save</strong>. Thumbnails show in the mark's popup and in the Marks panel; tap one for full screen (pinch or double tap to zoom, swipe to the next).",
+  "zh": "点路线的 <strong>Save</strong> 时照片才会上传。缩略图显示在标记的弹窗和 Marks 面板中；点一张可全屏查看（双指或双击缩放，滑动看下一张）。"
+ },
+ "9d9b68e76e": {
+  "page": "instructions/index.html",
+  "en": "<strong>Adding</strong> photos needs <strong>Full</strong> in Account → Fields to fill in, and room: 500 MB per member. Seeing, saving offline and deleting photos work in Simple too.",
+  "zh": "<strong>添加</strong>照片需要在 Account → Fields to fill in 中选择 <strong>Full</strong>，并且有空间：每位会员 500 MB。查看、离线保存和删除照片在 Simple 模式下也可以。"
+ },
+ "99b299c7d7": {
+  "page": "instructions/index.html",
+  "en": "A route's share link leaves the photos out. Download my data includes them, and deleting the account deletes them.",
+  "zh": "路线的分享链接不包含照片。Download my data 包含照片，删除账号时照片也会被删除。"
+ },
+ "e66d7ec1ca": {
+  "page": "instructions/index.html",
+  "en": "Routes offline",
+  "zh": "离线使用路线"
+ },
+ "c9a1288d58": {
+  "page": "instructions/index.html",
+  "en": "For days without signal, save a route on your phone before you leave:",
+  "zh": "如要在没有信号的日子里使用，出发前把路线保存到手机上："
+ },
+ "ee94a715bd": {
+  "page": "instructions/index.html",
+  "en": "Open the saved route on the phone, with signal, and choose a base map other than OpenStreetMap (its rules do not allow saving its tiles), for example OpenTopoMap.",
+  "zh": "在有信号时用手机打开已保存的路线，并选择 OpenStreetMap 以外的底图（它的规定不允许保存地图瓦片），例如 OpenTopoMap。"
+ },
+ "8fd932e32a": {
+  "page": "instructions/index.html",
+  "en": "In the Route panel tap <strong>📥 Save map offline</strong>. The map around the route (zooms 8–16), the route itself and its marks' photos are kept on the device; the panel says \"✅ Route kept on this device\" and how many photos are there. On OpenStreetMap only the route and photos are kept, without the map.",
+  "zh": "在 Route 面板中点 <strong>📥 Save map offline</strong>。路线周围的地图（缩放级别 8–16）、路线本身和标记的照片都会保存在设备上；面板会显示 \"✅ Route kept on this device\" 以及有多少张照片。使用 OpenStreetMap 时只保存路线和照片，不保存地图。"
+ },
+ "165ce1b3e6": {
+  "page": "instructions/index.html",
+  "en": "<strong>With no signal</strong>, Routes opens at once, even after the app was closed, from the menu or the installed app. <strong>My routes</strong> then lists the routes kept on the device. The \"You are offline\" page has a <strong>My routes</strong> button too.",
+  "zh": "<strong>没有信号时</strong>，即使应用已关闭，从菜单或已安装的应用打开 Routes 也会立即打开。此时 <strong>My routes</strong> 列出保存在设备上的路线。\"You are offline\" 页面上也有 <strong>My routes</strong> 按钮。"
+ },
+ "ec1a6fb6dd": {
+  "page": "instructions/index.html",
+  "en": "<strong>The copies stay up to date.</strong> When Routes opens with signal, a route changed on another device is read again, new photos are fetched and removed ones dropped. The map tiles are only fetched again with <strong>Update</strong>; the panel says when the line has changed. <strong>Remove offline map</strong> frees the space.",
+  "zh": "<strong>副本保持最新。</strong>有信号时打开 Routes，在其他设备上修改过的路线会重新读取，新照片会下载，删除的照片会移除。地图瓦片只在点 <strong>Update</strong> 时重新下载；路线改动时面板会提示。<strong>Remove offline map</strong> 可释放空间。"
+ },
+ "4589e44630": {
+  "page": "instructions/index.html",
+  "en": "<strong>Save asks</strong> before replacing a version of the route saved on another device since you opened it.",
+  "zh": "如果自你打开后这条路线在另一台设备上被保存过，<strong>Save</strong> 会先询问再覆盖。"
  },
  "d2fed43326": {
   "page": "instructions/index.html",
