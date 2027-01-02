@@ -3819,10 +3819,10 @@
   "en": "Webcams within 15 km of the route",
   "zh": "路线 15 公里范围内的网络摄像头"
  },
- "087860ed69": {
+ "05d61222a6": {
   "page": "instructions/index.html",
-  "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot.",
-  "zh": "<strong>在雪崩地形中规划。</strong>开启 <strong>Slope (avalanche classes)</strong>，查看路线在哪里穿越或经过 30° 及以上的坡面下方——这是大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小块的陡坡会被平滑掉：请用它来做规划，而不是在现场做雪崩决策。"
+  "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot. Grey stripes mean there is no elevation data there. It also works with no signal around a route saved offline (see Routes offline).",
+  "zh": "<strong>在雪崩地形中规划。</strong>打开 <strong>Slope (avalanche classes)</strong>，查看路线穿过或经过其下方的 30° 及以上坡面——大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小的陡峭处会被平滑：请用于规划，而非现场的雪崩决策。灰色条纹表示该处没有高程数据。在离线保存的路线周围，没有信号时它同样可用（见 Routes offline）。"
  },
  "f718d02c76": {
   "page": "instructions/index.html",
@@ -3964,10 +3964,10 @@
   "en": "Open the saved route on the phone, with signal, and choose a base map other than OpenStreetMap (its rules do not allow saving its tiles), for example OpenTopoMap.",
   "zh": "在有信号时用手机打开已保存的路线，并选择 OpenStreetMap 以外的底图（它的规定不允许保存地图瓦片），例如 OpenTopoMap。"
  },
- "8fd932e32a": {
+ "d1bd9fabcc": {
   "page": "instructions/index.html",
-  "en": "In the Route panel tap <strong>📥 Save map offline</strong>. The map around the route (zooms 8–16), the route itself and its marks' photos are kept on the device; the panel says \"✅ Route kept on this device\" and how many photos are there. On OpenStreetMap only the route and photos are kept, without the map.",
-  "zh": "在 Route 面板中点 <strong>📥 Save map offline</strong>。路线周围的地图（缩放级别 8–16）、路线本身和标记的照片都会保存在设备上；面板会显示 \"✅ Route kept on this device\" 以及有多少张照片。使用 OpenStreetMap 时只保存路线和照片，不保存地图。"
+  "en": "In the Route panel tap <strong>📥 Save map offline</strong>. The map around the route (zooms 8–16), the <strong>slope layer</strong> around it (zooms 12–15), the route itself and its marks' photos are kept on the device; the panel says \"✅ Route kept on this device\", \"✅ Slope layer around this route on this device\" and how many photos are there. On OpenStreetMap only the route, the slope layer and the photos are kept, without the map.",
+  "zh": "在 Route 面板中点 <strong>📥 Save map offline</strong>。路线周围的地图（缩放级别 8–16）、其周围的<strong>坡度图层</strong>（缩放级别 12–15）、路线本身及其标记的照片都会保存在设备上；面板显示 \"✅ Route kept on this device\"、\"✅ Slope layer around this route on this device\" 以及已保存的照片数量。在 OpenStreetMap 上只保存路线、坡度图层和照片，不保存地图。"
  },
  "165ce1b3e6": {
   "page": "instructions/index.html",
@@ -3978,6 +3978,11 @@
   "page": "instructions/index.html",
   "en": "<strong>The copies stay up to date.</strong> When Routes opens with signal, a route changed on another device is read again, new photos are fetched and removed ones dropped. The map tiles are only fetched again with <strong>Update</strong>; the panel says when the line has changed. <strong>Remove offline map</strong> frees the space.",
   "zh": "<strong>副本保持最新。</strong>有信号时打开 Routes，在其他设备上修改过的路线会重新读取，新照片会下载，删除的照片会移除。地图瓦片只在点 <strong>Update</strong> 时重新下载；路线改动时面板会提示。<strong>Remove offline map</strong> 可释放空间。"
+ },
+ "892e00db29": {
+  "page": "instructions/index.html",
+  "en": "<strong>The slope layer with no signal.</strong> Turn on Slope (avalanche classes) in the layers menu as usual: it is drawn from what is on the device, whether or not the layer was on when you saved. Zoomed in past 15 it uses the closest zoom kept. Where there is no elevation data on the device the map shows <strong>grey stripes</strong>, never a blank: blank always means a slope under 27°. A route kept before 1 Jan 2027 has no slope layer yet (the panel says so): tap <strong>Update</strong> with signal to add it. A very long route keeps fewer zooms.",
+  "zh": "<strong>没有信号时的坡度图层。</strong>照常在图层菜单中打开 Slope (avalanche classes)：它根据设备上保存的数据绘制，无论保存时该图层是否打开。放大超过 15 级时使用已保存的最接近的缩放级别。设备上没有高程数据的地方，地图显示<strong>灰色条纹</strong>，绝不会是空白：空白始终表示坡度低于 27°。2027 年 1 月 1 日之前保存的路线还没有坡度图层（面板会提示）：有信号时点 <strong>Update</strong> 添加。很长的路线保存的缩放级别较少。"
  },
  "4589e44630": {
   "page": "instructions/index.html",
@@ -8529,10 +8534,10 @@
   "en": "COROS (official COROS MCP)",
   "zh": "COROS（官方 COROS MCP）"
  },
- "3a0048b990": {
+ "e0a0b1a11c": {
   "page": "instructions/index.html",
-  "en": "Activities (start time, sport, duration, distance, elevation gain; voice pins as DATA, see <a href=\"#voice-notes\">Adding DATA by voice</a>) and daily health (sleep time, sleep stages, resting HR, nightly HRV), and wellness checks (HR, HRV, SpO2, breathing rate, stress)",
-  "zh": "活动（开始时间、运动、时长、距离、爬升；语音标记作为 DATA，见<a href=\"#voice-notes\">用语音添加 DATA</a>）、每日健康数据（睡眠时间、睡眠阶段、静息心率、夜间 HRV），以及健康检测（心率、HRV、SpO2、呼吸频率、压力）"
+  "en": "Activities (start time, sport, duration, distance, elevation gain; their .fit files with GPS and second-by-second data, into the Visualizer; voice pins as DATA, see <a href=\"#voice-notes\">Adding DATA by voice</a>) and daily health (sleep time, sleep stages, resting HR, nightly HRV), and wellness checks (HR, HRV, SpO2, breathing rate, stress)",
+  "zh": "活动（开始时间、运动、时长、距离、爬升；其 .fit 文件含 GPS 和逐秒数据，进入 Visualizer；语音标记作为 DATA，见<a href=\"#voice-notes\">用语音添加 DATA</a>）和每日健康数据（睡眠时间、睡眠阶段、静息心率、夜间 HRV），以及健康检测（心率、HRV、SpO2、呼吸频率、压力）"
  },
  "ec665f092a": {
   "page": "instructions/index.html",
@@ -8554,6 +8559,11 @@
   "en": "On every weigh-in, plus every night as a fallback",
   "zh": "每次称重时，并且每晚作为后备同步一次"
  },
+ "a2d9050c7e": {
+  "page": "instructions/index.html",
+  "en": "<strong>One Connect per wearable.</strong> Tick the consent and tap <strong>Connect COROS</strong> or <strong>Connect Withings</strong>: everything in the table comes in, there is nothing to choose.",
+  "zh": "<strong>每个设备一次连接。</strong>勾选同意并点 <strong>Connect COROS</strong> 或 <strong>Connect Withings</strong>：表中的所有数据都会导入，无需选择。"
+ },
  "82e64f5250": {
   "page": "instructions/index.html",
   "en": "In the Training log, activities appear as Training cards (with a link to the activity), nights as Sleep cards, and weigh-ins as Other cards; the weekly summary charts them.",
@@ -8564,15 +8574,15 @@
   "en": "<strong>Morning weigh-in on the Sleep card.</strong> Your first Withings weigh-in of the day before 10:00 goes into that day's COROS Sleep card (weight and fat %) instead of a separate card. If the scale syncs before the watch, the weigh-in starts the Sleep card and the COROS night fills in the rest, so you get one Sleep card, not two. Only empty fields are filled: a value you typed is kept. A Sleep card you made yourself is not used. Later weigh-ins of the day stay Other cards.",
   "zh": "<strong>晨间称重记入睡眠卡片。</strong>你当天 10:00 之前的第一次 Withings 称重会记入当天的 COROS 睡眠卡片（体重和体脂 %），而不是单独一张卡片。如果体重秤比手表先同步，称重会先创建睡眠卡片，COROS 的夜间数据再补齐其余部分，因此你只会得到一张睡眠卡片，而不是两张。只填写空字段：你输入的数值会保留。你自己创建的睡眠卡片不会被使用。当天之后的称重仍为 Other 卡片。"
  },
- "da6d7219d2": {
+ "86e1f8d5af": {
   "page": "instructions/index.html",
-  "en": "<strong>COROS wellness checks and sleep stages.</strong> With Sleep &amp; recovery on, the night's <strong>deep, light, REM and awake</strong> times go on the Sleep card after the sleep time (\"😴 8:38 · deep 1:47 · REM 1:39\"). The first <strong>wellness check</strong> of the morning (before 10:00) fills that day's Sleep card: <strong>HR</strong> and <strong>HRV</strong> (your morning readings, apart from the night's), <strong>SpO2</strong>, <strong>breathing rate</strong> and <strong>watch stress</strong> (0–100). Every other check becomes an Other card \"COROS wellness check\" at its time. Values you typed are kept. The weekly summary gets <strong>Deep sleep</strong> and <strong>REM sleep</strong> rows (Readiness) and a <strong>Breathing /min</strong> row (Heart).",
-  "zh": "<strong>COROS 健康检测和睡眠阶段。</strong>开启 Sleep &amp; recovery 后，夜间的<strong>深睡、浅睡、REM 和清醒</strong>时间会记入 Sleep 卡片，位于睡眠时长之后（\"😴 8:38 · deep 1:47 · REM 1:39\"）。早上（10:00 之前）的第一次<strong>健康检测</strong>会填写当天的 Sleep 卡片：<strong>HR</strong> 和 <strong>HRV</strong>（你的晨间读数，与夜间数值分开）、<strong>SpO2</strong>、<strong>呼吸频率</strong>和<strong>手表压力</strong>（0–100）。其他每次检测都会在其时间生成一张 Other 卡片 \"COROS wellness check\"。你输入的数值会保留。每周汇总会增加 <strong>Deep sleep</strong> 和 <strong>REM sleep</strong> 行（Readiness）以及 <strong>Breathing /min</strong> 行（Heart）。"
+  "en": "<strong>COROS wellness checks and sleep stages.</strong> The night's <strong>deep, light, REM and awake</strong> times go on the Sleep card after the sleep time (\"😴 8:38 · deep 1:47 · REM 1:39\"). The first <strong>wellness check</strong> of the morning (before 10:00) fills that day's Sleep card: <strong>HR</strong> and <strong>HRV</strong> (your morning readings, apart from the night's), <strong>SpO2</strong>, <strong>breathing rate</strong> and <strong>watch stress</strong> (0–100). Every other check becomes an Other card \"COROS wellness check\" at its time. Values you typed are kept. The weekly summary gets <strong>Deep sleep</strong> and <strong>REM sleep</strong> rows (Readiness) and a <strong>Breathing /min</strong> row (Heart).",
+  "zh": "<strong>COROS 健康检测和睡眠阶段。</strong>夜间的<strong>深睡、浅睡、REM 和清醒</strong>时长写在 Sleep 卡片的睡眠时间之后（\"😴 8:38 · deep 1:47 · REM 1:39\"）。早上（10:00 前）的第一次<strong>健康检测</strong>填入当天的 Sleep 卡片：<strong>HR</strong> 和 <strong>HRV</strong>（你的早晨读数，与夜间的分开）、<strong>SpO2</strong>、<strong>呼吸频率</strong>和<strong>手表压力</strong>（0–100）。其他每次检测在其时间成为一张 Other 卡片 \"COROS wellness check\"。你输入的值会保留。每周总结新增 <strong>Deep sleep</strong> 和 <strong>REM sleep</strong> 行（Readiness）以及 <strong>Breathing /min</strong> 行（Heart）。"
  },
- "83a53d652d": {
+ "2d0cdb51c2": {
   "page": "instructions/index.html",
-  "en": "<strong>More than weight from Withings.</strong> A body-composition scale also sends <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> (kg) and the <strong>visceral fat</strong> index. They go on the weigh-in's card, in the Data section after fat % (\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"), and only show on a card that has them. <strong>Blood pressure</strong> (with pulse), <strong>SpO2</strong> and <strong>body or skin temperature</strong> from Withings devices come in as DATA entries at the moment they were taken: on the Training card whose session holds them (± 30 min), else on the day's Sleep card, else on a <strong>Withings readings</strong> card of that day. Each reading is written once, so an entry you change or delete is not written again. A Withings link made before 17 Dec 2026 still brings only weight and fat %: tick <strong>Bring them in too</strong> under Withings in Account → Connections to agree to the other kinds; the last 30 days are then brought in.",
-  "zh": "<strong>Withings 不只是体重。</strong>身体成分秤还会发送<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>（kg）和<strong>内脏脂肪</strong>指数。它们记入称重的那张卡片，在 Data 部分体脂率之后（\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"），只在有数值的卡片上显示。Withings 设备测得的<strong>血压</strong>（含脉搏）、<strong>SpO2</strong> 和<strong>体温或皮肤温度</strong>以 DATA 条目的形式导入，时间为测量时刻：记入时段包含它（± 30 分钟）的 Training 卡片，否则记入当天的 Sleep 卡片，否则记入当天的 <strong>Withings readings</strong> 卡片。每个读数只写入一次，因此你修改或删除的条目不会再被写入。2026 年 12 月 17 日之前建立的 Withings 连接仍只导入体重和体脂率：在 Account → Connections 的 Withings 下勾选 <strong>Bring them in too</strong>，同意导入其他数据；随后会导入最近 30 天的数据。"
+  "en": "<strong>More than weight from Withings.</strong> A body-composition scale also sends <strong>muscle mass</strong>, <strong>body water</strong>, <strong>bone mass</strong> (kg) and the <strong>visceral fat</strong> index. They go on the weigh-in's card, in the Data section after fat % (\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"), and only show on a card that has them. <strong>Blood pressure</strong> (with pulse), <strong>SpO2</strong> and <strong>body or skin temperature</strong> from Withings devices come in as DATA entries at the moment they were taken: on the Training card whose session holds them (± 30 min), else on the day's Sleep card, else on a <strong>Withings readings</strong> card of that day. Each reading is written once, so an entry you change or delete is not written again.",
+  "zh": "<strong>Withings 不止体重。</strong>体成分秤还会发送<strong>肌肉量</strong>、<strong>身体水分</strong>、<strong>骨量</strong>（kg）和<strong>内脏脂肪</strong>指数。它们写在称重的卡片上，位于 Data 部分体脂率之后（\"muscle 58,7 kg · water 44,1 kg · bone 3,1 kg · visceral fat 4\"），只在有这些值的卡片上显示。Withings 设备的<strong>血压</strong>（含脉搏）、<strong>SpO2</strong> 和<strong>体温或皮肤温度</strong>作为 DATA 条目按测量时刻导入：放在其训练时段包含该时刻（± 30 分钟）的 Training 卡片上，否则放在当天的 Sleep 卡片上，否则放在当天的 <strong>Withings readings</strong> 卡片上。每个读数只写入一次，因此你修改或删除的条目不会再被写入。"
  },
  "5b884d3db5": {
   "page": "instructions/index.html",
@@ -8589,25 +8599,15 @@
   "en": "See when it last synced and when you gave consent.",
   "zh": "查看最近一次同步的时间和你给予同意的时间。"
  },
- "76de849411": {
+ "70a4eebd33": {
   "page": "instructions/index.html",
-  "en": "Download what the last sync sent (your own data, no passwords) if the numbers look wrong.",
-  "zh": "如果数据看起来不对，下载最近一次同步发送的内容（你自己的数据，不含密码）。"
+  "en": "<strong>Disconnect</strong> (on the same line as Sync now) to stop syncing. Everything already synced stays in the app: nothing is deleted by mistake. To remove cards or activities, delete them yourself in Training → Log; all of it also goes if you delete your account.",
+  "zh": "<strong>Disconnect</strong>（与 Sync now 在同一行）停止同步。已同步的所有数据都留在应用中：不会误删任何东西。要删除卡片或活动，请在 Training → Log 中自己删除；删除账户时它们也会一并删除。"
  },
- "b713f9b68c": {
+ "b92013ccf4": {
   "page": "instructions/index.html",
-  "en": "<strong>Disconnect</strong> to stop syncing and keep what was synced; tick <strong>Also remove the cards it added to my Training log</strong> to clear those too.",
-  "zh": "点 <strong>Disconnect</strong> 停止同步并保留已同步的内容；勾选 <strong>Also remove the cards it added to my Training log</strong>，可同时清除它添加的卡片。"
- },
- "2d8b8f7c7e": {
-  "page": "instructions/index.html",
-  "en": "<strong>Disconnect and delete synced data</strong> to stop syncing and delete what the service sent.",
-  "zh": "点 <strong>Disconnect and delete synced data</strong> 停止同步并删除该服务发送的数据。"
- },
- "b569d62de6": {
-  "page": "instructions/index.html",
-  "en": "Left: My tools. Right: Connections with Sync now and the disconnect options.",
-  "zh": "左：My tools。右：Connections，带 Sync now 和断开连接选项。"
+  "en": "Left: My tools. Right: Connections with Sync now and Disconnect.",
+  "zh": "左：My tools。右：Connections，含 Sync now 和 Disconnect。"
  },
  "a6792f7cc6": {
   "page": "instructions/index.html",
