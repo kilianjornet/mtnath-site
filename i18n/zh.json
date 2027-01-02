@@ -3819,10 +3819,10 @@
   "en": "Webcams within 15 km of the route",
   "zh": "路线 15 公里范围内的网络摄像头"
  },
- "087860ed69": {
+ "05d61222a6": {
   "page": "instructions/index.html",
-  "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot.",
-  "zh": "<strong>在雪崩地形中规划。</strong>开启 <strong>Slope (avalanche classes)</strong>，查看路线在哪里穿越或经过 30° 及以上的坡面下方——这是大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小块的陡坡会被平滑掉：请用它来做规划，而不是在现场做雪崩决策。"
+  "en": "<strong>Planning in avalanche terrain.</strong> Switch on <strong>Slope (avalanche classes)</strong> to see where the route crosses or passes under slopes of 30° and more, the steepness where most avalanches start, and check the Area tab for the avalanche bulletin. The slope layer comes from elevation data at about 30 m resolution, so small steep spots are smoothed out: use it for planning, not for avalanche decisions on the spot. Grey stripes mean there is no elevation data there. It also works with no signal around a route saved offline (see Routes offline).",
+  "zh": "<strong>在雪崩地形中规划。</strong>打开 <strong>Slope (avalanche classes)</strong>，查看路线穿过或经过其下方的 30° 及以上坡面——大多数雪崩起始的坡度，并在 Area 标签中查看雪崩公告。坡度图层来自约 30 米分辨率的高程数据，因此小的陡峭处会被平滑：请用于规划，而非现场的雪崩决策。灰色条纹表示该处没有高程数据。在离线保存的路线周围，没有信号时它同样可用（见 Routes offline）。"
  },
  "f718d02c76": {
   "page": "instructions/index.html",
@@ -3964,10 +3964,10 @@
   "en": "Open the saved route on the phone, with signal, and choose a base map other than OpenStreetMap (its rules do not allow saving its tiles), for example OpenTopoMap.",
   "zh": "在有信号时用手机打开已保存的路线，并选择 OpenStreetMap 以外的底图（它的规定不允许保存地图瓦片），例如 OpenTopoMap。"
  },
- "8fd932e32a": {
+ "d1bd9fabcc": {
   "page": "instructions/index.html",
-  "en": "In the Route panel tap <strong>📥 Save map offline</strong>. The map around the route (zooms 8–16), the route itself and its marks' photos are kept on the device; the panel says \"✅ Route kept on this device\" and how many photos are there. On OpenStreetMap only the route and photos are kept, without the map.",
-  "zh": "在 Route 面板中点 <strong>📥 Save map offline</strong>。路线周围的地图（缩放级别 8–16）、路线本身和标记的照片都会保存在设备上；面板会显示 \"✅ Route kept on this device\" 以及有多少张照片。使用 OpenStreetMap 时只保存路线和照片，不保存地图。"
+  "en": "In the Route panel tap <strong>📥 Save map offline</strong>. The map around the route (zooms 8–16), the <strong>slope layer</strong> around it (zooms 12–15), the route itself and its marks' photos are kept on the device; the panel says \"✅ Route kept on this device\", \"✅ Slope layer around this route on this device\" and how many photos are there. On OpenStreetMap only the route, the slope layer and the photos are kept, without the map.",
+  "zh": "在 Route 面板中点 <strong>📥 Save map offline</strong>。路线周围的地图（缩放级别 8–16）、其周围的<strong>坡度图层</strong>（缩放级别 12–15）、路线本身及其标记的照片都会保存在设备上；面板显示 \"✅ Route kept on this device\"、\"✅ Slope layer around this route on this device\" 以及已保存的照片数量。在 OpenStreetMap 上只保存路线、坡度图层和照片，不保存地图。"
  },
  "165ce1b3e6": {
   "page": "instructions/index.html",
@@ -3978,6 +3978,11 @@
   "page": "instructions/index.html",
   "en": "<strong>The copies stay up to date.</strong> When Routes opens with signal, a route changed on another device is read again, new photos are fetched and removed ones dropped. The map tiles are only fetched again with <strong>Update</strong>; the panel says when the line has changed. <strong>Remove offline map</strong> frees the space.",
   "zh": "<strong>副本保持最新。</strong>有信号时打开 Routes，在其他设备上修改过的路线会重新读取，新照片会下载，删除的照片会移除。地图瓦片只在点 <strong>Update</strong> 时重新下载；路线改动时面板会提示。<strong>Remove offline map</strong> 可释放空间。"
+ },
+ "892e00db29": {
+  "page": "instructions/index.html",
+  "en": "<strong>The slope layer with no signal.</strong> Turn on Slope (avalanche classes) in the layers menu as usual: it is drawn from what is on the device, whether or not the layer was on when you saved. Zoomed in past 15 it uses the closest zoom kept. Where there is no elevation data on the device the map shows <strong>grey stripes</strong>, never a blank: blank always means a slope under 27°. A route kept before 1 Jan 2027 has no slope layer yet (the panel says so): tap <strong>Update</strong> with signal to add it. A very long route keeps fewer zooms.",
+  "zh": "<strong>没有信号时的坡度图层。</strong>照常在图层菜单中打开 Slope (avalanche classes)：它根据设备上保存的数据绘制，无论保存时该图层是否打开。放大超过 15 级时使用已保存的最接近的缩放级别。设备上没有高程数据的地方，地图显示<strong>灰色条纹</strong>，绝不会是空白：空白始终表示坡度低于 27°。2027 年 1 月 1 日之前保存的路线还没有坡度图层（面板会提示）：有信号时点 <strong>Update</strong> 添加。很长的路线保存的缩放级别较少。"
  },
  "4589e44630": {
   "page": "instructions/index.html",
@@ -8554,10 +8559,10 @@
   "en": "On every weigh-in, plus every night as a fallback",
   "zh": "每次称重时，并且每晚作为后备同步一次"
  },
- "b7d6866c02": {
+ "a2d9050c7e": {
   "page": "instructions/index.html",
-  "en": "<strong>One Connect per wearable.</strong> Tick the consent and tap <strong>Connect COROS</strong> or <strong>Connect Withings</strong>: everything in the table comes in, there is nothing to choose. A link made earlier that leaves something out (a COROS link with a kind of data off, or a Withings link from before 17 Dec 2026 that brings only weight and fat %) shows what is missing: tick the consent and tap <strong>Bring them in too</strong>; the last 30 days are then brought in.",
-  "zh": "<strong>每个设备一次连接。</strong>勾选同意并点 <strong>Connect COROS</strong> 或 <strong>Connect Withings</strong>：表中的所有数据都会导入，无需选择。之前建立、缺少部分数据的连接（某类数据关闭的 COROS 连接，或 2026 年 12 月 17 日前只导入体重和体脂率的 Withings 连接）会显示缺少的内容：勾选同意并点 <strong>Bring them in too</strong>，随后导入最近 30 天的数据。"
+  "en": "<strong>One Connect per wearable.</strong> Tick the consent and tap <strong>Connect COROS</strong> or <strong>Connect Withings</strong>: everything in the table comes in, there is nothing to choose.",
+  "zh": "<strong>每个设备一次连接。</strong>勾选同意并点 <strong>Connect COROS</strong> 或 <strong>Connect Withings</strong>：表中的所有数据都会导入，无需选择。"
  },
  "82e64f5250": {
   "page": "instructions/index.html",
